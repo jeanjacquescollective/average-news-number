@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-11-29T10:24:16+01:00",
+ "updated_at": "2026-11-29T19:07:50+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -829,9 +829,9 @@
     }
    },
    "articles": {
-    "count": 110,
-    "numbers": 2526,
-    "mean": 1212039313.4699,
+    "count": 111,
+    "numbers": 2554,
+    "mean": 1198751503.5631,
     "median": 26.0,
     "min": {
      "v": -24,
@@ -2181,10 +2181,10 @@
     }
    },
    "articles": {
-    "count": 53,
-    "numbers": 542,
-    "mean": 2767295.1701,
-    "median": 17.5,
+    "count": 54,
+    "numbers": 571,
+    "mean": 2695208.8697,
+    "median": 18,
     "min": {
      "v": 0,
      "t": "Zero",
@@ -2209,10 +2209,10 @@
   {
    "date": "2026-11-29",
    "headlines": {
-    "count": 19,
-    "numbers": 4,
-    "mean": 250221.5,
-    "median": 442.5,
+    "count": 37,
+    "numbers": 14,
+    "mean": 71662.6429,
+    "median": 59.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -2227,15 +2227,15 @@
     }
    },
    "articles": {
-    "count": 10,
-    "numbers": 136,
-    "mean": 220875030520.9059,
-    "median": 38.5,
+    "count": 46,
+    "numbers": 434,
+    "mean": 69214301514.67,
+    "median": 20.0,
     "min": {
-     "v": 1,
-     "t": "1",
-     "title": "VRT NWS spreekt met hacker die gegevens van 1 miljoen Vlamingen verkoopt: \"Ongelofelijk dat alles op 1 server stond\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/vrt-nws-spreekt-met-hackerscollectief-dat-gegevens-van-1-miljoen/"
+     "v": 0,
+     "t": "2.00",
+     "title": "Auto belandt in rivier de Herk in Alken, jonge bestuurder in levensgevaar",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/auto-belandt-in-rivier-de-herk-in-alken-jonge-bestuurder-in-lev/"
     },
     "max": {
      "v": 15000000000000,
