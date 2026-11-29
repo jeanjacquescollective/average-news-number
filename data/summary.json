@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-11-28T21:18:25+01:00",
+ "updated_at": "2026-11-29T02:29:13+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2181,10 +2181,10 @@
     }
    },
    "articles": {
-    "count": 49,
-    "numbers": 516,
-    "mean": 2830978.512,
-    "median": 17.5,
+    "count": 52,
+    "numbers": 531,
+    "mean": 2751017.5559,
+    "median": 17,
     "min": {
      "v": 0,
      "t": "Zero",
@@ -2197,6 +2197,24 @@
      "title": "Dokters van de Wereld vreest meer straatdoden door beperking Antwerpse winteropvang",
      "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/dokters-van-de-wereld-vreest-meer-straatdoden-door-beperking-ant/"
     }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "headlines": {
+    "count": 4,
+    "numbers": 0
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
    },
    "money": {
     "count": 0,

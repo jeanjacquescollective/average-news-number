@@ -1656,6 +1656,24 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/spanjaarden-trekken-naar-stembus-voor-vervroegde-verkiezingen-r~1795856295403/",
+   "title": "LIVE Spanjaarden trekken naar stembus voor vervroegde verkiezingen: rechts voorop in de peilingen",
+   "published": "2026-11-28T10:43:01+01:00",
+   "first_seen": "2026-11-29T02:29:13+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.0YplKWNDE",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/ik-ben-met-de-helikopter-afgevoerd-maar-herinner-me-niks-meer/",
    "title": "\"Ik herinner me niks meer\": renner van opleidingsploeg Evenepoel (16) zwaargewond aangetroffen na trainingsrit in Spanje",
@@ -3065,6 +3083,78 @@
      "ctx": "Ze ontvangt 10.000 euro en een bronzen beeldje."
     }
    ]
+  },
+  {
+   "id": "p.43pM7lJGv",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/professor-liesbet-stevens-richt-zich-tot-slachtoffers-en-daders/",
+   "title": "Na bekentenis van Amber Piddington: \"Partnergeweld is probleem dat je niet alleen oplost\"",
+   "published": "2026-11-28T21:48:03+01:00",
+   "first_seen": "2026-11-29T02:29:13+01:00",
+   "numbers": [
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 101,
+     "t": "101"
+    },
+    {
+     "v": 112,
+     "t": "112"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.BlYJmMPq4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/optreden-axelle-red-in-luik-stopgezet-na-val/",
+   "title": "Optreden Axelle Red in Luik stopgezet na val, niet duidelijk of concert in Brussel morgen kan doorgaan",
+   "published": "2026-11-28T22:04:13+01:00",
+   "first_seen": "2026-11-29T02:29:13+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
   }
  ]
 }
