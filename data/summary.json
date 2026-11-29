@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-11-29T02:29:13+01:00",
+ "updated_at": "2026-11-29T10:24:16+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2181,10 +2181,10 @@
     }
    },
    "articles": {
-    "count": 52,
-    "numbers": 531,
-    "mean": 2751017.5559,
-    "median": 17,
+    "count": 53,
+    "numbers": 542,
+    "mean": 2767295.1701,
+    "median": 17.5,
     "min": {
      "v": 0,
      "t": "Zero",
@@ -2209,12 +2209,40 @@
   {
    "date": "2026-11-29",
    "headlines": {
-    "count": 4,
-    "numbers": 0
+    "count": 19,
+    "numbers": 4,
+    "mean": 250221.5,
+    "median": 442.5,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "VRT NWS spreekt met hacker die gegevens van 1 miljoen Vlamingen verkoopt: \"Ongelofelijk dat alles op 1 server stond\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/vrt-nws-spreekt-met-hackerscollectief-dat-gegevens-van-1-miljoen/"
+    },
+    "max": {
+     "v": 1000000,
+     "t": "1 miljoen",
+     "title": "VRT NWS spreekt met hacker die gegevens van 1 miljoen Vlamingen verkoopt: \"Ongelofelijk dat alles op 1 server stond\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/vrt-nws-spreekt-met-hackerscollectief-dat-gegevens-van-1-miljoen/"
+    }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 10,
+    "numbers": 136,
+    "mean": 220875030520.9059,
+    "median": 38.5,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "VRT NWS spreekt met hacker die gegevens van 1 miljoen Vlamingen verkoopt: \"Ongelofelijk dat alles op 1 server stond\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/vrt-nws-spreekt-met-hackerscollectief-dat-gegevens-van-1-miljoen/"
+    },
+    "max": {
+     "v": 15000000000000,
+     "t": "15 duizend miljard",
+     "title": "BlackRock, de geldreus die de wereld regeert zonder verkozen te zijn",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/blackrock-de-geldreus-die-de-wereld-regeert-zonder-verkozen-te/"
+    }
    },
    "money": {
     "count": 0,

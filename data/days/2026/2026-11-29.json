@@ -28,7 +28,803 @@
    "first_seen": "2026-11-29T02:29:13+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Stadhuis van Namen verwoest door felle brand: \"Een absolute tragedie\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/zware-brand-verwoest-stadhuis-van-namen/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "VRT NWS spreekt met hacker die gegevens van 1 miljoen Vlamingen verkoopt: \"Ongelofelijk dat alles op 1 server stond\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/vrt-nws-spreekt-met-hackerscollectief-dat-gegevens-van-1-miljoen/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Albert van Monaco neemt twijfels over zijn huwelijk weg: Charlène zal hem vervangen, niet zijn zussen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/prins-albert-van-monaco-duidt-regent-aan-en-leidt-zoon-jacques-o/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "800 wagens op illegaal treffen in Oostmalle, bestuurders steken vuurwerk af",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/illegale-automeeting-met-honderden-voertuigen-in-oostmalle/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 800,
+     "t": "800"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Mike Love (85), medeoprichter van The Beach Boys, overleden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/mike-love-beacht-boys-overleden/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 85,
+     "t": "85"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Stembureaus open in Spanje, ontslagnemend premier Pedro Sánchez heeft stem al uitgebracht",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/stembureaus-open-in-spanje-ontslagnemend-premier-pedro-sanchez-~1795856295403/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Spanje trekt naar stembus: van 'progressief eiland' in Europa naar regering met radicaal-rechts?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/spanje-vooruitblik-parlementsverkiezingen/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "BlackRock, de geldreus die de wereld regeert zonder verkozen te zijn",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/blackrock-de-geldreus-die-de-wereld-regeert-zonder-verkozen-te/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Iran gebruikte Starlink om Amerikaanse militaire bases in Midden-Oosten aan te vallen\", zegt The Washington Post",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/iran-gebruikte-starlink-om-amerikaanse-militaire-bases-in-midde~1784611610051/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Optreden Axelle Red in Luik stopgezet na val, niet duidelijk of concert in Brussel kan doorgaan",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/optreden-axelle-red-in-luik-stopgezet-na-val/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Geen schietverbod in homobars en geen missie op Charlie Kirk: dit nepnieuws gaat rond over 'GTA VI'",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/check-gta-vi/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Netanyahu bereid om Eisenkot als eerste aan de beurt te laten als premier, deze ochtend overleg",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/netanyahu-bereid-om-eisenkot-als-eerste-aan-de-beurt-te-laten-al~1793076564841/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Wat journalistiek soms niet kan, doet Adania Shibli wel",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/boekentip-ruth-joos-adania-shibli-palestina-israel/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Waarom verlang ik naar een vrouw terwijl ik gelukkig ben met mijn vriend?\": Rika Ponnet beantwoordt vraag van Janne",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/21/rika-ponnet-relatietips-verlies-seksueel-verlangen-na-verovering/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Israëlische leger doodt Palestijnse burger bij confrontatie op Westelijke Jordaanoever",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/israelische-leger-doodt-palestijnse-burger-bij-confrontatie-op-w~1787143375321/",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
- "articles": []
+ "articles": [
+  {
+   "id": "p.APQbZQ7vk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/vrt-nws-spreekt-met-hackerscollectief-dat-gegevens-van-1-miljoen/",
+   "title": "VRT NWS spreekt met hacker die gegevens van 1 miljoen Vlamingen verkoopt: \"Ongelofelijk dat alles op 1 server stond\"",
+   "published": "2026-11-29T06:00:00+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 80000,
+     "t": "80.000"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwv6yDq9X",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/spanje-vooruitblik-parlementsverkiezingen/",
+   "title": "Spanje trekt naar stembus: van 'progressief eiland' in Europa naar regering met radicaal-rechts?",
+   "published": "2026-11-29T06:00:00+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.KK8mw158m",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/blackrock-de-geldreus-die-de-wereld-regeert-zonder-verkozen-te/",
+   "title": "BlackRock, de geldreus die de wereld regeert zonder verkozen te zijn",
+   "published": "2026-11-29T06:10:00+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 15000000000000,
+     "t": "15 duizend miljard"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 15000000000000,
+     "t": "15.000 miljard"
+    },
+    {
+     "v": 74,
+     "t": "74"
+    },
+    {
+     "v": 1988,
+     "t": "1988"
+    },
+    {
+     "v": 3,
+     "t": "Three"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2008,
+     "t": "2008"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 13000000000,
+     "t": "13 miljard"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 13000000000,
+     "t": "13 miljard"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 13000000000,
+     "t": "13 miljard"
+    },
+    {
+     "v": 29,
+     "t": "29"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2008,
+     "t": "2008"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": [
+    {
+     "eur": 12900000000000,
+     "t": "15 duizend miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "investeringen",
+     "how": "article",
+     "ctx": "BlackRock is een instelling die vandaag ongeveer 15 duizend miljard dollar beheert."
+    },
+    {
+     "eur": 13000000000,
+     "t": "13 miljard euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeringen",
+     "how": "article",
+     "ctx": "De 3e grootste aandeelhouder van Apple moet Apple 13 miljard euro armer helpen maken."
+    },
+    {
+     "eur": 13000000000,
+     "t": "13 miljard euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "sentence",
+     "ctx": "Ik citeer: \"Wat te denken van de 13 miljard euro boete die Apple van de Europese Unie moet terugbetalen aan de Ierse overheid, en die BlackRock mag beheren?"
+    }
+   ]
+  },
+  {
+   "id": "p.ZWK5GA7QW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/boekentip-ruth-joos-adania-shibli-palestina-israel/",
+   "title": "Wat journalistiek soms niet kan, doet Adania Shibli wel",
+   "published": "2026-11-29T06:20:00+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1949,
+     "t": "1949"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1600,
+     "t": "1.600"
+    },
+    {
+     "v": 3,
+     "t": "Drie"
+    },
+    {
+     "v": 52,
+     "t": "52"
+    },
+    {
+     "v": 3,
+     "t": "Drie"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 29,
+     "t": "29"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ZWKb3JYnW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/prins-albert-van-monaco-duidt-regent-aan-en-leidt-zoon-jacques-o/",
+   "title": "Albert van Monaco neemt twijfels over zijn huwelijk weg: Charlène zal hem vervangen, niet zijn zussen",
+   "published": "2026-11-29T06:30:00+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 48,
+     "t": "48"
+    },
+    {
+     "v": 2011,
+     "t": "2011"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 69,
+     "t": "69"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2005,
+     "t": "2005"
+    },
+    {
+     "v": 47,
+     "t": "47"
+    },
+    {
+     "v": 81,
+     "t": "81"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.APQbELXWy",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/illegale-automeeting-met-honderden-voertuigen-in-oostmalle/",
+   "title": "800 wagens op illegaal treffen in Oostmalle, bestuurders steken vuurwerk af",
+   "published": "2026-11-29T07:22:32+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 800,
+     "t": "800"
+    },
+    {
+     "v": 800,
+     "t": "800"
+    },
+    {
+     "v": 800,
+     "t": "800"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJ71JmP9",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/mike-love-beacht-boys-overleden/",
+   "title": "Mike Love (85), medeoprichter van The Beach Boys, overleden",
+   "published": "2026-11-29T07:40:35+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1961,
+     "t": "1961"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1966,
+     "t": "1966"
+    },
+    {
+     "v": 1966,
+     "t": "1966"
+    },
+    {
+     "v": 1966,
+     "t": "1966"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 2016,
+     "t": "2016"
+    },
+    {
+     "v": 2016,
+     "t": "2016"
+    },
+    {
+     "v": 2024.2024,
+     "t": "2024.2024"
+    },
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 84,
+     "t": "84"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew4DVXxKB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/21/rika-ponnet-relatietips-verlies-seksueel-verlangen-na-verovering/",
+   "title": "\"Waarom verlang ik naar een vrouw terwijl ik gelukkig ben met mijn vriend?\": Rika Ponnet beantwoordt vraag van Janne",
+   "published": "2026-11-29T08:12:44+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.Yb5B8A6AD",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/check-gta-vi/",
+   "title": "Geen schietverbod in homobars en geen missie op Charlie Kirk: dit nepnieuws gaat rond over 'GTA VI'",
+   "published": "2026-11-29T08:40:49+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8ep0qQKaM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/zware-brand-verwoest-stadhuis-van-namen/",
+   "title": "Stadhuis van Namen verwoest door felle brand: \"Een absolute tragedie\"",
+   "published": "2026-11-29T09:00:45+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 11,
+     "t": "11.30"
+    },
+    {
+     "v": 30,
+     "t": "11.30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  }
+ ]
 }

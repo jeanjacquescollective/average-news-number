@@ -1674,6 +1674,60 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/stembureaus-open-in-spanje-ontslagnemend-premier-pedro-sanchez-~1795856295403/",
+   "title": "LIVE Stembureaus open in Spanje, ontslagnemend premier Pedro Sánchez heeft stem al uitgebracht",
+   "published": "2026-11-28T10:43:01+01:00",
+   "first_seen": "2026-11-29T10:24:16+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 61033,
+     "t": "61.033"
+    },
+    {
+     "v": 22493,
+     "t": "22.493"
+    },
+    {
+     "v": 39000000,
+     "t": "39 miljoen"
+    },
+    {
+     "v": 29,
+     "t": "29"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.0YplKWNDE",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/ik-ben-met-de-helikopter-afgevoerd-maar-herinner-me-niks-meer/",
    "title": "\"Ik herinner me niks meer\": renner van opleidingsploeg Evenepoel (16) zwaargewond aangetroffen na trainingsrit in Spanje",
