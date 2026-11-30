@@ -2605,6 +2605,144 @@
      "ctx": "\"We hebben er veel van 3 euro kunnen scoren, dus we zijn heel content."
     }
    ]
+  },
+  {
+   "id": "p.43pvq685Y",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/eerste-vrijwilligersbeurs-in-kortrijk-70-verenigingen-zoeken-he/",
+   "title": "Eerste vrijwilligersbeurs in Kortrijk: 70 verenigingen zoeken helpende handen",
+   "published": "2026-11-29T19:22:11+01:00",
+   "first_seen": "2026-11-30T01:26:24+01:00",
+   "numbers": [
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lObjPGGKo",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/zware-brand-verwoest-woning-in-elewijt-bewoner-loopt-nog-even/",
+   "title": "Zware brand verwoest woning in Elewijt: \"Bewoner loopt nog even terug naar binnen, maar blijft ongedeerd\"",
+   "published": "2026-11-29T19:40:59+01:00",
+   "first_seen": "2026-11-30T01:26:24+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14.20"
+    },
+    {
+     "v": 20,
+     "t": "14.20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqVdR5Ov",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/rotte-everzwijnen-steekt-rothstraat-in-schaffen-over/",
+   "title": "Wielertoeriste filmt rotte everzwijnen die Rothstraat in Schaffen oversteekt",
+   "published": "2026-11-29T20:20:54+01:00",
+   "first_seen": "2026-11-30T01:26:24+01:00",
+   "numbers": [
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.jGkjKwGWY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/lichaam-gevonden-in-leie-in-wervik-omgeving-tabaksmuseum-afgeze/",
+   "title": "Lichaam gevonden in Leie in Wervik: omgeving Tabaksmuseum afgezet, scheepvaart stilgelegd",
+   "published": "2026-11-29T21:08:36+01:00",
+   "first_seen": "2026-11-30T01:26:24+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16.30"
+    },
+    {
+     "v": 30,
+     "t": "16.30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvjKNWGp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/kanal-openingsweekend-balans/",
+   "title": "Nieuw museum Kanal lokt 75.000 bezoekers voor openingsweekend : \"Veel\nmensen waren verbaasd en verrast\"",
+   "published": "2026-11-29T22:06:16+01:00",
+   "first_seen": "2026-11-30T01:26:24+01:00",
+   "numbers": [
+    {
+     "v": 75000,
+     "t": "75.000"
+    },
+    {
+     "v": 75000,
+     "t": "75.000"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 100000,
+     "t": "100.000"
+    },
+    {
+     "v": 30000,
+     "t": "30.000"
+    },
+    {
+     "v": 45000,
+     "t": "45.000"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    }
+   ],
+   "money": []
   }
  ]
 }

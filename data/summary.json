@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-11-29T19:07:50+01:00",
+ "updated_at": "2026-11-30T01:26:24+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2181,10 +2181,10 @@
     }
    },
    "articles": {
-    "count": 54,
-    "numbers": 571,
-    "mean": 2695208.8697,
-    "median": 18,
+    "count": 55,
+    "numbers": 630,
+    "mean": 2504855.9705,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "Zero",
@@ -2227,10 +2227,10 @@
     }
    },
    "articles": {
-    "count": 46,
-    "numbers": 434,
-    "mean": 69214301514.67,
-    "median": 20.0,
+    "count": 51,
+    "numbers": 456,
+    "mean": 65875015752.5018,
+    "median": 21.0,
     "min": {
      "v": 0,
      "t": "2.00",
@@ -2243,6 +2243,38 @@
      "title": "BlackRock, de geldreus die de wereld regeert zonder verkozen te zijn",
      "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/blackrock-de-geldreus-die-de-wereld-regeert-zonder-verkozen-te/"
     }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "headlines": {
+    "count": 7,
+    "numbers": 5,
+    "mean": 15364.4,
+    "median": 95,
+    "min": {
+     "v": 3,
+     "t": "3",
+     "title": "SpaceX spreekt stellig tegen dat Iran Starlink gebruikt zou hebben, Iran meldt explosie op 3e olietanker in Straat van Hormuz",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/spacex-spreekt-stellig-tegen-dat-iran-starlink-gebruikt-zou-hebb~1784611610051/"
+    },
+    "max": {
+     "v": 75000,
+     "t": "75.000",
+     "title": "Nieuw museum Kanal lokt 75.000 bezoekers voor openingsweekend : \"Veel mensen waren verbaasd en verrast\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/kanal-openingsweekend-balans/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
    },
    "money": {
     "count": 0,
