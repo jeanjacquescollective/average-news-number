@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-11-30T09:55:06+01:00",
+ "updated_at": "2026-11-30T23:19:52+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2181,10 +2181,10 @@
     }
    },
    "articles": {
-    "count": 55,
-    "numbers": 630,
-    "mean": 2504855.9705,
-    "median": 20.0,
+    "count": 56,
+    "numbers": 637,
+    "mean": 2477330.3664,
+    "median": 20,
     "min": {
      "v": 0,
      "t": "Zero",
@@ -2255,39 +2255,39 @@
   {
    "date": "2026-11-30",
    "headlines": {
-    "count": 20,
-    "numbers": 10,
-    "mean": 7707.8,
-    "median": 52.0,
+    "count": 47,
+    "numbers": 25,
+    "mean": 28381.4,
+    "median": 22,
     "min": {
-     "v": 3,
-     "t": "3",
-     "title": "SpaceX spreekt stellig tegen dat Iran Starlink gebruikt zou hebben, Iran meldt explosie op 3e olietanker in Straat van Hormuz",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/spacex-spreekt-stellig-tegen-dat-iran-starlink-gebruikt-zou-hebb~1784611610051/"
+     "v": 0,
+     "t": "00",
+     "title": "'De jaren 00 voor tieners' en Vlaamse acteur Bart Kelchtermans (Blind Sherlock) winnen Gouden Roos",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/rose-d-or-uitreiking-2026/"
     },
     "max": {
-     "v": 75000,
-     "t": "75.000",
-     "title": "Nieuw museum Kanal lokt 75.000 bezoekers voor openingsweekend : \"Veel mensen waren verbaasd en verrast\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/kanal-openingsweekend-balans/"
+     "v": 630000,
+     "t": "630.000",
+     "title": "Nieuwe Vlaamse verkeersbelasting blijkt populair: al 630.000 aanvragen om over te stappen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/nieuwe-vlaamse-verkeersbelasting-blijkt-populair-al-630-000-aan/"
     }
    },
    "articles": {
-    "count": 16,
-    "numbers": 207,
-    "mean": 1063.8647,
-    "median": 30,
+    "count": 81,
+    "numbers": 854,
+    "mean": 17703360.2923,
+    "median": 22.0,
     "min": {
-     "v": 1,
-     "t": "één",
-     "title": "Verdwaald in het AI-nieuws? Deze 3 boeken bieden houvast​‌",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/11/26/dezeboekenoveraimoetulezenommeetezijn/"
+     "v": 0,
+     "t": "18.00",
+     "title": "Geen treinverkeer tussen Herentals en Mol na botsing tussen trein en auto: geen gewonden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/aanrijding-auto-trein-overweg-geel/"
     },
     "max": {
-     "v": 30000,
-     "t": "30.000",
-     "title": "Waarom staat Filipijnse oud-president Duterte vandaag terecht voor Strafhof in Den Haag? 5 vragen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/rechtszaak-tegen-filipijnse-oud-president-rodrigo-duterte-van-st/"
+     "v": 10000000000,
+     "t": "10 miljard",
+     "title": "LIVE \"Heeft geen zin opnieuw aan tafel te komen\", zegt Rousseau, \"Iedereen overtuigd dat evenwicht kan worden gevonden\", zegt de rest",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/heeft-geen-zin-opnieuw-aan-tafel-te-komen-zegt-rousseau-ied~1796023339820/"
     }
    },
    "money": {
