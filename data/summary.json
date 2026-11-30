@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-11-30T01:26:24+01:00",
+ "updated_at": "2026-11-30T09:55:06+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -1979,10 +1979,10 @@
     }
    },
    "articles": {
-    "count": 111,
-    "numbers": 1064,
-    "mean": 4762831677.1669,
-    "median": 31.0,
+    "count": 117,
+    "numbers": 1123,
+    "mean": 4512602949.4191,
+    "median": 30,
     "min": {
      "v": 0,
      "t": "0",
@@ -2025,10 +2025,10 @@
     }
    },
    "articles": {
-    "count": 106,
-    "numbers": 1071,
-    "mean": 331837403.4273,
-    "median": 26,
+    "count": 108,
+    "numbers": 1092,
+    "mean": 325456167.2249,
+    "median": 25.0,
     "min": {
      "v": -10,
      "t": "-10",
@@ -2255,10 +2255,10 @@
   {
    "date": "2026-11-30",
    "headlines": {
-    "count": 7,
-    "numbers": 5,
-    "mean": 15364.4,
-    "median": 95,
+    "count": 20,
+    "numbers": 10,
+    "mean": 7707.8,
+    "median": 52.0,
     "min": {
      "v": 3,
      "t": "3",
@@ -2273,8 +2273,22 @@
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 16,
+    "numbers": 207,
+    "mean": 1063.8647,
+    "median": 30,
+    "min": {
+     "v": 1,
+     "t": "één",
+     "title": "Verdwaald in het AI-nieuws? Deze 3 boeken bieden houvast​‌",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/26/dezeboekenoveraimoetulezenommeetezijn/"
+    },
+    "max": {
+     "v": 30000,
+     "t": "30.000",
+     "title": "Waarom staat Filipijnse oud-president Duterte vandaag terecht voor Strafhof in Den Haag? 5 vragen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/rechtszaak-tegen-filipijnse-oud-president-rodrigo-duterte-van-st/"
+    }
    },
    "money": {
     "count": 0,

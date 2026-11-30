@@ -1302,6 +1302,72 @@
    "money": []
   },
   {
+   "id": "p.93pdyomZm",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/metroverkeer-op-lijnen-2-en-6-onderbroken-tussen-elisabeth-en-ku/",
+   "title": "Brussels metroverkeer op lijnen 2 en 6 herneemt tussen Rogier en Kunst-Wet",
+   "published": "2026-11-24T07:45:53+01:00",
+   "first_seen": "2026-11-30T09:55:06+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 8,
+     "t": "08.45"
+    },
+    {
+     "v": 45,
+     "t": "08.45"
+    },
+    {
+     "v": 7,
+     "t": "7.00"
+    },
+    {
+     "v": 0,
+     "t": "7.00"
+    },
+    {
+     "v": 8,
+     "t": "8.20"
+    },
+    {
+     "v": 20,
+     "t": "8.20"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 8,
+     "t": "08.45"
+    },
+    {
+     "v": 45,
+     "t": "08.45"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.93pdQG9Z3",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/geweld-gevangenis-hasselt/",
    "title": "Gevangene in Hasselt mishandeld door medegevangene, 44-jarige man in snelrecht gedagvaard",
@@ -1660,6 +1726,32 @@
     {
      "v": 2,
      "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.vLlRJxxyp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/persoon-neergestoken-in-de-versailleswijk-verdachte-opgepakt/",
+   "title": "Persoon neergestoken in de Versailleswijk, verdachte opgepakt",
+   "published": "2026-11-24T09:52:32+01:00",
+   "first_seen": "2026-11-30T09:55:06+01:00",
+   "numbers": [
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 20,
+     "t": "20.10"
+    },
+    {
+     "v": 10,
+     "t": "20.10"
+    },
+    {
+     "v": 19,
+     "t": "19"
     }
    ],
    "money": []
@@ -3795,6 +3887,84 @@
    "money": []
   },
   {
+   "id": "p.dLRD4k6d4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/techbedrijf-capsyra-laat-gedigitaliseerd-erfgoed-van-ieperse-mus/",
+   "title": "Foto van de brandende Lakenhallen krijgt een plek op glas: zo bewaart Ieper zijn erfgoed voor de lange termijn",
+   "published": "2026-11-24T13:58:50+01:00",
+   "first_seen": "2026-11-30T09:55:06+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1914,
+     "t": "1914"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 140,
+     "t": "140"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.Gvolj3REy",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/nieuwe-bluswaterputten-voor-brandweer-in-kalmthoutse-heide-hi/",
    "title": "Nieuwe bluswaterputten voor brandweer in Kalmthoutse Heide: \"Hier loopt geen waterleiding van PIDPA\"",
@@ -5091,6 +5261,32 @@
    "money": []
   },
   {
+   "id": "p.xZY8LEbGZ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/brugge-zet-voor-het-eerst-straathoekwerkers-in-om-kwetsbare-mens/",
+   "title": "Een 'professionele vriend' op straat: Brugge zet straathoekwerkers in voor dak- en thuislozen",
+   "published": "2026-11-24T17:10:52+01:00",
+   "first_seen": "2026-11-30T09:55:06+01:00",
+   "numbers": [
+    {
+     "v": 418,
+     "t": "418"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.kQO9vx1wY",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/bejaarde-vrouw-naar-ziekenhuis-na-dakbrand-in-brustem/",
    "title": "Bejaarde vrouw naar ziekenhuis na woningbrand in Brustem",
@@ -6110,6 +6306,116 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.lObxbAdmB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/cafes-anspachlaan-willen-nieuw-terrassenplan-terugdraaien-verl/",
+   "title": "Cafés Anspachlaan Brussel willen nieuw terrassenplan terugdraaien: \"We verliezen 80 procent van ons terras\"",
+   "published": "2026-11-24T20:40:41+01:00",
+   "first_seen": "2026-11-30T09:55:06+01:00",
+   "numbers": [
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 63,
+     "t": "63"
+    },
+    {
+     "v": 103,
+     "t": "103"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.5wa0aRVwx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/vlaams-belang-verzamelt-1-000-handtekeningen-voor-terugkeer-van/",
+   "title": "Vlaams Belang verzamelt 1.000 handtekeningen voor terugkeer van groencontainers in Blankenberge",
+   "published": "2026-11-24T20:41:19+01:00",
+   "first_seen": "2026-11-30T09:55:06+01:00",
+   "numbers": [
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 38,
+     "t": "38"
+    },
+    {
+     "v": 1000,
+     "t": "1000"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 190000,
+     "t": "190.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 190000,
+     "t": "190.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "De technische dienst antwoordde dat de containers jaarlijks tot 190.000 euro kosten."
+    }
+   ]
   },
   {
    "id": "p.lObx4MyVX",
