@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-11-30T23:19:52+01:00",
+ "updated_at": "2026-12-01T12:05:08+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -829,9 +829,9 @@
     }
    },
    "articles": {
-    "count": 111,
-    "numbers": 2554,
-    "mean": 1198751503.5631,
+    "count": 112,
+    "numbers": 2586,
+    "mean": 1183917778.1941,
     "median": 26.0,
     "min": {
      "v": -24,
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 81,
-    "numbers": 854,
-    "mean": 17703360.2923,
-    "median": 22.0,
+    "count": 83,
+    "numbers": 907,
+    "mean": 27694240.6258,
+    "median": 20,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -2296,6 +2296,58 @@
     "gained": 0,
     "neutral": 0,
     "net": 0
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "headlines": {
+    "count": 23,
+    "numbers": 8,
+    "mean": 52768.5625,
+    "median": 30.0,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Nog nieuw op 1 december: duurdere consumentenkredieten en rijexamen aangepast",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/nieuw-vanaf-1-december/"
+    },
+    "max": {
+     "v": 420000,
+     "t": "420.000",
+     "title": "Netflix wilde niet betalen om David te filmen en krijgt nu een rekening van 420.000 euro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/netflix-en-2-filmbedrijven-moeten-420-000-euro-betalen-voor-grap/"
+    }
+   },
+   "articles": {
+    "count": 38,
+    "numbers": 475,
+    "mean": 15161211563.0477,
+    "median": 20,
+    "min": {
+     "v": 0,
+     "t": "0",
+     "title": "Frankrijk wordt steeds armer, maar de overheid kan niet meer helpen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/frankrijk-wordt-steeds-armer-maar-de-overheid-kan-niet-meer-hel/"
+    },
+    "max": {
+     "v": 3600000000000,
+     "t": "3.600 miljard",
+     "title": "Frankrijk wordt steeds armer, maar de overheid kan niet meer helpen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/frankrijk-wordt-steeds-armer-maar-de-overheid-kan-niet-meer-hel/"
+    }
+   },
+   "money": {
+    "count": 1,
+    "lost": 0,
+    "gained": 420000,
+    "biggest_gained": {
+     "eur": 420000,
+     "t": "420.000 euro",
+     "title": "Netflix wilde niet betalen om David te filmen en krijgt nu een rekening van 420.000 euro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/netflix-en-2-filmbedrijven-moeten-420-000-euro-betalen-voor-grap/"
+    },
+    "neutral": 0,
+    "net": 420000
    }
   }
  ]

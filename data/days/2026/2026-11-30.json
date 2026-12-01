@@ -1677,6 +1677,202 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/ze-blijven-in-cirkeltjes-draaien-partijvoorzitters-vinden-nog~1796023339820/",
+   "title": "LIVE \"Ze blijven in cirkeltjes draaien\": partijvoorzitters vinden nog geen uitweg uit begrotingsimpasse",
+   "published": "2026-11-30T08:41:21+01:00",
+   "first_seen": "2026-12-01T12:05:08+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 19,
+     "t": "19.45"
+    },
+    {
+     "v": 45,
+     "t": "19.45"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 37,
+     "t": "37"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 38,
+     "t": "38"
+    },
+    {
+     "v": 66,
+     "t": "66"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "Eén"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 8,
+     "t": "acht"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 11,
+     "t": "11.30"
+    },
+    {
+     "v": 30,
+     "t": "11.30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 10000000000,
+     "t": "10 miljard euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "gevonden",
+     "how": "sentence",
+     "ctx": "\"Ze zijn elkaar voortdurend aan het uitdagen, maar in essentie gaat het om 10 miljard euro die gevonden moet worden."
+    }
+   ]
+  },
+  {
    "id": "p.Nv3nDZA78",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/kluisbos-zwembad-natuur-cafetaria-kluisbergen/",
    "title": "Van zwembadparadijs naar natuurgebied: voormalig Recreatieoord Kluisbos onherkenbaar",
@@ -4946,6 +5142,52 @@
     {
      "v": 4,
      "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.kQOjpOAk9",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/amerikaanse-rechter/",
+   "title": "Amerikaanse rechter houdt executie van man tegen die 13 mensen doodschoot in Texas",
+   "published": "2026-11-30T23:47:58+01:00",
+   "first_seen": "2026-12-01T12:05:08+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 2009,
+     "t": "2009"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2009,
+     "t": "2009"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
     }
    ],
    "money": []
