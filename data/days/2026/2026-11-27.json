@@ -2475,6 +2475,28 @@
    ]
   },
   {
+   "id": "p.Nv39K5dOl",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/gebouw-geevacueerd-na-gaslek-aan-de-naamsepoort/",
+   "title": "Gebouw geëvacueerd na gaslek aan de Naamsepoort in Elsene",
+   "published": "2026-11-27T11:45:00+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.8epLqXNQJ",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/brussel-start-met-proefproject-met-autonome-elektrische-bestelwa/",
    "title": "Brussel start met proefproject met zelfrijdende elektrische bestelwagens",
@@ -2556,6 +2578,48 @@
     {
      "v": 77,
      "t": "77"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.w70LGloKJ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/schuiferskapelle-tielt-bereik-slecht-internet-televisie-buurtbew/",
+   "title": "Inwoners Schuiferskapelle klagen over internetproblemen: \"Voetbalmatch op tv duurt 45 minuten langer en geen thuiswerk mogelijk\"",
+   "published": "2026-11-27T12:05:09+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
     }
    ],
    "money": []
@@ -3336,6 +3400,36 @@
     {
      "v": 404,
      "t": "404"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.VLNa8p5mE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/kerk-meulebeke-zondag-opnieuw-open-misviering-klokken-luiden-na/",
+   "title": "Sint-Amanduskerk in Meulebeke kan opnieuw klokken luiden na brand: zondag volgt 1e misviering",
+   "published": "2026-11-27T15:30:22+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 10,
+     "t": "10.30"
+    },
+    {
+     "v": 30,
+     "t": "10.30"
+    },
+    {
+     "v": 2,
+     "t": "2"
     }
    ],
    "money": []

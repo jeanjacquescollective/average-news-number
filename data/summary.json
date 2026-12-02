@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-01T12:05:08+01:00",
+ "updated_at": "2026-12-02T09:57:39+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -829,9 +829,9 @@
     }
    },
    "articles": {
-    "count": 112,
-    "numbers": 2586,
-    "mean": 1183917778.1941,
+    "count": 114,
+    "numbers": 2674,
+    "mean": 1144955664.7704,
     "median": 26.0,
     "min": {
      "v": -24,
@@ -2129,10 +2129,10 @@
     }
    },
    "articles": {
-    "count": 102,
-    "numbers": 940,
-    "mean": 217340659.0776,
-    "median": 18.65,
+    "count": 105,
+    "numbers": 956,
+    "mean": 213703161.1265,
+    "median": 18.075,
     "min": {
      "v": -10,
      "t": "-10",
@@ -2227,10 +2227,10 @@
     }
    },
    "articles": {
-    "count": 51,
-    "numbers": 456,
-    "mean": 65875015752.5018,
-    "median": 21.0,
+    "count": 54,
+    "numbers": 470,
+    "mean": 63912781366.9379,
+    "median": 24.0,
     "min": {
      "v": 0,
      "t": "2.00",
@@ -2273,7 +2273,7 @@
     }
    },
    "articles": {
-    "count": 83,
+    "count": 84,
     "numbers": 907,
     "mean": 27694240.6258,
     "median": 20,
@@ -2319,15 +2319,15 @@
     }
    },
    "articles": {
-    "count": 38,
-    "numbers": 475,
-    "mean": 15161211563.0477,
-    "median": 20,
+    "count": 94,
+    "numbers": 1049,
+    "mean": 6928593582.0068,
+    "median": 24,
     "min": {
-     "v": 0,
-     "t": "0",
-     "title": "Frankrijk wordt steeds armer, maar de overheid kan niet meer helpen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/frankrijk-wordt-steeds-armer-maar-de-overheid-kan-niet-meer-hel/"
+     "v": -4.9,
+     "t": "-4,9",
+     "title": "2,4 graden kouder dan normaal en 8 (!) vorstdagen: vorige maand was de koudste november van deze eeuw",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/koudste-novembermaand-van-deze-eeuw/"
     },
     "max": {
      "v": 3600000000000,
@@ -2348,6 +2348,58 @@
     },
     "neutral": 0,
     "net": 420000
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "headlines": {
+    "count": 29,
+    "numbers": 15,
+    "mean": 10691713663.2667,
+    "median": 96,
+    "min": {
+     "v": 6,
+     "t": "6",
+     "title": "Minstens 6 doden bij Russische luchtaanval op busstation in Charkiv",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/minstens-6-doden-bij-russische-luchtaanval-op-busstation-in-char~1793644191149/"
+    },
+    "max": {
+     "v": 160000000000,
+     "t": "160 miljard",
+     "title": "Fortuin van 160 miljard en 60 jaar CEO: dit was 'beursorakel' Warren Buffett",
+     "url": "https://www.vrt.be/vrtnws/nl/2022/04/25/warren-buffett-portret/"
+    }
+   },
+   "articles": {
+    "count": 22,
+    "numbers": 280,
+    "mean": 5296749175.6054,
+    "median": 96.0,
+    "min": {
+     "v": 1,
+     "t": "één",
+     "title": "\"Nieuw historisch tijdperk\": wat betekent staatsbezoek van Kim Jong-un aan China?",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/een-nieuw-historisch-tijdperk-wat-betekent-het-staatsbezoek-v/"
+    },
+    "max": {
+     "v": 1200000000000,
+     "t": "1.200 miljard",
+     "title": "Amerikaanse beursgoeroe Warren Buffett (96) overleden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/amerikaanse-zakenman-en-investeerder-warren-buffet-96-overlede/"
+    }
+   },
+   "money": {
+    "count": 1,
+    "lost": 369000000,
+    "biggest_lost": {
+     "eur": 369000000,
+     "t": "369 miljoen euro",
+     "title": "Belgen verliezen recordbedrag van 369 miljoen euro aan oplichting: stijging met 35 procent",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/frauduleuze-transacties/"
+    },
+    "gained": 0,
+    "neutral": 0,
+    "net": -369000000
    }
   }
  ]

@@ -1,0 +1,2076 @@
+{
+ "date": "2026-12-02",
+ "headlines": [
+  {
+   "title": "Vaste energiecontracten worden goedkoper: is dit het moment om over te stappen?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/vaste-energiecontracten-in-december-goedkoper-moet-je-nu-overst/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Kind overleden na CO-vergiftiging in woning in Aalst, rest van gezin kritiek",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/aalst-kind-overleden-co-vergiftiging-osbroekstraat-gezin-kritiek/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Verdachte geïdentificeerd als Jean Claude Ledegen, DNA is na zijn dood afgenomen",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/verdachte-geidentificeerd-als-jean-claude-ledegen-dna-is-na-zij~1796120895522/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Stukje Belgische geschiedenis\": Rik Van Cauwelaert verkoopt zeldzame Ensor-ets met kritiek op Leopold II",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/veiling-zeldzame-ets-ensor-uit-collectie-rik-van-cauwelaert/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Fortuin van 160 miljard en 60 jaar CEO: dit was 'beursorakel' Warren Buffett",
+   "url": "https://www.vrt.be/vrtnws/nl/2022/04/25/warren-buffett-portret/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 160000000000,
+     "t": "160 miljard"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Amerikaanse beursgoeroe Warren Buffett (96) overleden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/amerikaanse-zakenman-en-investeerder-warren-buffet-96-overlede/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 96,
+     "t": "96"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Belgen verliezen recordbedrag van 369 miljoen euro aan oplichting: stijging met 35 procent",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/frauduleuze-transacties/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 369000000,
+     "t": "369 miljoen"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    }
+   ],
+   "money": [
+    {
+     "eur": 369000000,
+     "t": "369 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "oplichting",
+     "how": "sentence",
+     "ctx": "Belgen verliezen recordbedrag van 369 miljoen euro aan oplichting: stijging met 35 procent"
+    }
+   ]
+  },
+  {
+   "title": "'Dirty Tony' klaagt met verslavende chips winsthonger van voedingsindustrie aan: \"Jongeren moeten beter worden beschermd\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/voedingsindustrie-dirty-tony-docu/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Man (29) dood gevonden in woning in Gent, parket start onderzoek",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/gent-verdacht-overlijden-man-van-29-wondelgemstraat-parket/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 29,
+     "t": "29"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Nieuw historisch tijdperk\": wat betekent staatsbezoek van Kim Jong-un aan China?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/een-nieuw-historisch-tijdperk-wat-betekent-het-staatsbezoek-v/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Minstens 6 doden bij Russische luchtaanval op busstation in Charkiv",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/minstens-6-doden-bij-russische-luchtaanval-op-busstation-in-char~1793644191149/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Buurt in Ruisbroek in shock na nachtelijke explosie aan woning in Fabriekstraat",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/explosief-ontploft-aan-leegstaande-woning-in-ruisbroek-nemen-d/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nvidia-topman Huang stelt parlementsleden niet gerust met marathonverhoor: \"Bewust blind\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/ceo-nvidia-huang-zegt-geen-gevoelige-info-aan-chinese-spion-gege/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Vandaag wellicht geen bijeenkomst Arizona-partijvoorzitters",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/vandaag-wellicht-geen-bijeenkomst-arizonapartijvoorzitters~1796023339820/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Hoe Vooruit beseft dat de communicatie niet ideaal was (en Arizona alweer naar nieuwe adem op zoek is)",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/analyse-politieke-crisis/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Te duur en te niche\": kunstprojecten in Leuven oogsten opvallend veel kritiek van oppositie",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/kunst-leuven-kritiek-lijkwade-kunstboom-budget-financien-geld/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/vakkenkeuzes-in-de-lerarenopleiding/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "CIA had moordenaar van Kennedy jarenlang op de radar staan, stelt nieuw rapport van Congres",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/cia-had-moordenaar-van-john-f-kennedy-jaren-op-de-radar-staan/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "'Le Faux Soir': Spannende thriller over meest onwaarschijnlijke verzetsactie in Belgische geschiedenis",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/le-faux-soir-thriller-over-de-meest-onwaarschijnlijke-verzets/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Franse uitbater investeert 6,7 miljoen in luchthavens van Deurne en Oostende, maar er verdwijnen wel jobs",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/egis-investeringen-luchthaven-deurne-antwerpen-oostende/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 6700000,
+     "t": "6,7 miljoen"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "360 migranten uit Centraal-Amerika ontdekt in gesloten truck en loods in Mexico",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/mexico-migranten-truck/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 360,
+     "t": "360"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Klantgegevens HEMA gelekt na hack bij externe leverancier",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/hema-hacking/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Welke gebeurtenissen ontrolden zich in Antwerpen tussen 1992 en 1994? Een reconstructie",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/4-zaken-antwerpen/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 1992,
+     "t": "1992"
+    },
+    {
+     "v": 1994,
+     "t": "1994"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Hoe kon hij meer dan 30 jaar gewetenloos rondlopen?\": jeugdvriendin van Tania Van Kerkhoven geschokt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/jeugdvriendin-vicky-tania-van-kerkhoven-opgelucht-en-boos-over-z/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Moordenaar van Kim en Ken én van Tania Van Kerkhoven na 30 jaar wellicht gevonden: DNA-profiel geïdentificeerd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/kim-en-ken-tania-van-kerkhoven-dna-spoor/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Michael Caine (93) overleden, Britse acteur bekend van 'Get Carter' en 'Interstellar'",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/acteur-michael-caine-overleden-bekend-van-get-carter/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 93,
+     "t": "93"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Oud-minister-president van Franse Gemeenschap Philippe Monfils overleden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/oud-minister-president-van-franse-gemeenschap-philippe-monfils-o/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "De smaak van alcohol gekraakt? AI helpt alcoholvrij bier, wijn en gin naar het echte spul te doen smaken",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/alcoholvrij-bier-wijn-gin-onderzoek-smaak-kul-vib/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Boot met migranten kapseist voor kust van Mauritanië: \"Zeker 224 doden\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/doden-gekapseisde-boot-migranten-mauritanie/",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 224,
+     "t": "224"
+    }
+   ],
+   "money": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "p.KK89nW7jm",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/proces-arts-veldegem-toch-voor-correctionele-rechtbank/",
+   "title": "Kinderarts uit Veldegem die stiekem patiëntjes filmde, moet toch nog voor rechter verschijnen",
+   "published": "2026-12-02T05:15:26+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 2006,
+     "t": "2006"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2006,
+     "t": "2006"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pwG8KDY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/le-faux-soir-thriller-over-de-meest-onwaarschijnlijke-verzets/",
+   "title": "'Le Faux Soir': Spannende thriller over meest onwaarschijnlijke verzetsactie in Belgische geschiedenis",
+   "published": "2026-12-02T05:21:28+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 1943,
+     "t": "1943"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 1943,
+     "t": "1943"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 11,
+     "t": "Eleven"
+    },
+    {
+     "v": 11,
+     "t": "eleven"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvjYYMAK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/een-nieuw-historisch-tijdperk-wat-betekent-het-staatsbezoek-v/",
+   "title": "\"Nieuw historisch tijdperk\": wat betekent staatsbezoek van Kim Jong-un aan China?",
+   "published": "2026-12-02T05:25:13+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 2006,
+     "t": "2006"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 1991,
+     "t": "1991"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1961,
+     "t": "1961"
+    },
+    {
+     "v": 1970,
+     "t": "1970"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 7400000000,
+     "t": "7,4 miljard"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    }
+   ],
+   "money": [
+    {
+     "eur": 6364000000,
+     "t": "7,4 miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "gevonden",
+     "how": "article",
+     "ctx": "Dat is goed voor 7,4 miljard dollar in één jaar tijd, naar schatting meer dan een kwart van het volledige Noord-Koreaanse binnenlands product."
+    }
+   ]
+  },
+  {
+   "id": "p.w70aRanpE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/vakkenkeuzes-in-de-lerarenopleiding/",
+   "title": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO",
+   "published": "2026-12-02T05:34:22+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 484,
+     "t": "484"
+    },
+    {
+     "v": 66,
+     "t": "66"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1674,
+     "t": "1674"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pKMkVZ5",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/amerikaanse-zakenman-en-investeerder-warren-buffet-96-overlede/",
+   "title": "Amerikaanse beursgoeroe Warren Buffett (96) overleden",
+   "published": "2026-12-02T05:36:10+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 160000000000,
+     "t": "160 miljard"
+    },
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 1200000000000,
+     "t": "1.200 miljard"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1930,
+     "t": "1930"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 2010,
+     "t": "2010"
+    },
+    {
+     "v": 2006,
+     "t": "2006"
+    },
+    {
+     "v": 99,
+     "t": "99"
+    },
+    {
+     "v": 60000000000,
+     "t": "60 miljard"
+    },
+    {
+     "v": 47000000000,
+     "t": "47 miljard"
+    },
+    {
+     "v": 2034,
+     "t": "2034"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5500000000,
+     "t": "5,5 miljard"
+    },
+    {
+     "v": 4,
+     "t": "vier"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2016,
+     "t": "2016"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 96,
+     "t": "96"
+    }
+   ],
+   "money": [
+    {
+     "eur": 137600000000,
+     "t": "160 miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "waard",
+     "how": "article",
+     "ctx": "Buffett was een van de rijkste beleggers ter wereld, met een persoonlijk fortuin van ongeveer 160 miljard dollar."
+    },
+    {
+     "eur": 1032000000000,
+     "t": "1.200 miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "waard",
+     "how": "sentence",
+     "ctx": "Bij het sluiten van de beurs was het bedrijf zo'n 1.200 miljard dollar waard."
+    },
+    {
+     "eur": 51600000000,
+     "t": "60 miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "waard",
+     "how": "article",
+     "ctx": "Sindsdien gaf hij meer dan 60 miljard dollar weg."
+    },
+    {
+     "eur": 40420000000,
+     "t": "47 miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "kreeg",
+     "how": "sentence",
+     "ctx": "De grootste begunstigde was de stichting van Bill en Melinda Gates, die voor meer dan 47 miljard dollar aan Berkshire-aandelen kreeg."
+    },
+    {
+     "eur": 4730000000,
+     "t": "5,5 miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "schenkingen",
+     "how": "sentence",
+     "ctx": "Bovendien verhoogde hij eind november dit jaar zijn jaarlijkse schenkingen van zijn vermogen tot 5,5 miljard dollar."
+    }
+   ]
+  },
+  {
+   "id": "p.JN4nNBDvQ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/gentbrugge-e17-viaduct-brokkelbrug-de-werkvennootschap-onderzoek/",
+   "title": "Nog 7 alternatieven voor 'brokkelbrug' in Gentbrugge: in bijna alle scenario's verdwijnt E17-viaduct",
+   "published": "2026-12-02T06:00:00+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 90000,
+     "t": "90.000"
+    },
+    {
+     "v": 2002,
+     "t": "2002"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 780000000,
+     "t": "780 miljoen"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": [
+    {
+     "eur": 780000000,
+     "t": "780 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verdwijnt",
+     "how": "title",
+     "ctx": "Er komt met Gentspoort binnenkort immers al een werf van 780 miljoen euro aan."
+    }
+   ]
+  },
+  {
+   "id": "p.kQOa8ALAO",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/schepen-staat-open-voor-aanpassingen-na-ophef-over-terrassenpl/",
+   "title": "Na protest van cafébazen: schepen staat 'open voor aanpassingen' terrassenplan in Brusselse voetgangerszone",
+   "published": "2026-12-02T06:01:00+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.pAxaeGeNd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/kunst-leuven-kritiek-lijkwade-kunstboom-budget-financien-geld/",
+   "title": "\"Te duur en te niche\": kunstprojecten in Leuven\noogsten opvallend veel kritiek van oppositie",
+   "published": "2026-12-02T06:03:00+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 150000,
+     "t": "150.000"
+    },
+    {
+     "v": 300000000,
+     "t": "300 miljoen"
+    },
+    {
+     "v": 100000,
+     "t": "100.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 150000,
+     "t": "150.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "budgettair",
+     "how": "article",
+     "ctx": "Die 150.000 euro zou beter naar echte bomen of betere voetpaden gaan."
+    }
+   ]
+  },
+  {
+   "id": "p.APQ9ODJMo",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/frauduleuze-transacties/",
+   "title": "Frauduleuze transacties in 2025 goed voor 369 miljoen euro: 35 procent meer dan een jaar eerder",
+   "published": "2026-12-02T06:19:27+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 369000000,
+     "t": "369 miljoen"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 369000000,
+     "t": "369 miljoen"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 586000,
+     "t": "586.000"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 369000000,
+     "t": "369 miljoen"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 586000,
+     "t": "586.000"
+    },
+    {
+     "v": 2392,
+     "t": "2.392"
+    },
+    {
+     "v": 129,
+     "t": "129"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 452000,
+     "t": "452.000"
+    },
+    {
+     "v": 77,
+     "t": "77"
+    },
+    {
+     "v": 83,
+     "t": "83"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 216000000,
+     "t": "216 miljoen"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 307000000,
+     "t": "307 miljoen"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 47,
+     "t": "47"
+    },
+    {
+     "v": 87000,
+     "t": "87.000"
+    },
+    {
+     "v": 128000,
+     "t": "128.000"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2392,
+     "t": "2.392"
+    },
+    {
+     "v": 630,
+     "t": "630"
+    },
+    {
+     "v": 129,
+     "t": "129"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 153000000,
+     "t": "153 miljoen"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 207000000,
+     "t": "207 miljoen"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 9400000,
+     "t": "9,4 miljoen"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 18500000,
+     "t": "18,5 miljoen"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 51,
+     "t": "51"
+    },
+    {
+     "v": 38,
+     "t": "38"
+    },
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    }
+   ],
+   "money": [
+    {
+     "eur": 369000000,
+     "t": "369 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "fraude",
+     "how": "article",
+     "ctx": "Frauduleuze transacties in 2025 goed voor 369 miljoen euro: 35 procent meer dan een jaar eerder"
+    },
+    {
+     "eur": 369000000,
+     "t": "369 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "In 2025 is de totale waarde van de gemelde frauduleuze geldtransacties in België met 35 procent gestegen tot 369 miljoen euro."
+    },
+    {
+     "eur": 2392,
+     "t": "2.392 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "schade",
+     "how": "sentence",
+     "ctx": "Overschrijvingsfraude komt minder vaak voor dan kaartfraude, maar de schade is groter: gemiddeld 2.392 euro per frauduleuze overschrijving tegenover 129 euro per frauduleuze kaartbetaling."
+    },
+    {
+     "eur": 129,
+     "t": "129 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "schade",
+     "how": "sentence",
+     "ctx": "Overschrijvingsfraude komt minder vaak voor dan kaartfraude, maar de schade is groter: gemiddeld 2.392 euro per frauduleuze overschrijving tegenover 129 euro per frauduleuze kaartbetaling."
+    },
+    {
+     "eur": 216000000,
+     "t": "216 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "De waarde van frauduleuze overschrijvingen steeg van ongeveer 216 miljoen euro in 2024 naar 307 miljoen euro in 2025."
+    },
+    {
+     "eur": 307000000,
+     "t": "307 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "De waarde van frauduleuze overschrijvingen steeg van ongeveer 216 miljoen euro in 2024 naar 307 miljoen euro in 2025."
+    },
+    {
+     "eur": 630,
+     "t": "630 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "fraude",
+     "how": "article",
+     "ctx": "Gemiddeld ging het in 2025 om 2.392 euro per frauduleuze elektronische overschrijving, tegenover 630 euro per frauduleuze geldopname en 129 euro per frauduleuze kaartbetaling."
+    },
+    {
+     "eur": 153000000,
+     "t": "153 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verloren",
+     "how": "sentence",
+     "ctx": "Het bedrag dat daardoor verloren ging, steeg van ongeveer 153 miljoen euro in 2024 naar 207 miljoen euro in 2025."
+    },
+    {
+     "eur": 207000000,
+     "t": "207 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verloren",
+     "how": "sentence",
+     "ctx": "Het bedrag dat daardoor verloren ging, steeg van ongeveer 153 miljoen euro in 2024 naar 207 miljoen euro in 2025."
+    },
+    {
+     "eur": 9400000,
+     "t": "9,4 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "fraude",
+     "how": "sentence",
+     "ctx": "Het bedrag dat verloren ging door fraude waarbij de betaler werd misleid, is bijna verdubbeld: van ongeveer 9,4 miljoen euro in 2024 tot 18,5 miljoen euro in 2025."
+    },
+    {
+     "eur": 18500000,
+     "t": "18,5 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "fraude",
+     "how": "sentence",
+     "ctx": "Het bedrag dat verloren ging door fraude waarbij de betaler werd misleid, is bijna verdubbeld: van ongeveer 9,4 miljoen euro in 2024 tot 18,5 miljoen euro in 2025."
+    }
+   ]
+  },
+  {
+   "id": "p.11paOw5Q9",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/inbraak-brandweerkazerne-rijkevorsel-hydraulische-schaar/",
+   "title": "Inbrekers stelen hydraulische schaar uit brandweerkazerne in Rijkevorsel: \"Een echte plaag al in Nederland\"",
+   "published": "2026-12-02T06:34:06+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.5wa9LLZ7m",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/veiling-zeldzame-ets-ensor-uit-collectie-rik-van-cauwelaert/",
+   "title": "\"Stukje Belgische geschiedenis\": Rik Van Cauwelaert verkoopt zeldzame Ensor-ets met kritiek op Leopold II",
+   "published": "2026-12-02T06:45:46+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1889,
+     "t": "1889"
+    },
+    {
+     "v": 1929,
+     "t": "1929"
+    },
+    {
+     "v": 1860,
+     "t": "1860"
+    },
+    {
+     "v": 1949,
+     "t": "1949"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1889,
+     "t": "1889"
+    },
+    {
+     "v": 35000,
+     "t": "35.000"
+    },
+    {
+     "v": 40000,
+     "t": "40.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1880,
+     "t": "1880"
+    },
+    {
+     "v": 1890,
+     "t": "1890"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1929,
+     "t": "1929"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    }
+   ],
+   "money": [
+    {
+     "eur": 40000,
+     "t": "40.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "Geschatte waarde: 35.000 tot 40.000 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.5wa990ONR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/gemeenten-verzetten-zich-tegen-stijgende-kosten-door-werklooshei/",
+   "title": "Brusselse gemeenten luiden alarmbel: hervorming werkloosheid duwt begrotingen in het rood",
+   "published": "2026-12-02T07:22:00+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 37564,
+     "t": "37.564"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 3700000,
+     "t": "3,7 miljoen"
+    },
+    {
+     "v": 16000000,
+     "t": "16 miljoen"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": [
+    {
+     "eur": 3700000,
+     "t": "3,7 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "tekort",
+     "how": "sentence",
+     "ctx": "De gemeente legt een begroting voor met een tekort van 3,7 miljoen euro."
+    },
+    {
+     "eur": 16000000,
+     "t": "16 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verloren",
+     "how": "article",
+     "ctx": "Zij sprak eerder van liefst 16 miljoen euro aan meerkosten voor Molenbeek, verspreid over 3 jaar."
+    }
+   ]
+  },
+  {
+   "id": "p.ew4aEkWeE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/kanaal-beverlo-leopoldsburg-onbevaarbaar-bodemplanten-te-zuiver/",
+   "title": "Jeugdbeweging en jachthaven slaan alarm omdat Kanaal naar Beverlo in Leopoldsburg bijna onbevaarbaar is",
+   "published": "2026-12-02T07:33:29+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Gvo9vvv65",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/beveren-kruibeke-zwijndrecht-voorbereidingen-treffen-omvorming-t/",
+   "title": "Van Beveren-Kruibeke-Zwijndrecht naar Terwaas: gemeente bereidt zich voor op nieuwe naam",
+   "published": "2026-12-02T07:45:11+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.93p99BKwP",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/oostkamp-besparingen-geen-zwembad/",
+   "title": "Geen nieuw zwembad, maar ook geen verhoogde belastingen: Oostkamp maakt besparingen bekend",
+   "published": "2026-12-02T08:18:50+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 2200000,
+     "t": "2,2 miljoen"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 20,
+     "t": "twintig"
+    },
+    {
+     "v": 2200000,
+     "t": "2,2 miljoen"
+    },
+    {
+     "v": 9800000,
+     "t": "9,8 miljoen"
+    },
+    {
+     "v": 11000000,
+     "t": "11 miljoen"
+    },
+    {
+     "v": 13000000,
+     "t": "13 miljoen"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 500000,
+     "t": "een half miljoen"
+    },
+    {
+     "v": 2031,
+     "t": "2031"
+    },
+    {
+     "v": 4500000,
+     "t": "4,5 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2200000,
+     "t": "2,2 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "sentence",
+     "ctx": "De gemeente krijgt 2,2 miljoen euro minder van de Vlaamse overheid dan verwacht."
+    },
+    {
+     "eur": 9800000,
+     "t": "9,8 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "tekort",
+     "how": "sentence",
+     "ctx": "\"Zonder maatregelen zou het meerjarenplan geconfronteerd worden met een tekort van ongeveer 9,8 miljoen euro\", zegt burgemeester de Keyser."
+    },
+    {
+     "eur": 11000000,
+     "t": "11 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "Aanvankelijk zou de bouw van het nieuwe zwembad 11 miljoen euro kosten, maar intussen werd de bouwkost al op 13 miljoen euro geschat."
+    },
+    {
+     "eur": 13000000,
+     "t": "13 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "Aanvankelijk zou de bouw van het nieuwe zwembad 11 miljoen euro kosten, maar intussen werd de bouwkost al op 13 miljoen euro geschat."
+    },
+    {
+     "eur": 1000000,
+     "t": "1 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "exploitatietekort",
+     "how": "sentence",
+     "ctx": "\"Daarnaast moeten we rekening houden met een geraamd jaarlijks exploitatietekort van ongeveer 1 miljoen euro."
+    },
+    {
+     "eur": 500000,
+     "t": "een half miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "Oostkamp gaf al een half miljoen euro uit aan de voorbereiding van het zwembad, maar die investering gaat niet verloren, zegt de gemeente."
+    },
+    {
+     "eur": 4500000,
+     "t": "4,5 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "belastingen",
+     "how": "title",
+     "ctx": "\"Het aangepaste meerjarenplan voorziet tegen eind 2031 een buffer van ongeveer 4,5 miljoen euro\", zegt de Keyser."
+    }
+   ]
+  },
+  {
+   "id": "p.y31aRYK7B",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/gent-verdacht-overlijden-man-van-29-wondelgemstraat-parket/",
+   "title": "Man (29) dood gevonden in woning in Gent, parket start onderzoek",
+   "published": "2026-12-02T08:27:25+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 29,
+     "t": "29"
+    },
+    {
+     "v": 29,
+     "t": "29"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1d9BGR1W",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/explosief-ontploft-aan-leegstaande-woning-in-ruisbroek-nemen-d/",
+   "title": "Buurt in Ruisbroek in shock na nachtelijke explosie aan woning in Fabriekstraat",
+   "published": "2026-12-02T08:30:46+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqOG9GYl6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/egis-investeringen-luchthaven-deurne-antwerpen-oostende/",
+   "title": "Franse uitbater investeert 6,7 miljoen in luchthavens van Deurne en Oostende, maar er verdwijnen wel jobs",
+   "published": "2026-12-02T08:55:09+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 6700000,
+     "t": "6,7 miljoen"
+    },
+    {
+     "v": 6700000,
+     "t": "6,7 miljoen"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 3300000,
+     "t": "3,3 miljoen"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    }
+   ],
+   "money": [
+    {
+     "eur": 6700000,
+     "t": "6,7 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "sentence",
+     "ctx": "Egis, de Franse uitbater van de luchthavens van Deurne en Oostende, investeert 6,7 miljoen euro in beide luchthavens."
+    },
+    {
+     "eur": 3300000,
+     "t": "3,3 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeringskrediet",
+     "how": "sentence",
+     "ctx": "\"Het gaat om 3,3 miljoen euro aan kapitaalsverhoging en het andere deel in de vorm van een overbruggings- en investeringskrediet\", legt Nathan De Valck uit, CEO van de luchthaven in Deurne."
+    }
+   ]
+  },
+  {
+   "id": "p.LNWG60eOB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/vaste-energiecontracten-in-december-goedkoper-moet-je-nu-overst/",
+   "title": "Vaste energiecontracten worden goedkoper: is dit het moment om over te stappen?",
+   "published": "2026-12-02T09:12:40+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 309,
+     "t": "309"
+    },
+    {
+     "v": 834,
+     "t": "834"
+    },
+    {
+     "v": 1400,
+     "t": "1.400"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 84,
+     "t": "84"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 84,
+     "t": "84"
+    },
+    {
+     "v": 67,
+     "t": "67"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 140,
+     "t": "140"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1180,
+     "t": "1.180"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 131,
+     "t": "131"
+    },
+    {
+     "v": 179,
+     "t": "179"
+    },
+    {
+     "v": 700000,
+     "t": "700.000"
+    },
+    {
+     "v": 700,
+     "t": "700"
+    }
+   ],
+   "money": [
+    {
+     "eur": 309,
+     "t": "309 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "Voor een gezin met een gemiddeld verbruik kost een vast elektriciteitscontract nog altijd 309 euro per jaar meer dan op de tariefkaarten van maart, toen de oorlog in het Midden-Oosten nog niet in de prijzen zat."
+    },
+    {
+     "eur": 834,
+     "t": "834 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daling",
+     "how": "article",
+     "ctx": "Voor gas is het verschil 834 euro per jaar."
+    },
+    {
+     "eur": 1400,
+     "t": "1.400 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daling",
+     "how": "article",
+     "ctx": "Vorige maand lag dat nog hoger: toen betaalde een gezin met een nieuw vast contract zo'n 1.400 euro per jaar meer dan in maart."
+    },
+    {
+     "eur": 100,
+     "t": "100 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daling",
+     "how": "article",
+     "ctx": "Daar piekte de gasprijs eind oktober op meer dan 100 euro per megawattuur, het hoogste niveau in bijna 4 jaar."
+    },
+    {
+     "eur": 84,
+     "t": "84 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "gezakt",
+     "how": "sentence",
+     "ctx": "Intussen is die prijs gezakt naar zo'n 84 euro, bijna 12 procent minder dan een maand eerder."
+    },
+    {
+     "eur": 140,
+     "t": "140 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daling",
+     "how": "article",
+     "ctx": "Bij sommige contracten gaat het om meer dan 140 euro per jaar."
+    },
+    {
+     "eur": 1180,
+     "t": "1.180 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daling",
+     "how": "article",
+     "ctx": "Vergelijk dus goed en stap eventueel over, want je kan maar liefst 1.180 euro besparen door van het duurste naar het goedkoopste vaste energiecontract over te stappen."
+    },
+    {
+     "eur": 179,
+     "t": "179 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daling",
+     "how": "article",
+     "ctx": "In 2025 betaalden Vlaamse gezinnen met een vast contract nog gemiddeld 131 euro meer voor stroom en 179 euro meer voor gas dan met een variabel contract."
+    },
+    {
+     "eur": 700,
+     "t": "700 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daling",
+     "how": "article",
+     "ctx": "Dat nakijken loont: volgens de federale energiewaakhond CREG betalen 700.000 Belgische gezinnen gemiddeld 700 euro per jaar te veel voor stroom en gas."
+    }
+   ]
+  },
+  {
+   "id": "p.M9mG6B8Ya",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/beersel-dworp-lot-jaarmarkten-financien-geld-organisatie-subsidi/",
+   "title": "Jaarmarkten van Dworp en Lot hebben het financieel moeilijk en vragen meer steun",
+   "published": "2026-12-02T09:17:04+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 14000,
+     "t": "14.000"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 94000,
+     "t": "94.000"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": [
+    {
+     "eur": 6000,
+     "t": "6.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "title",
+     "ctx": "Het gaat om maximaal 6.000 euro, maar dat bedrag is al jaren hetzelfde."
+    },
+    {
+     "eur": 14000,
+     "t": "14.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verlies",
+     "how": "sentence",
+     "ctx": "Vorig jaar kampte de jaarmarkt met een verlies van 14.000 euro."
+    },
+    {
+     "eur": 94000,
+     "t": "94.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "title",
+     "ctx": "\"Vorig jaar liepen de uitgaven op tot 94.000 euro voor onze jaarmarkt van 5 dagen."
+    }
+   ]
+  },
+  {
+   "id": "p.w70a90Dkp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/aalst-kind-overleden-co-vergiftiging-osbroekstraat-gezin-kritiek/",
+   "title": "Kind overleden na CO-vergiftiging in woning in Aalst, rest van gezin kritiek",
+   "published": "2026-12-02T09:20:45+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqabGmeo",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/brugge-cruisetoeristen-taks-belastingen/",
+   "title": "Brugge heft vanaf 2027 taks op cruisetoeristen om druk van massatoerisme te verlagen",
+   "published": "2026-12-02T09:42:24+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 8000000,
+     "t": "8 miljoen"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 12.5,
+     "t": "12,5"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": [
+    {
+     "eur": 4,
+     "t": "4 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "belasting",
+     "how": "sentence",
+     "ctx": "Cruisetoeristen zullen vanaf volgend jaar 4 euro belasting betalen in Brugge."
+    },
+    {
+     "eur": 5,
+     "t": "5 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "taks",
+     "how": "sentence",
+     "ctx": "In 2028 stijgt de taks naar 5 euro en een jaar later naar 6 euro."
+    },
+    {
+     "eur": 6,
+     "t": "6 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "taks",
+     "how": "sentence",
+     "ctx": "In 2028 stijgt de taks naar 5 euro en een jaar later naar 6 euro."
+    },
+    {
+     "eur": 24,
+     "t": "24 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "taks",
+     "how": "title",
+     "ctx": "\"Amsterdam en Barcelona spannen de kroon met respectievelijk 15 en 24 euro."
+    },
+    {
+     "eur": 12.5,
+     "t": "12,5 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "belasting",
+     "how": "sentence",
+     "ctx": "\"In 2029 zal de totale belasting per cruisetoerist 12,5 euro bedragen, beduidend meer dan de logiestaks dus."
+    }
+   ]
+  }
+ ]
+}

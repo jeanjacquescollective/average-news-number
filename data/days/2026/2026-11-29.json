@@ -1260,6 +1260,76 @@
    "money": []
   },
   {
+   "id": "p.OvknPbWJy",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/gezocht-tekst-van-gestolen-gedenkplaat/",
+   "title": "Gezocht: tekst van gestolen gedenkplaat",
+   "published": "2026-11-29T11:58:35+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 1942,
+     "t": "1942"
+    },
+    {
+     "v": 1944,
+     "t": "1944"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.93pYoemBb",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/bestuurder-rijdt-door-werf-in-ossel-en-pas-aangelegde-klinkers-s/",
+   "title": "Bestuurder rijdt door werf in Ossel en rijdt pas aangelegde klinkers stuk",
+   "published": "2026-11-29T12:55:34+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 21,
+     "t": "21.40"
+    },
+    {
+     "v": 40,
+     "t": "21.40"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": [
+    {
+     "eur": 50000,
+     "t": "50.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kostte",
+     "how": "sentence",
+     "ctx": "De herstelling kostte meer dan 50.000 euro en duurde bijna 3 jaar."
+    }
+   ]
+  },
+  {
    "id": "p.WkjnNM0L7",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/brand-hasselt/",
    "title": "Uitslaande brand in hangar in Hasselt, brandweer moet opflakkeringen urenlang nablussen",
@@ -1302,6 +1372,51 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.GvoOa9wEy",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/ocmw-voorzitter-in-molenbeek-ahmed-el-khannouss-slachtoffer-van/",
+   "title": "OCMW-voorzitter Ahmed El Khannouss toch geen slachtoffer van fraude: \"Misverstand\"",
+   "published": "2026-11-29T13:12:19+01:00",
+   "first_seen": "2026-12-02T09:57:39+01:00",
+   "numbers": [
+    {
+     "v": 600,
+     "t": "600"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 600,
+     "t": "600"
+    }
+   ],
+   "money": [
+    {
+     "eur": 600,
+     "t": "600 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "fraude",
+     "how": "sentence",
+     "ctx": "Hij dacht dat hij het slachtoffer was van fraude nadat er in verschillende transacties voor 600 euro van zijn bankkaart ging."
+    },
+    {
+     "eur": 70,
+     "t": "70 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verdwenen",
+     "how": "sentence",
+     "ctx": "\"Gedurende een drietal maanden verdwenen kleine bedragen tussen de 20 en 70 euro van mijn rekening\", zo legde hij uit aan BRUZZ."
+    }
+   ]
   },
   {
    "id": "p.aDeMRZkAJ",
