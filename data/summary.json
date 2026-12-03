@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-02T09:57:39+01:00",
+ "updated_at": "2026-12-03T12:26:09+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 84,
-    "numbers": 907,
-    "mean": 27694240.6258,
-    "median": 20,
+    "count": 85,
+    "numbers": 916,
+    "mean": 56679782.04,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -2319,10 +2319,10 @@
     }
    },
    "articles": {
-    "count": 94,
-    "numbers": 1049,
-    "mean": 6928593582.0068,
-    "median": 24,
+    "count": 95,
+    "numbers": 1056,
+    "mean": 6882665408.9727,
+    "median": 26.0,
     "min": {
      "v": -4.9,
      "t": "-4,9",
@@ -2371,15 +2371,15 @@
     }
    },
    "articles": {
-    "count": 22,
-    "numbers": 280,
-    "mean": 5296749175.6054,
-    "median": 96.0,
+    "count": 59,
+    "numbers": 654,
+    "mean": 2543081584.9734,
+    "median": 49.0,
     "min": {
-     "v": 1,
-     "t": "één",
-     "title": "\"Nieuw historisch tijdperk\": wat betekent staatsbezoek van Kim Jong-un aan China?",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/een-nieuw-historisch-tijdperk-wat-betekent-het-staatsbezoek-v/"
+     "v": 0,
+     "t": "000",
+     "title": "\"Vodje papier\": verbod van Europa op 'nudify'-apps is een feit (toch blijven ze beschikbaar in België)",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/nudify-apps-nog-steeds-beschikbaar-ondanks-europees-verbod/"
     },
     "max": {
      "v": 1200000000000,
@@ -2400,6 +2400,58 @@
     "gained": 0,
     "neutral": 0,
     "net": -369000000
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "headlines": {
+    "count": 27,
+    "numbers": 16,
+    "mean": 3210.3125,
+    "median": 47.5,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Na Most Wanted-oproep: 1 van veroordeelde broers voor home invasion in Bocholt opgepakt in Nederland",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/most-wanted-voortvluchtige-youssef-masoudi-opgepakt-in-nederland/"
+    },
+    "max": {
+     "v": 29000,
+     "t": "29.000",
+     "title": "Unieke verkoopakte van 33 Rubens-schilderijen uit 1642 gaat onder de hamer: \"29.000 florijnen was een fortuin\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/veiling-notariele-akte-1642-rubens-antwerpen-schilderijen/"
+    }
+   },
+   "articles": {
+    "count": 43,
+    "numbers": 402,
+    "mean": 856543.653,
+    "median": 30.0,
+    "min": {
+     "v": 0.9,
+     "t": "0,9",
+     "title": "Veiling Hoogstraten en BelOrta geven 1.000 ton groenten en fruit aan voedselbanken",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/1000-ton-groenten-gered-belorta-hoogstraten-voedselbank/"
+    },
+    "max": {
+     "v": 245000000,
+     "t": "245 miljoen",
+     "title": "Van vulkaanpad tot Wakanda-lipvis: honderden nieuwe dier- en plantensoorten beschreven in oosten Afrika",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/940-nieuwe-dier-en-plantensoorten-ontdekt-in-het-oosten-van-afr/"
+    }
+   },
+   "money": {
+    "count": 1,
+    "lost": 0,
+    "gained": 869,
+    "biggest_gained": {
+     "eur": 869,
+     "t": "869 euro",
+     "title": "Stroomprijzen gaan straks door het dak: piek tot 869 euro per MWh tussen 18 uur en 19 uur",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/stroomprijzen-gaan-straks-door-het-dak-piek-tot-869-euro-per-mw~1774343778229/"
+    },
+    "neutral": 0,
+    "net": 869
    }
   }
  ]
