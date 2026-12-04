@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-04T08:22:29+01:00",
+ "updated_at": "2026-12-04T17:16:53+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 86,
-    "numbers": 918,
-    "mean": 56556296.7022,
-    "median": 20.0,
+    "count": 87,
+    "numbers": 921,
+    "mean": 56372074.3579,
+    "median": 20,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -2319,10 +2319,10 @@
     }
    },
    "articles": {
-    "count": 96,
-    "numbers": 1065,
-    "mean": 6824502041.5832,
-    "median": 26,
+    "count": 97,
+    "numbers": 1084,
+    "mean": 6704884391.9033,
+    "median": 26.0,
     "min": {
      "v": -4.9,
      "t": "-4,9",
@@ -2457,10 +2457,10 @@
   {
    "date": "2026-12-04",
    "headlines": {
-    "count": 24,
-    "numbers": 16,
-    "mean": 639832.4375,
-    "median": 181.5,
+    "count": 44,
+    "numbers": 24,
+    "mean": 426562.75,
+    "median": 10.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -2475,10 +2475,10 @@
     }
    },
    "articles": {
-    "count": 17,
-    "numbers": 203,
-    "mean": 1407935.1586,
-    "median": 18,
+    "count": 80,
+    "numbers": 793,
+    "mean": 3730594.7823,
+    "median": 16,
     "min": {
      "v": 0,
      "t": "0",
@@ -2486,10 +2486,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/1-op-de-5-vlaamse-gezinnen-kan-onverwachte-uitgave-van-1-000-eur/"
     },
     "max": {
-     "v": 95000000,
-     "t": "95 miljoen",
-     "title": "\"Je iPhone luistert de hele dag mee\": verhaal dat viraal gaat, klopt niet",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/11/26/factcheck-live-luisteren-bij-iphone/"
+     "v": 1255000000,
+     "t": "1,255 miljard",
+     "title": "Nieuwste staatsbon brengt half miljard euro op",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/nieuwste-staatsbon-brengt-half-miljard-euro-op/"
     }
    },
    "money": {
