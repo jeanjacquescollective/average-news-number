@@ -1,0 +1,1330 @@
+{
+ "date": "2026-12-04",
+ "headlines": [
+  {
+   "title": "Na chaotische dag in de Wetstraat groeit binnen de regering kritiek op premier De Wever: \"Vooral op zijn rol als manager\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/binnen-de-regering-groeit-de-kritiek-op-premier-bart-de-wever/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Pilootproject met 500 internationale troepen in Gaza gaat komende weken van start: \"Grootste stap van afgelopen maanden\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-troepen-in-gaza-gaat-komend~1787143375321/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 500,
+     "t": "500"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "1 op de 5 Vlaamse gezinnen kan onverwachte uitgave van 1.000 euro niet betalen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/1-op-de-5-vlaamse-gezinnen-kan-onverwachte-uitgave-van-1-000-eur/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1000,
+     "t": "1.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "1 op de 5 Vlaamse gezinnen kan onverwachte uitgave van 1.000 euro niet betalen"
+    }
+   ]
+  },
+  {
+   "title": "1, 2, 3 of meer: hoeveel seks per week is 'voldoende' seks?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/1-2-3-of-meer-hoeveel-seks-per-week-is-voldoende-seks/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Je iPhone luistert de hele dag mee\": verhaal dat viraal gaat, klopt niet",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/26/factcheck-live-luisteren-bij-iphone/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Antwerpse parket pleit voor afschaffing van verjaringstermijn in moordzaken",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/antwerpse-parket-pleit-voor-afschaffing-van-verjaringstermijn-in~1796120895522/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Zendaya noemt Tom Holland voor het eerst haar echtgenoot: “Zonder zijn alcoholstop zouden we niet dezelfde toekomst hebben\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/zendaya-vogue-interview/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Vraag naar cybersecurity-specialisten in Vlaanderen stijgt fors: \"Onderwijsinstellingen en bedrijven moeten nauwer samenwerken\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/stijging-vraag-cybersecurity-specialisten-vacatures-hacking/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Watou of Kerstmagie? Dit zijn onze 5 weekendtips",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/weekendtips-5-6-december-museum-plantin-moretus-watou-wintert/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Vooruit wil dan toch verder onderhandelen over begroting, Rousseau: \"Als premier in conclaaf wil, zullen we gaan\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/vooruit-wil-dan-toch-verder-onderhandelen-over-begroting-rousse~1796023339820/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "NASA-medewerker die wiel van maanrover steelt en op Facebook Marketplace plaatst, riskeert 231.000 euro boete en 10 jaar cel",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/medewerker-van-nasa-die-wiel-van-maanrover-steelt-en-op-facebook/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 231000,
+     "t": "231.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": [
+    {
+     "eur": 231000,
+     "t": "231.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "riskeert",
+     "how": "sentence",
+     "ctx": "NASA-medewerker die wiel van maanrover steelt en op Facebook Marketplace plaatst, riskeert 231.000 euro boete en 10 jaar cel"
+    }
+   ]
+  },
+  {
+   "title": "\"Het leven speelt zich af in cafés\": horecasector vraagt Vooruit om beleid te wijzigen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/horeca-campagne-vooruit/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Fransman aangehouden na achtervolging van Nederland tot file op Antwerpse ring: 103 kilo MDMA in zijn auto gevonden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/bestuurder-gevlucht-met-103-kilogram-mdma/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 103,
+     "t": "103"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Nvidia-CEO geeft toe dat hij al in 2025 waarschuwingen kreeg over chipsmokkel",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/nvidia-ceo-jensen-huang-verschijnt-voor-senaat/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 2025,
+     "t": "2025"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Trump ziet \"bewijs\" van politieke inmenging na onverwachts vertrek van voorzitter Nobelprijscomité",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/trump-ziet-bewijs-van-politieke-inmenging-na-onverwachts-vertr~1759742249381/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Voorwaardelijke straf voor man die flamingo steelt en meeneemt naar zijn hotelkamer in Las Vegas",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/voorwaardelijke-straf-voor-man-die-flamingo-steelt-in-las-vegas/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Democraten halen 260e zetel in Amerikaans Huis binnen, hoogste aantal sinds 1990",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/democraten-halen-260e-zetel-in-amerikaans-huis-binnen-hoogste-a~1792770744209/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 260,
+     "t": "260"
+    },
+    {
+     "v": 1990,
+     "t": "1990"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Wall Street Journal: \"Rubio zei tegen NAVO-toplui dat Rusland niet serieus is over vredesonderhandelingen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/wall-street-journal-rubio-zei-tegen-navotoplui-dat-rusland-ni~1793644191149/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Hoe gaat het onderzoek naar Jean Claude Ledegen nu verder? \"Dit is nog maar het startpunt\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/onderzoek-ledegen-kwartier/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Kunnen zedenfeiten van de ene op de andere dag stoppen? \"Behandeling en opvolging zijn cruciaal\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/zedenfeiten-stoppen-psychiater-jean-claude-ledegen/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Kasteel van Heers gestabiliseerd met 10 miljoen subsidie, Herita zoekt investeerders voor rest van restauratie",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/grote-geldpot-voor-restauratie-kasteel-van-heers-is-op/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 10000000,
+     "t": "10 miljoen"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Verschillende verdachten opgepakt na dodelijke schietpartij in Oelegem",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/verdachten-schietpartij-oelegem/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Politie stelt 414 pv's op na illegale driftmeeting op vliegveld van Oostmalle: \"Anoniem verdwijnen? Vergeet het\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/414-pv-s-automeeting-oostmalle/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 414,
+     "t": "414"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Bovenop de oorlogsdoden is er de sluipmoordenaar asbest: Oekraïne riskeert komende decennia enorme gezondheidscrisis",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/oekraine-het-gevaar-van-asbest/",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [],
+   "money": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "p.pAxl1Oxad",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/voorwaardelijke-straf-voor-man-die-flamingo-steelt-in-las-vegas/",
+   "title": "Voorwaardelijke straf voor man die flamingo steelt en meeneemt naar zijn hotelkamer in Las Vegas",
+   "published": "2026-12-04T00:02:18+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.aDeGLxk3b",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/weekendtips-5-6-december-museum-plantin-moretus-watou-wintert/",
+   "title": "Watou of Kerstmagie? Dit zijn onze 5 weekendtips",
+   "published": "2026-12-04T05:14:37+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 450,
+     "t": "450"
+    },
+    {
+     "v": 1576,
+     "t": "1576"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2500000,
+     "t": "2,5 miljoen"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew4LovJEN",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/26/factcheck-live-luisteren-bij-iphone/",
+   "title": "\"Je iPhone luistert de hele dag mee\": verhaal dat viraal gaat, klopt niet",
+   "published": "2026-12-04T05:15:42+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 700000,
+     "t": "700.000"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 95000000,
+     "t": "95 miljoen"
+    },
+    {
+     "v": 87400000,
+     "t": "87,4 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 81700000,
+     "t": "95 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Begin 2025 stemde Apple ermee in om een Amerikaanse rechtszaak rond spraakassistent Siri voor 95 miljoen dollar (zo'n 87,4 miljoen euro) te schikken."
+    }
+   ]
+  },
+  {
+   "id": "p.6Kp7lEp9v",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/1-op-de-5-vlaamse-gezinnen-kan-onverwachte-uitgave-van-1-000-eur/",
+   "title": "1 op de 5 Vlaamse gezinnen kan onverwachte uitgave van 1.000 euro niet betalen",
+   "published": "2026-12-04T05:28:25+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 0,
+     "t": "0"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 0,
+     "t": "0"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 42,
+     "t": "42"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 41,
+     "t": "41"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    },
+    {
+     "v": 42,
+     "t": "42"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 41,
+     "t": "41"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 46,
+     "t": "46"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1000,
+     "t": "1.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "article",
+     "ctx": "1 op de 5 Vlaamse gezinnen kan onverwachte uitgave van 1.000 euro niet betalen"
+    }
+   ]
+  },
+  {
+   "id": "p.ew4mdJ8kB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/joodse-gemeenschap-antwerpen-chanoeka/",
+   "title": "Kaarsen aan de ramen en aardappelpannenkoeken op tafel: Joodse Antwerpenaren vieren 8 dagen lang Chanoeka",
+   "published": "2026-12-04T05:36:49+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dBQ39Jp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/1-2-3-of-meer-hoeveel-seks-per-week-is-voldoende-seks/",
+   "title": "1, 2, 3 of meer: hoeveel seks per week is 'voldoende' seks?",
+   "published": "2026-12-04T05:45:44+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1990,
+     "t": "1990"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1990,
+     "t": "1990"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2.2,
+     "t": "2,2"
+    },
+    {
+     "v": 1.5,
+     "t": "1,5"
+    },
+    {
+     "v": 2000,
+     "t": "2000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 1.2,
+     "t": "1,2"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 66,
+     "t": "66"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Nv3y1pye1",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/stijging-vraag-cybersecurity-specialisten-vacatures-hacking/",
+   "title": "Vraag naar cybersecurity-specialisten in Vlaanderen stijgt fors: \"Onderwijsinstellingen en bedrijven moeten nauwer samenwerken\"",
+   "published": "2026-12-04T06:00:00+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 105,
+     "t": "105"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 105,
+     "t": "105"
+    },
+    {
+     "v": 9,
+     "t": "negen"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 4000,
+     "t": "4.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 105,
+     "t": "105"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 4000,
+     "t": "4.000"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Gvo9xMjwe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/mogen-minderjarigen-een-fitnessabonnement-afsluiten-zonder-toest/",
+   "title": "Kan je kind zonder jouw toestemming een fitnessabonnement afsluiten? Wet geeft geen duidelijk antwoord",
+   "published": "2026-12-04T06:00:00+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 34.99,
+     "t": "34,99"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    }
+   ],
+   "money": [
+    {
+     "eur": 34.99,
+     "t": "34,99 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kostprijs",
+     "how": "article",
+     "ctx": "Daar kwam Karen pas achter toen ze de zichtrekening van haar zoon controleerde en doorhad dat er elke maand 34,99 euro van zijn rekening ging."
+    }
+   ]
+  },
+  {
+   "id": "p.ZWKY1ljO3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/zorggroep-orion-nieuw-woonzorgcentrum-turnhout/",
+   "title": "Potten op tafel en werken in de tuin: Turnhout krijgt nieuw woonzorgcentrum",
+   "published": "2026-12-04T06:03:50+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 2031,
+     "t": "2031"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mBByN8d",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/dansfeest-singles-eenzaamheid-schilde/",
+   "title": "Schilde brengt alleenstaanden aan het dansen op eerste editie van Schilde Soirée",
+   "published": "2026-12-04T06:04:10+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 18.3,
+     "t": "18.30"
+    },
+    {
+     "v": 22,
+     "t": "22.30"
+    },
+    {
+     "v": 30,
+     "t": "22.30"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": [
+    {
+     "eur": 10,
+     "t": "10 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kostte",
+     "how": "sentence",
+     "ctx": "Het feest duurde van 18.30 tot 22.30 uur en kostte 10 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.xZYLLamB4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/vertrouwensbreuk-tussen-leerkrachten-en-directie-van-don-bosco-i/",
+   "title": "Vertrouwensbreuk tussen leerkrachten en directie middelbare school Don Bosco in Genk: personeel vraagt strenger tuchtbeleid",
+   "published": "2026-12-04T06:35:30+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Nv3yywaaG",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/voormezele-politieachtervolging-franse-auto-arrestatie/",
+   "title": "Emma (13) ziet hoe politie Franse auto klem rijdt voor haar deur: \"We zijn dat hier niet gewoon\"",
+   "published": "2026-12-04T06:48:42+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 19,
+     "t": "19.30"
+    },
+    {
+     "v": 30,
+     "t": "19.30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.BlYEv7QB4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/jan-annemans-scheepvaartmuseum-baasrode-prijs-lion-francout/",
+   "title": "Jan Annemans werd blind, maar wint nu Lion-Francoutprijs als oprichter van scheepvaartmuseum Baasrode: \"Een bekroning\"",
+   "published": "2026-12-04T06:56:00+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 25000,
+     "t": "25.000"
+    },
+    {
+     "v": 25000,
+     "t": "25.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 25000,
+     "t": "25.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "wint",
+     "how": "title",
+     "ctx": "Die prijs gaat elk jaar naar een volledig blinde persoon die iets bijzonders doet voor de samenleving, en daar hangt 25.000 euro aan vast."
+    }
+   ]
+  },
+  {
+   "id": "p.qEN0KjBby",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/grote-geldpot-voor-restauratie-kasteel-van-heers-is-op/",
+   "title": "Kasteel van Heers gestabiliseerd met 10 miljoen subsidie, Herita zoekt investeerders voor rest van restauratie",
+   "published": "2026-12-04T07:09:42+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 10000000,
+     "t": "10 miljoen"
+    },
+    {
+     "v": 10000000,
+     "t": "10 miljoen"
+    },
+    {
+     "v": 2030,
+     "t": "2030"
+    },
+    {
+     "v": 40000000,
+     "t": "40 miljoen"
+    },
+    {
+     "v": 40000000,
+     "t": "40 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 10000000,
+     "t": "10 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "subsidie",
+     "how": "sentence",
+     "ctx": "De subsidie van 10 miljoen euro die erfgoedorganisatie Herita kreeg van de Vlaamse overheid voor de restauratie van het kasteel van Heers is op."
+    },
+    {
+     "eur": 40000000,
+     "t": "40 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "subsidie",
+     "how": "title",
+     "ctx": "Alleen voor het kasteel van Heers heb je al snel 40 miljoen euro nodig om het naar de staat van weleer te brengen"
+    }
+   ]
+  },
+  {
+   "id": "p.xZYLWPPN1",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/politie-polder-woning-drugs-binnenvallen/",
+   "title": "Politie valt binnen in woning in Zarren en vindt 15 kilogram cannabis en 33.000 euro cash",
+   "published": "2026-12-04T07:34:07+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 33000,
+     "t": "33.000"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 33000,
+     "t": "33.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 33000,
+     "t": "33.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    }
+   ],
+   "money": [
+    {
+     "eur": 33000,
+     "t": "33.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "gevonden",
+     "how": "article",
+     "ctx": "Politie valt binnen in woning in Zarren en vindt 15 kilogram cannabis en 33.000 euro cash"
+    }
+   ]
+  },
+  {
+   "id": "p.KK8B6Mee7",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/zendaya-vogue-interview/",
+   "title": "Zendaya prijst \"echtgenoot\" Tom Holland omdat hij stopte met drinken: \"Alcohol was een probleem voor onze toekomst\"",
+   "published": "2026-12-04T07:50:22+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "three"
+    },
+    {
+     "v": 3,
+     "t": "three"
+    },
+    {
+     "v": 3,
+     "t": "three"
+    },
+    {
+     "v": 7,
+     "t": "007"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.qEN0dRRbK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/bfs-europe-akkoord-sociaal-plan-werknemers-jobs-sluiting-afdelin/",
+   "title": "Werknemers die job verliezen bij BFS Europe in Oostrozebeke gaan akkoord met sociaal plan",
+   "published": "2026-12-04T08:04:15+01:00",
+   "first_seen": "2026-12-04T08:22:29+01:00",
+   "numbers": [
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  }
+ ]
+}
