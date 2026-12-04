@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-04T17:16:53+01:00",
+ "updated_at": "2026-12-05T00:22:09+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2475,10 +2475,10 @@
     }
    },
    "articles": {
-    "count": 80,
-    "numbers": 793,
-    "mean": 3730594.7823,
-    "median": 16,
+    "count": 97,
+    "numbers": 967,
+    "mean": 3119157.6095,
+    "median": 19,
     "min": {
      "v": 0,
      "t": "0",
@@ -2510,6 +2510,38 @@
     },
     "neutral": 0,
     "net": -230000
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "headlines": {
+    "count": 14,
+    "numbers": 7,
+    "mean": 31.2857,
+    "median": 20,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Gasfles ontploft in chalet langs Lozenweg in Hamont: 3 zwaargewonden, 1 persoon in levensgevaar",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/brand-lozerweg-hamont-levensgevaar-zwaargewonden/"
+    },
+    "max": {
+     "v": 81,
+     "t": "81",
+     "title": "Componist Ralph Siegel (81) overleden: de man achter ruim 20 Songfestivalinzendingen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/ralph-siegel-overleden-81-jaar/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
