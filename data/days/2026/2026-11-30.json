@@ -2056,6 +2056,189 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/zonder-overnachtingen-met-gsms-op-zak-en-ergens-in-brussel-be~1796023339820/",
+   "title": "LIVE Zonder overnachtingen, met gsm's op zak en ergens in Brussel: begrotingsconclaaf start maandag om 14 uur",
+   "published": "2026-11-30T08:41:21+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1400000,
+     "t": "1,4 miljoen"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 6500000,
+     "t": "6,5 miljoen"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1400000,
+     "t": "1,4 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "besparing",
+     "how": "sentence",
+     "ctx": "Concreet wordt de geplande besparing verminderd met 1,4 miljoen euro per jaar."
+    },
+    {
+     "eur": 6500000,
+     "t": "6,5 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "Premier",
+     "how": "article",
+     "ctx": "Oorspronkelijk moesten de archiefinstellingen vanaf 2027 6,5 miljoen euro inleveren, goed voor de helft van hun werkingsmiddelen."
+    }
+   ]
+  },
+  {
+   "id": "p.M9mnGjO0d",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/wapenbeurs-op-de-heizel-komt-dubbel-zo-groot-terug-in-april-2027/",
+   "title": "Wapenbeurs op de Heizel in Brussel komt dubbel zo groot terug in april 2027",
+   "published": "2026-11-30T09:18:00+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 17000,
+     "t": "17.000"
+    },
+    {
+     "v": 10000,
+     "t": "10.000"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.Nv3nDZA78",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/kluisbos-zwembad-natuur-cafetaria-kluisbergen/",
    "title": "Van zwembadparadijs naar natuurgebied: voormalig Recreatieoord Kluisbos onherkenbaar",
@@ -2258,6 +2441,79 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.lObj3VkdB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/minder-paleizen-meer-groen-zwembaden-en-noodopvang-dit-is-pla/",
+   "title": "Minder paleizen, meer groen, zwembaden en noodopvang: dit is plan B voor de Heizel",
+   "published": "2026-11-30T10:40:00+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "twintig"
+    },
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 300000000,
+     "t": "300 miljoen"
+    },
+    {
+     "v": 190000000,
+     "t": "190 miljoen"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    }
+   ],
+   "money": [
+    {
+     "eur": 300000000,
+     "t": "300 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "De investering in dat congrescentrum bedraagt 300 miljoen euro, waarvan minstens 190 miljoen euro overheidsgeld."
+    },
+    {
+     "eur": 190000000,
+     "t": "190 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "De investering in dat congrescentrum bedraagt 300 miljoen euro, waarvan minstens 190 miljoen euro overheidsgeld."
+    }
+   ]
   },
   {
    "id": "p.ew4jm00xP",
@@ -3247,6 +3503,108 @@
    "money": []
   },
   {
+   "id": "p.dLRnRyW54",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/brugge-strooit-op-alle-fietspaden-pekel-in-plaats-van-zout/",
+   "title": "Brugge strooit deze winter enkel nog pekel op bijna 100 km fietspaden en koopt extra machine aan",
+   "published": "2026-11-30T14:02:23+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 1200,
+     "t": "1.200"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 1200,
+     "t": "1.200"
+    },
+    {
+     "v": 2012,
+     "t": "2012"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 2007,
+     "t": "2007"
+    },
+    {
+     "v": 2008,
+     "t": "2008"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 385,
+     "t": "385"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": -5,
+     "t": "-5"
+    },
+    {
+     "v": -6,
+     "t": "-6"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.3BwJWnoZJ",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/sarkozy-proces-in-beroep/",
    "title": "Franse oud-president Nicolas Sarkozy ook in beroep veroordeeld tot 5 jaar gevangenisstraf (maar moet ze nog niet uitzitten)",
@@ -3474,6 +3832,88 @@
     {
      "v": 2,
      "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mnpYoeM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/mike-love-van-the-beach-boys-had-een-bijzondere-band-met-knokke/",
+   "title": "Mike Love van The Beach Boys had een bijzondere band met Knokke-Heist: \"Ik was stomverbaasd toen hij plots opdook\"",
+   "published": "2026-11-30T15:07:59+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 1987,
+     "t": "1987"
+    },
+    {
+     "v": 15000,
+     "t": "15.000"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1987,
+     "t": "1987"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 1987,
+     "t": "1987"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 40,
+     "t": "veertig"
     }
    ],
    "money": []
@@ -4105,6 +4545,149 @@
     {
      "v": 2025,
      "t": "2025"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lObj4aeWn",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/hockeyzaal-binnen-opblaasbaar-leden-450-000-euro-hockey-club-win/",
+   "title": "Hockeyclub Brugge opent eigen blaashal over 3 velden om winter te overbruggen: \"Dankzij sponsor en eigen leden\"",
+   "published": "2026-11-30T16:06:35+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 450000,
+     "t": "450.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 450000,
+     "t": "450.000"
+    },
+    {
+     "v": 570,
+     "t": "570"
+    },
+    {
+     "v": 840,
+     "t": "840"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    }
+   ],
+   "money": [
+    {
+     "eur": 450000,
+     "t": "450.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kostte",
+     "how": "sentence",
+     "ctx": "De blaashal kostte 450.000 euro, wat voor een groot deel betaald is door bijdragen van de leden van de hockeyclub."
+    },
+    {
+     "eur": 450000,
+     "t": "450.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "De investering bedraagt 450.000 euro, waarvan naamsponsor Idelco een deel betaalt, maar ook de eigen leden letterlijk een duit in het zakje deden."
+    }
+   ]
+  },
+  {
+   "id": "p.5waQZnmqR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/twee-historische-tanks-uit-ieper-rijden-naar-herdenking-in-baste/",
+   "title": "Twee historische tanks uit Ieper op weg naar Bastenaken, Russische T-72 staat nog in panne",
+   "published": "2026-11-30T16:46:23+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 72,
+     "t": "72"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1993,
+     "t": "1993"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 88,
+     "t": "88"
+    },
+    {
+     "v": 72,
+     "t": "72"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 72,
+     "t": "72"
     }
    ],
    "money": []
@@ -4800,6 +5383,134 @@
    "money": []
   },
   {
+   "id": "p.JN4QbDm1W",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/rechtbank-ziet-geen-bewijs-voor-groot-crimineel-netwerk-in-maton/",
+   "title": "Rechtbank ziet geen bewijs voor groot crimineel netwerk in Matongé, wel kleinere bende",
+   "published": "2026-11-30T18:47:55+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 46,
+     "t": "46"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 4000,
+     "t": "4.000"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 16000,
+     "t": "16.000"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 6200000,
+     "t": "6,2 miljoen"
+    },
+    {
+     "v": 3300000,
+     "t": "3,3 miljoen"
+    },
+    {
+     "v": 40000,
+     "t": "40.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 4000,
+     "t": "4.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "sentence",
+     "ctx": "De meeste straffen die de rechtbank heeft uitgesproken gaan van 26 maanden gevangenisstraf en een boete van 4.000 euro voor gewone leden van bovenstaande bende, tot 30 maanden cel en 16.000 euro boete voor de leiders."
+    },
+    {
+     "eur": 16000,
+     "t": "16.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "sentence",
+     "ctx": "De meeste straffen die de rechtbank heeft uitgesproken gaan van 26 maanden gevangenisstraf en een boete van 4.000 euro voor gewone leden van bovenstaande bende, tot 30 maanden cel en 16.000 euro boete voor de leiders."
+    },
+    {
+     "eur": 6200000,
+     "t": "6,2 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "article",
+     "ctx": "Aanvankelijk werd dat door het openbaar ministerie geschat op 6,2 miljoen euro, maar door de rechtbank werd dat bedrag teruggebracht tot 3,3 miljoen euro."
+    },
+    {
+     "eur": 3300000,
+     "t": "3,3 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "article",
+     "ctx": "Aanvankelijk werd dat door het openbaar ministerie geschat op 6,2 miljoen euro, maar door de rechtbank werd dat bedrag teruggebracht tot 3,3 miljoen euro."
+    },
+    {
+     "eur": 40000,
+     "t": "40.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "Vervolgens heeft de rechtbank de leiders van de criminele organisatie veroordeeld tot een verbeurdverklaring ter waarde van 40.000 euro."
+    }
+   ]
+  },
+  {
    "id": "p.PqOnBJqde",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/aanrijding-auto-trein-overweg-geel/",
    "title": "Geen treinverkeer tussen Herentals en Mol na botsing tussen trein en auto: geen gewonden",
@@ -4891,6 +5602,44 @@
     {
      "v": 2.5,
      "t": "2,5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.y317Yy6QA",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/kapitein-west-vlaanderen-van-jietse-pauwaert-uit-knokke-heist-ha/",
+   "title": "Van moeder imiteren op Twitter tot eigen langspeelfilm: 'Kapitein West-Vlaanderen' van Jietse Pauwaert uit Knokke-Heist gaat in première",
+   "published": "2026-11-30T19:59:30+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
     }
    ],
    "money": []
@@ -5112,6 +5861,38 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.XEVnqxW1G",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/brugge-krijgt-windhaan-sint-anna-terug-dankzij-raamtekeningen/",
+   "title": "Brugge krijgt windhaan Sint-Anna terug dankzij raamtekeningen: \"Wat mooi dat het gelukt is\"",
+   "published": "2026-11-30T20:58:18+01:00",
+   "first_seen": "2026-12-05T14:50:57+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 55000,
+     "t": "55.000"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    }
+   ],
+   "money": [
+    {
+     "eur": 55000,
+     "t": "55.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "title",
+     "ctx": "Hij haalt 55.000 euro uit 'het potje van de burgemeester'."
+    }
+   ]
   },
   {
    "id": "p.xZYpJGael",

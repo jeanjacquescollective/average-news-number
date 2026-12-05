@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-05T05:37:28+01:00",
+ "updated_at": "2026-12-05T14:50:57+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,15 +2273,15 @@
     }
    },
    "articles": {
-    "count": 88,
-    "numbers": 931,
-    "mean": 55775061.9427,
-    "median": 19,
+    "count": 98,
+    "numbers": 1073,
+    "mean": 48867890.8738,
+    "median": 20,
     "min": {
-     "v": 0,
-     "t": "18.00",
-     "title": "Geen treinverkeer tussen Herentals en Mol na botsing tussen trein en auto: geen gewonden",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/aanrijding-auto-trein-overweg-geel/"
+     "v": -6,
+     "t": "-6",
+     "title": "Brugge strooit deze winter enkel nog pekel op bijna 100 km fietspaden en koopt extra machine aan",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/brugge-strooit-op-alle-fietspaden-pekel-in-plaats-van-zout/"
     },
     "max": {
      "v": 10000000000,
@@ -2319,10 +2319,10 @@
     }
    },
    "articles": {
-    "count": 97,
-    "numbers": 1084,
-    "mean": 6704884391.9033,
-    "median": 26.0,
+    "count": 102,
+    "numbers": 1121,
+    "mean": 6483581348.6451,
+    "median": 26.2,
     "min": {
      "v": -4.9,
      "t": "-4,9",
@@ -2371,15 +2371,15 @@
     }
    },
    "articles": {
-    "count": 59,
-    "numbers": 654,
-    "mean": 2543081584.9734,
-    "median": 49.0,
+    "count": 99,
+    "numbers": 1082,
+    "mean": 2844220308.7013,
+    "median": 34.5,
     "min": {
      "v": 0,
-     "t": "000",
-     "title": "\"Vodje papier\": verbod van Europa op 'nudify'-apps is een feit (toch blijven ze beschikbaar in België)",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/nudify-apps-nog-steeds-beschikbaar-ondanks-europees-verbod/"
+     "t": "0",
+     "title": "'Superbelegger' Warren Buffett was inspiratiebron voor Belgische beleggers: \"Wachten, wachten en dan toeslaan\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/beleggers-over-warren-buffett/"
     },
     "max": {
      "v": 1200000000000,
@@ -2515,10 +2515,10 @@
   {
    "date": "2026-12-05",
    "headlines": {
-    "count": 15,
-    "numbers": 8,
-    "mean": 29.125,
-    "median": 17.0,
+    "count": 38,
+    "numbers": 18,
+    "mean": 47222348.3333,
+    "median": 15.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -2526,22 +2526,42 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/brand-lozerweg-hamont-levensgevaar-zwaargewonden/"
     },
     "max": {
-     "v": 81,
-     "t": "81",
-     "title": "Componist Ralph Siegel (81) overleden: de man achter ruim 20 Songfestivalinzendingen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/ralph-siegel-overleden-81-jaar/"
+     "v": 850000000,
+     "t": "850 miljoen",
+     "title": "850 miljoen euro extra voor staatskas? Doel 4 en Tihange 3 stevenen af op superwinsten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/18/850-miljoen-euro-kernreactoren-doel-4-en-tihange-3-maken-onverw/"
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 34,
+    "numbers": 371,
+    "mean": 30907069.2594,
+    "median": 20,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Suzan & Freek putten na kankerdiagnose kracht uit gezin en nieuwe muziek: \"Wegkwijnen op de bank zit er niet in\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/suzan-en-freek-nieuw-album-pijnstiller/"
+    },
+    "max": {
+     "v": 1000000000,
+     "t": "een miljard",
+     "title": "850 miljoen euro extra voor staatskas? Doel 4 en Tihange 3 stevenen af op superwinsten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/18/850-miljoen-euro-kernreactoren-doel-4-en-tihange-3-maken-onverw/"
+    }
    },
    "money": {
-    "count": 0,
+    "count": 1,
     "lost": 0,
-    "gained": 0,
+    "gained": 850000000,
+    "biggest_gained": {
+     "eur": 850000000,
+     "t": "850 miljoen euro",
+     "title": "850 miljoen euro extra voor staatskas? Doel 4 en Tihange 3 stevenen af op superwinsten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/18/850-miljoen-euro-kernreactoren-doel-4-en-tihange-3-maken-onverw/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 850000000
    }
   }
  ]
