@@ -131,6 +131,18 @@
    "first_seen": "2026-12-05T00:22:09+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Begrotingsconclaaf start maandag om 14 uur",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-start-maandag-om-14-uur~1796023339820/",
+   "first_seen": "2026-12-05T05:37:28+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": []
