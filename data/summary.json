@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-05T14:50:57+01:00",
+ "updated_at": "2026-12-05T22:43:55+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2181,9 +2181,9 @@
     }
    },
    "articles": {
-    "count": 56,
-    "numbers": 637,
-    "mean": 2477330.3664,
+    "count": 57,
+    "numbers": 645,
+    "mean": 2446607.1991,
     "median": 20,
     "min": {
      "v": 0,
@@ -2515,10 +2515,10 @@
   {
    "date": "2026-12-05",
    "headlines": {
-    "count": 38,
-    "numbers": 18,
-    "mean": 47222348.3333,
-    "median": 15.0,
+    "count": 43,
+    "numbers": 19,
+    "mean": 44737224.7368,
+    "median": 16,
     "min": {
      "v": 1,
      "t": "1",
@@ -2533,27 +2533,27 @@
     }
    },
    "articles": {
-    "count": 34,
-    "numbers": 371,
-    "mean": 30907069.2594,
-    "median": 20,
+    "count": 45,
+    "numbers": 486,
+    "mean": 40082752.9182,
+    "median": 20.0,
     "min": {
-     "v": 1,
-     "t": "1",
-     "title": "Suzan & Freek putten na kankerdiagnose kracht uit gezin en nieuwe muziek: \"Wegkwijnen op de bank zit er niet in\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/suzan-en-freek-nieuw-album-pijnstiller/"
+     "v": -7,
+     "t": "-7",
+     "title": "KMI waarschuwt voor gladde wegen in oosten van het land",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/kmi-waarschuwt-voor-gladde-wegen-in-oosten-van-het-land/"
     },
     "max": {
-     "v": 1000000000,
-     "t": "een miljard",
-     "title": "850 miljoen euro extra voor staatskas? Doel 4 en Tihange 3 stevenen af op superwinsten",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/11/18/850-miljoen-euro-kernreactoren-doel-4-en-tihange-3-maken-onverw/"
+     "v": 8000000000,
+     "t": "8 miljard",
+     "title": "Hoe Amerikaanse techbedrijven de grenzen van de wet opzoeken in de ruimte, de diepzee... en in onze eigen achtertuin",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/datacenters-satellieten-technologierace-ai-zeldzame-metalen-impa/"
     }
    },
    "money": {
-    "count": 1,
+    "count": 2,
     "lost": 0,
-    "gained": 850000000,
+    "gained": 850005000,
     "biggest_gained": {
      "eur": 850000000,
      "t": "850 miljoen euro",
@@ -2561,7 +2561,7 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/11/18/850-miljoen-euro-kernreactoren-doel-4-en-tihange-3-maken-onverw/"
     },
     "neutral": 0,
-    "net": 850000000
+    "net": 850005000
    }
   }
  ]

@@ -362,6 +362,56 @@
     }
    ],
    "money": []
+  },
+  {
+   "title": "Amerikaanse oud-legerpsychiater geëxecuteerd door vuurpeloton, Trump: \"Daad van gerechtigheid\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/executie-nidal-hasan/",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "KMI waarschuwt voor gladde wegen in oosten van het land",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/kmi-waarschuwt-voor-gladde-wegen-in-oosten-van-het-land/",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Hoe Amerikaanse techbedrijven de grenzen van de wet opzoeken in de ruimte, de diepzee... en in onze eigen achtertuin",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/datacenters-satellieten-technologierace-ai-zeldzame-metalen-impa/",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Gentse privéverzamelaar koopt zilveren munt van Karel de Kale voor 5.000 euro, veel meer dan geschat",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/zeldzame-munt-gent-karel-de-kale-verkocht/",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 5000,
+     "t": "5.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5000,
+     "t": "5.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Gentse privéverzamelaar koopt zilveren munt van Karel de Kale voor 5.000 euro, veel meer dan geschat"
+    }
+   ]
+  },
+  {
+   "title": "Japanse rechter verplicht stad om homohuwelijk uit buitenland te aanvaarden: \"Mogelijke doorbraak in erkenning LGBTQ+-huwelijken\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/japanse-rechtbank-erkent-buitenlands-huwelijk-lesbisch-koppel/",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
  "articles": [
@@ -2375,6 +2425,634 @@
      "ctx": "We hebben uiteindelijk 700 euro teruggekregen."
     }
    ]
+  },
+  {
+   "id": "p.Nv36ee5aX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/geheime-haakster-uit-boezinge-verstopt-dit-jaar-200-popjes/",
+   "title": "Anonieme haakster verstopt 200 kerstpopjes in Boezinge en Zuidschote",
+   "published": "2026-12-05T15:08:41+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZY9Kvx5l",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/belgian-red-court-opening-zulte-tessa-wullaert/",
+   "title": "Red Flame Tessa Wullaert opent voetbalveldje in Olsene waar ze als meisje zelf voetbalde: \"Hoop dat ook meisjes hier hun liefde voor voetbal vinden\"",
+   "published": "2026-12-05T15:13:13+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 35000,
+     "t": "35.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 35000,
+     "t": "35.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeerde",
+     "how": "sentence",
+     "ctx": "Die investeerde 35.000 euro in het project en stond ook in voor de grondwerken en de stabiliteit van de ondergrond."
+    }
+   ]
+  },
+  {
+   "id": "p.y319EWBEW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/zeldzame-munt-gent-karel-de-kale-verkocht/",
+   "title": "Gentse privéverzamelaar koopt zilveren munt van Karel de Kale voor 5.000 euro, veel meer dan geschat",
+   "published": "2026-12-05T15:23:04+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 5000,
+     "t": "5.000"
+    },
+    {
+     "v": 5000,
+     "t": "5.000"
+    },
+    {
+     "v": 3000,
+     "t": "3.000"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5000,
+     "t": "5.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "opbrengst",
+     "how": "article",
+     "ctx": "Gentse privéverzamelaar koopt zilveren munt van Karel de Kale voor 5.000 euro, veel meer dan geschat"
+    },
+    {
+     "eur": 3000,
+     "t": "3.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "opbrengst",
+     "how": "sentence",
+     "ctx": "De opbrengst ligt aanzienlijk hoger dan de 3.000 euro waarop het veilinghuis de munt vooraf had geschat."
+    }
+   ]
+  },
+  {
+   "id": "p.Yb56L0R94",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/vandalen-vernielen-sprookjesbos-ternat/",
+   "title": "Alle taferelen van sprookjesbos in Ternat vernield, amper 40 dagen na de opening: \"De pessimisten hebben gelijk gekregen\"",
+   "published": "2026-12-05T16:18:01+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dZPemmE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/wereldrecordpoging-toogzitten-van-dylan-debaene-brugge-bracht-3/",
+   "title": "Wereldrecordpoging toogzitten van Bruggeling bracht 3.000 euro op voor Boven de wolken vzw",
+   "published": "2026-12-05T16:23:12+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 3000,
+     "t": "3.000"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 3000,
+     "t": "3.000"
+    },
+    {
+     "v": 69,
+     "t": "69"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 3000,
+     "t": "3.000"
+    },
+    {
+     "v": 69,
+     "t": "69"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    }
+   ],
+   "money": [
+    {
+     "eur": 3000,
+     "t": "3.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "Wereldrecordpoging toogzitten van Bruggeling bracht 3.000 euro op voor Boven de wolken vzw"
+    },
+    {
+     "eur": 2500,
+     "t": "2.500 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "In totaal heeft de actie 2.500 euro opgeleverd."
+    }
+   ]
+  },
+  {
+   "id": "p.xZY9l3Ye0",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/datacenters-satellieten-technologierace-ai-zeldzame-metalen-impa/",
+   "title": "Hoe Amerikaanse techbedrijven de grenzen van de wet opzoeken in de ruimte, de diepzee... en in onze eigen achtertuin",
+   "published": "2026-12-05T16:32:54+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 11000,
+     "t": "11.000"
+    },
+    {
+     "v": 16000,
+     "t": "16.000"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 49,
+     "t": "49"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 8000000000,
+     "t": "8 miljard"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 6000000,
+     "t": "6 miljoen"
+    },
+    {
+     "v": 5500000,
+     "t": "5,5 miljoen"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 76000,
+     "t": "76.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5160000,
+     "t": "6 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "kreeg",
+     "how": "article",
+     "ctx": "6 miljoen dollar (5,5 miljoen euro)."
+    }
+   ]
+  },
+  {
+   "id": "p.VLN7PV5QX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/na-4-maanden-renoveren-antwerpse-drukkerijmuseum-plantin-moretus/",
+   "title": "Oudste museum van Antwerpen opent na renovatie opnieuw de deuren: \"Indrukwekkend hoe mooi het is geworden\"",
+   "published": "2026-12-05T16:36:12+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 450,
+     "t": "450"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 1876,
+     "t": "1876"
+    },
+    {
+     "v": 2005,
+     "t": "2005"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.pAxJLbyn4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/japanse-rechtbank-erkent-buitenlands-huwelijk-lesbisch-koppel/",
+   "title": "Japanse rechter verplicht stad om homohuwelijk uit buitenland te aanvaarden: \"Mogelijke doorbraak in erkenning LGBTQ+-huwelijken\"",
+   "published": "2026-12-05T18:49:17+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.aDe13aNjw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/kmi-waarschuwt-voor-gladde-wegen-in-oosten-van-het-land/",
+   "title": "KMI waarschuwt voor gladde wegen in oosten van het land",
+   "published": "2026-12-05T19:22:41+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 0,
+     "t": "0"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": -7,
+     "t": "-7"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lOb3BKexn",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/drie-buitenlanders-en-5-pakistani-gedood-bij-bevrijdingsactie/",
+   "title": "Drie buitenlanders en 5 Pakistani gedood bij bevrijdingsactie",
+   "published": "2026-12-05T19:59:24+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "Drie"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNW68AAGE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/executie-nidal-hasan/",
+   "title": "Nidal Hasan geëxecuteerd door vuurpeloton voor moord op 13 mensen, eerste militaire executie in 65 jaar",
+   "published": "2026-12-05T20:49:01+01:00",
+   "first_seen": "2026-12-05T22:43:55+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 2009,
+     "t": "2009"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 55,
+     "t": "55"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 13,
+     "t": "13.17"
+    },
+    {
+     "v": 17,
+     "t": "13.17"
+    },
+    {
+     "v": 20,
+     "t": "20.17"
+    },
+    {
+     "v": 17,
+     "t": "20.17"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2009,
+     "t": "2009"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1961,
+     "t": "1961"
+    },
+    {
+     "v": 1945,
+     "t": "1945"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1936,
+     "t": "1936"
+    }
+   ],
+   "money": []
   }
  ]
 }
