@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-05T22:43:55+01:00",
+ "updated_at": "2026-12-06T12:26:33+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 98,
-    "numbers": 1073,
-    "mean": 48867890.8738,
-    "median": 20,
+    "count": 99,
+    "numbers": 1084,
+    "mean": 48379288.8613,
+    "median": 20.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2562,6 +2562,52 @@
     },
     "neutral": 0,
     "net": 850005000
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "headlines": {
+    "count": 13,
+    "numbers": 5,
+    "mean": 11.8,
+    "median": 6,
+    "min": {
+     "v": 1,
+     "t": "één",
+     "title": "\"Afscheid nemen kan maar één keer\": dochter blikt terug op reeks fouten bij uitvaart van moeder",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/begrafenis-wilrijk-fout-gelopen/"
+    },
+    "max": {
+     "v": 30,
+     "t": "30",
+     "title": "CIA-directeur over Russische verliezen: \"Rekruut aan het front leeft gemiddeld 20 tot 30 minuten\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/ciadirecteur-over-russische-verliezen-rekruut-aan-het-front-l~1793644191149/"
+    }
+   },
+   "articles": {
+    "count": 15,
+    "numbers": 159,
+    "mean": 154762.4604,
+    "median": 35,
+    "min": {
+     "v": 0,
+     "t": "0",
+     "title": "\"Er had meer in gezeten\": bekeravontuur voor voetbalclub Beerschot zit erop",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/06/beerschot-krc-genk-voetbal-tweede-klasse-croky-cup/"
+    },
+    "max": {
+     "v": 11200000,
+     "t": "11,2 miljoen",
+     "title": "Minister Depraetere investeert in noodwoningen voor wie dakloos dreigt te worden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/06/minister-depraetere-investeert-in-noodwoningen-voor-wie-dakloos/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]

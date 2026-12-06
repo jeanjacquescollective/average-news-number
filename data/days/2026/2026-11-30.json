@@ -2133,6 +2133,79 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/barbara-pas-vlaams-belang-wij-willen-ook-federaal-meebesture~1796023339820/",
+   "title": "LIVE Barbara Pas (Vlaams Belang): \"Wij willen ook federaal meebesturen, zie niet waarom we nee zouden zeggen\"",
+   "published": "2026-11-30T08:41:21+01:00",
+   "first_seen": "2026-12-06T12:26:33+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1400000,
+     "t": "1,4 miljoen"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 6500000,
+     "t": "6,5 miljoen"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1400000,
+     "t": "1,4 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "besparing",
+     "how": "sentence",
+     "ctx": "Concreet wordt de geplande besparing verminderd met 1,4 miljoen euro per jaar."
+    },
+    {
+     "eur": 6500000,
+     "t": "6,5 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "Premier",
+     "how": "article",
+     "ctx": "Oorspronkelijk moesten de archiefinstellingen vanaf 2027 6,5 miljoen euro inleveren, goed voor de helft van hun werkingsmiddelen."
+    }
+   ]
+  },
+  {
    "id": "p.M9mnGjO0d",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/wapenbeurs-op-de-heizel-komt-dubbel-zo-groot-terug-in-april-2027/",
    "title": "Wapenbeurs op de Heizel in Brussel komt dubbel zo groot terug in april 2027",
