@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-07T02:29:09+01:00",
+ "updated_at": "2026-12-07T11:30:27+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 99,
-    "numbers": 1084,
-    "mean": 48379288.8613,
+    "count": 100,
+    "numbers": 1102,
+    "mean": 47596302.2565,
     "median": 20.0,
     "min": {
      "v": -6,
@@ -2423,10 +2423,10 @@
     }
    },
    "articles": {
-    "count": 97,
-    "numbers": 792,
-    "mean": 47326401.1402,
-    "median": 32.0,
+    "count": 99,
+    "numbers": 817,
+    "mean": 45878225.2252,
+    "median": 30,
     "min": {
      "v": 0,
      "t": "12.00",
@@ -2475,10 +2475,10 @@
     }
    },
    "articles": {
-    "count": 97,
-    "numbers": 967,
-    "mean": 3119157.6095,
-    "median": 19,
+    "count": 101,
+    "numbers": 1008,
+    "mean": 2992585.2914,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -2613,26 +2613,40 @@
   {
    "date": "2026-12-07",
    "headlines": {
-    "count": 4,
-    "numbers": 1,
-    "mean": 16.0,
-    "median": 16,
+    "count": 19,
+    "numbers": 9,
+    "mean": 84.7778,
+    "median": 31,
     "min": {
-     "v": 16,
-     "t": "16",
-     "title": "Amerikaans leger geeft toe dat F-16 door eigen troepen werd neergehaald",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/amerikaans-leger-geeft-toe-dat-f16-door-eigen-troepen-werd-neer~1784611610051/"
+     "v": 1,
+     "t": "1",
+     "title": "Cafébaas Jef uit Bellingen laat na succesvolle 1e editie opnieuw flessen geuze rijpen op zeebodem",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/geuze-b-ellingen-bogaerden-gooik/"
     },
     "max": {
-     "v": 16,
-     "t": "16",
-     "title": "Amerikaans leger geeft toe dat F-16 door eigen troepen werd neergehaald",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/amerikaans-leger-geeft-toe-dat-f16-door-eigen-troepen-werd-neer~1784611610051/"
+     "v": 500,
+     "t": "500",
+     "title": "Al 500 tips binnen in cold case van Antoinette Bont, die 31 jaar geleden werd vermoord in Groningen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/500-tips-oveer-cold-case-nederland-antoinette-bont/"
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 23,
+    "numbers": 295,
+    "mean": 4758889.6071,
+    "median": 74,
+    "min": {
+     "v": -13.7,
+     "t": "-13,7",
+     "title": "Zelfdodingen dalen sterk bij mannen, maar stijgen opvallend bij vrouwen ouder dan 75",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/suicidecijfers-in-vlaanderen-op-laagste-peil-in-bijna-25-jaar/"
+    },
+    "max": {
+     "v": 247000000,
+     "t": "247 miljoen",
+     "title": "Spoorlijn tussen Hasselt en Maastricht heropenen? Eerste raming loopt op tot 247 miljoen euro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/heropening-spoorlijn-hasselt-maastricht/"
+    }
    },
    "money": {
     "count": 0,

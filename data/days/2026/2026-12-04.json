@@ -1260,6 +1260,88 @@
    "money": []
   },
   {
+   "id": "p.VLNB7Pwv5",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/roeselare-opent-schietbaan-van-100-meter-ook-voor-politie/",
+   "title": "Roeselare opent schietbaan van 100 meter voor sportschutters en politie",
+   "published": "2026-12-04T06:50:09+01:00",
+   "first_seen": "2026-12-07T11:30:27+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 900,
+     "t": "900"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.BlYEv7QB4",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/jan-annemans-scheepvaartmuseum-baasrode-prijs-lion-francout/",
    "title": "Jan Annemans werd blind, maar wint nu Lion-Francoutprijs als oprichter van scheepvaartmuseum Baasrode: \"Een bekroning\"",
@@ -1946,6 +2028,67 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.LNWBDVedB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/verlichting-in-park-thurn-taxis-hersteld-na-grootschalige-kabe/",
+   "title": "Verlichting in Brussels park hersteld na grootschalige kabeldiefstal",
+   "published": "2026-12-04T09:55:00+01:00",
+   "first_seen": "2026-12-07T11:30:27+01:00",
+   "numbers": [
+    {
+     "v": 1.7,
+     "t": "1,7"
+    },
+    {
+     "v": 145000,
+     "t": "145.000"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1.7,
+     "t": "1,7"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 145000,
+     "t": "145.000"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": [
+    {
+     "eur": 145000,
+     "t": "145.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeerde",
+     "how": "sentence",
+     "ctx": "Leefmilieu Brussel investeerde ongeveer 145.000 euro in de herstellingen en extra beveiliging."
+    },
+    {
+     "eur": 145000,
+     "t": "145.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "De totale kosten van de herstellings- en beveiligingswerken worden geraamd op 145.000 euro."
+    }
+   ]
   },
   {
    "id": "p.APQBQZBLX",
@@ -3315,6 +3458,32 @@
    "money": []
   },
   {
+   "id": "p.11py9jY39",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/gemeentemonitor/",
+   "title": "Vanaf 25 januari: de Gemeente-stadsmonitor 2027",
+   "published": "2026-12-04T13:37:56+01:00",
+   "first_seen": "2026-12-07T11:30:27+01:00",
+   "numbers": [
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 285,
+     "t": "285"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.oLqj35JYe",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/stad-brussel-schrapt-winters-lichtfestival-in-ossegempark/",
    "title": "Stad Brussel schrapt winters lichtfestival in Ossegempark",
@@ -4028,6 +4197,60 @@
     {
      "v": 1712,
      "t": "1712"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqO9Bokny",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/mijnkathedraal-beringen-schenking-bronzen-plaat-heilige-barbara/",
+   "title": "Voormalige Geelse mijnwerkers schenken bronzen plaat van Heilige Barbara aan Mijnmuseum in Beringen",
+   "published": "2026-12-04T15:59:07+01:00",
+   "first_seen": "2026-12-07T11:30:27+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 161,
+     "t": "161"
+    },
+    {
+     "v": 140,
+     "t": "140"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1949,
+     "t": "1949"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 2,
+     "t": "2"
     }
    ],
    "money": []

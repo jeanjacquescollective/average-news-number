@@ -2583,6 +2583,64 @@
    "money": []
   },
   {
+   "id": "p.LNWBVY8Np",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/metrostation-rogier-gesloten-vanwege-bomalarm/",
+   "title": "Winkelcentrum City 2 en metrostation Rogier in Brussel weer open na bomalarm",
+   "published": "2026-12-03T12:53:02+01:00",
+   "first_seen": "2026-12-07T11:30:27+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 11,
+     "t": "11.50"
+    },
+    {
+     "v": 50,
+     "t": "11.50"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 55,
+     "t": "55"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.lObqwmZQB",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/2-belgische-doden-na-overstromingen-nepal-3915-doodverklaard/",
    "title": "Twee Belgen doodverklaard na vermissing bij zware overstromingen in Nepal",
@@ -3484,6 +3542,68 @@
     {
      "v": 6,
      "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.y31RPw5GB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/leopoldsburg-lanceert-grote-campagne-om-jongeren-te-waarschuwen/",
+   "title": "Leopoldsburg start campagne tegen vuurwerk en bommetjes en verlaagt minimumleeftijd GAS-reglement naar 14 jaar",
+   "published": "2026-12-03T16:11:47+01:00",
+   "first_seen": "2026-12-07T11:30:27+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 10,
+     "t": "10"
     }
    ],
    "money": []
