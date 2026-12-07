@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-06T20:28:47+01:00",
+ "updated_at": "2026-12-07T02:29:09+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2585,10 +2585,10 @@
     }
    },
    "articles": {
-    "count": 42,
-    "numbers": 470,
-    "mean": 7681802599.0148,
-    "median": 30.0,
+    "count": 45,
+    "numbers": 527,
+    "mean": 6850944012.424,
+    "median": 30,
     "min": {
      "v": 0,
      "t": "0",
@@ -2601,6 +2601,38 @@
      "title": "2,8 miljard sterren en een enorm, slapend zwart gat: ESA publiceert meest gedetailleerde kaart van de Melkweg ooit",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/06/esa-kaart-melkweg-2-miljard-sterren/"
     }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "headlines": {
+    "count": 4,
+    "numbers": 1,
+    "mean": 16.0,
+    "median": 16,
+    "min": {
+     "v": 16,
+     "t": "16",
+     "title": "Amerikaans leger geeft toe dat F-16 door eigen troepen werd neergehaald",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/amerikaans-leger-geeft-toe-dat-f16-door-eigen-troepen-werd-neer~1784611610051/"
+    },
+    "max": {
+     "v": 16,
+     "t": "16",
+     "title": "Amerikaans leger geeft toe dat F-16 door eigen troepen werd neergehaald",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/amerikaans-leger-geeft-toe-dat-f16-door-eigen-troepen-werd-neer~1784611610051/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
    },
    "money": {
     "count": 0,
