@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-08T01:01:42+01:00",
+ "updated_at": "2026-12-08T11:51:31+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 101,
-    "numbers": 1117,
-    "mean": 47628581.2879,
+    "count": 102,
+    "numbers": 1129,
+    "mean": 64837134.9563,
     "median": 20,
     "min": {
      "v": -6,
@@ -2659,9 +2659,9 @@
   {
    "date": "2026-12-08",
    "headlines": {
-    "count": 22,
-    "numbers": 9,
-    "mean": 88903.1111,
+    "count": 40,
+    "numbers": 17,
+    "mean": 753069.1765,
     "median": 10,
     "min": {
      "v": 2,
@@ -2670,28 +2670,42 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/ongeval-tankstation-nederland-2-doden/"
     },
     "max": {
-     "v": 750000,
-     "t": "750.000",
-     "title": "Nieuwe trajectcontrole in Diest levert 750.000 euro op in 8 weken tijd: \"Hallucinant\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/diest-halensebaan-trajectcontrole-750-000-euro/"
+     "v": 12000000,
+     "t": "12 miljoen",
+     "title": "Thriller-jasje van Michael Jackson levert bijna 12 miljoen euro op, 7 keer meer dan in 2011",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/michael-jackson-thriller-jasje-veiling-12-miljoen-euro/"
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 32,
+    "numbers": 339,
+    "mean": 5604981277.5522,
+    "median": 17,
+    "min": {
+     "v": 0,
+     "t": "18.00",
+     "title": "Nieuwe look en uitbreiding dienstregeling centrumbus in Blankenberge",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/centrumbus-blankenberge-vaker-rijden-dienstregeling-aangepast/"
+    },
+    "max": {
+     "v": 1500000000000,
+     "t": "1.500 miljard",
+     "title": "Trump dreigt steun aan Oekraïne stop te zetten en troepen uit Europa terug te trekken als het tot een shutdown komt",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/trump-troepen-weghalen-europa-oekraine-shutdown/"
+    }
    },
    "money": {
-    "count": 1,
+    "count": 2,
     "lost": 0,
-    "gained": 750000,
+    "gained": 12750000,
     "biggest_gained": {
-     "eur": 750000,
-     "t": "750.000 euro",
-     "title": "Nieuwe trajectcontrole in Diest levert 750.000 euro op in 8 weken tijd: \"Hallucinant\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/diest-halensebaan-trajectcontrole-750-000-euro/"
+     "eur": 12000000,
+     "t": "12 miljoen euro",
+     "title": "Thriller-jasje van Michael Jackson levert bijna 12 miljoen euro op, 7 keer meer dan in 2011",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/michael-jackson-thriller-jasje-veiling-12-miljoen-euro/"
     },
     "neutral": 0,
-    "net": 750000
+    "net": 12750000
    }
   }
  ]
