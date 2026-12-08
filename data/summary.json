@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-08T11:51:31+01:00",
+ "updated_at": "2026-12-08T23:13:21+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 102,
-    "numbers": 1129,
-    "mean": 64837134.9563,
+    "count": 103,
+    "numbers": 1155,
+    "mean": 108399246.4066,
     "median": 20,
     "min": {
      "v": -6,
@@ -2284,10 +2284,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/brugge-strooit-op-alle-fietspaden-pekel-in-plaats-van-zout/"
     },
     "max": {
-     "v": 10000000000,
-     "t": "10 miljard",
-     "title": "LIVE \"Heeft geen zin opnieuw aan tafel te komen\", zegt Rousseau, \"Iedereen overtuigd dat evenwicht kan worden gevonden\", zegt de rest",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/heeft-geen-zin-opnieuw-aan-tafel-te-komen-zegt-rousseau-ied~1796023339820/"
+     "v": 22000000000,
+     "t": "22 miljard",
+     "title": "LIVE Conclaaf na 'snuffelronde' afgelopen voor vandaag, 'Jambon-bon' op onderhandelingstafel",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/conclaaf-na-snuffelronde-afgelopen-voor-vandaag-jambonbon-~1796023339820/"
     }
    },
    "money": {
@@ -2659,10 +2659,10 @@
   {
    "date": "2026-12-08",
    "headlines": {
-    "count": 40,
-    "numbers": 17,
-    "mean": 753069.1765,
-    "median": 10,
+    "count": 65,
+    "numbers": 25,
+    "mean": 516100.36,
+    "median": 13,
     "min": {
      "v": 2,
      "t": "2",
@@ -2677,10 +2677,10 @@
     }
    },
    "articles": {
-    "count": 32,
-    "numbers": 339,
-    "mean": 5604981277.5522,
-    "median": 17,
+    "count": 83,
+    "numbers": 770,
+    "mean": 14775216554.8297,
+    "median": 28.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -2688,15 +2688,21 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/centrumbus-blankenberge-vaker-rijden-dienstregeling-aangepast/"
     },
     "max": {
-     "v": 1500000000000,
-     "t": "1.500 miljard",
-     "title": "Trump dreigt steun aan Oekraïne stop te zetten en troepen uit Europa terug te trekken als het tot een shutdown komt",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/trump-troepen-weghalen-europa-oekraine-shutdown/"
+     "v": 9460000000000,
+     "t": "9.460 miljard",
+     "title": "Van spooksterrenstelsel tot hart van de Melkweg: bekijk hier de eerste beelden van de Roman-telescoop",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/eerste-beelden-van-de-nieuwe-roman-telescoop/"
     }
    },
    "money": {
-    "count": 2,
-    "lost": 0,
+    "count": 3,
+    "lost": 100000,
+    "biggest_lost": {
+     "eur": 100000,
+     "t": "100.000 euro",
+     "title": "\"Duurde 2 minuten\": Lorenzo ziet live via smartphone hoe dieven voor 100.000 euro aan fietsen stelen in Zedelgem",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/diefstal-fietsenwinkel-zedelgem-koerz-12-koersfietsen-100-000-eu/"
+    },
     "gained": 12750000,
     "biggest_gained": {
      "eur": 12000000,
@@ -2705,7 +2711,7 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/michael-jackson-thriller-jasje-veiling-12-miljoen-euro/"
     },
     "neutral": 0,
-    "net": 12750000
+    "net": 12650000
    }
   }
  ]
