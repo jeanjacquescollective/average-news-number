@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-08",
+ "headlines": [
+  {
+   "title": "Partijvoorzitters en premier komen morgen om 10 uur weer samen, Mahdi: \"Iedereen zal er zijn\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/partijvoorzitters-en-premier-komen-morgen-om-10-uur-weer-samen-~1796023339820/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Herman Brusselmans heeft huis verlaten na aanhoudende doodsbedreigingen: advocaten dienen strafklacht in",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/herman-brusselmans-dient-strafklacht-in-na-aanhoudende-doodsbedr/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "NASA toont eerste beelden van Roman-telescoop: \"Ronduit magisch\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/eerste-beelden-van-de-nancy-grace-roman-ruimtetelescoop-van-nasa/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Banksy eert overleden acteur Michael Caine met nieuw kunstwerk in Londen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/banksy-eerbetoon-michael-caine/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nieuwe trajectcontrole in Diest levert 750.000 euro op in 8 weken tijd: \"Hallucinant\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/diest-halensebaan-trajectcontrole-750-000-euro/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [
+    {
+     "v": 750000,
+     "t": "750.000"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    }
+   ],
+   "money": [
+    {
+     "eur": 750000,
+     "t": "750.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Nieuwe trajectcontrole in Diest levert 750.000 euro op in 8 weken tijd: \"Hallucinant\""
+    }
+   ]
+  },
+  {
+   "title": "Conclaaf vindt plaats in Lambermontgebouw: hoe werd een Brusselse woning hét hart van de Belgische politiek?",
+   "url": "https://www.vrt.be/vrtnws/nl/2025/10/08/25-jaar-lambermontakkoord-staatshervorming-met-dank-aan-een-van/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Geschorste leerlingen Don Bosco Genk mogen voorlopig niet terugkeren naar school",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/don-bosco-genk-leerlingen-langer-geschorst/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Na 10 jaar komt er nieuwe papieren editie van Het Groene Boekje, met meer dan 50.000 woorden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/nieuw-groene-boekje-van-nederlandse-taal/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Politie verspreidt opsporingsbericht voor ontsnapte gevangene Jessica Lancini (met zwart haar)",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/opsporingsbericht/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "ZOO Antwerpen en Planckendael ontslaan samen 9 medewerkers: gevolg van besparingen door Vlaamse overheid",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/zoo-planckendael-ontslagen-besparingen-vlaamse-overheid-subsidie/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [
+    {
+     "v": 9,
+     "t": "9"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Russische opmars vertraagt, verliezen lopen op: \"Positie zwakker dan in jaren\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/zelensky-uitspraak-russische-positie-op-slagveld/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Deel van Action-winkels in ons land opent vanaf april ook op zondagvoormiddag",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/deel-van-belgische-winkels-action-opent-vanaf-april-ook-op-zonda/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Auto rijdt winkel van tankstation binnen in Friesland: 2 doden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/ongeval-tankstation-nederland-2-doden/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Minder uren in de studie, meer vrijheid voor directies: dit weten we al over het 'onderwijspact'",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/onderwijs-akkoord-demir/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Waterstofbrand in haven Rotterdam: onzichtbaar, maar minder gevaarlijk dan aardgasbrand",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/waterstofbrand-in-rotterdam/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Gaza-documentaire NAZA vanaf nu wereldwijd gratis te bekijken, ook in Israël: \"Belangrijk moment\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/naza-documentaire-gratis-te-bekijken-overal-ter-wereld-israel-pa/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Muse vanaf vandaag beschikbaar in ons land: AI-agent die alles kan regelen (als je je gegevens wil prijsgeven)",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/persoonlijke-ai-agent-van-meta-komt-binnenkort-ook-naar-belgie/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Belgische marine volgt Russisch konvooi met oorlogsschip voor de kust",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/belgische-kustpatrouille-houdt-russisch-konvooi-in-noordzee-in-d/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Gat in de ozonlaag was een van de grootste van de voorbije 48 jaar, \"maar geen reden tot paniek\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/gat-in-de-ozonlaag-opnieuw-groter/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [
+    {
+     "v": 48,
+     "t": "48"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Franse regering doet toegevingen aan scholieren en studenten na weken van protest",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/frankrijk-protest-onderwijs/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Artsenkoppel uit Schilde krijgt ereteken voor hulp bij brand in Zwitserse bar waarbij 41 mensen stierven",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/artsen-schilde-hulp-ereteken-zwitserland-brand-crans-montana/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [
+    {
+     "v": 41,
+     "t": "41"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Van presentatrice bij RTL tot Golden Globe-nominatie: Brusselse Virginie Efira beleeft een topjaar",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/brusselse-actrice-virginie-efira-genomineerd-voor-golden-globe/",
+   "first_seen": "2026-12-08T01:01:42+01:00",
+   "numbers": [],
+   "money": []
+  }
+ ],
+ "articles": []
+}

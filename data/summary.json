@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-07T11:30:27+01:00",
+ "updated_at": "2026-12-08T01:01:42+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 100,
-    "numbers": 1102,
-    "mean": 47596302.2565,
-    "median": 20.0,
+    "count": 101,
+    "numbers": 1117,
+    "mean": 47628581.2879,
+    "median": 20,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2631,21 +2631,21 @@
     }
    },
    "articles": {
-    "count": 23,
-    "numbers": 295,
-    "mean": 4758889.6071,
-    "median": 74,
+    "count": 92,
+    "numbers": 940,
+    "mean": 1613992244.2541,
+    "median": 35.0,
     "min": {
-     "v": -13.7,
-     "t": "-13,7",
-     "title": "Zelfdodingen dalen sterk bij mannen, maar stijgen opvallend bij vrouwen ouder dan 75",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/suicidecijfers-in-vlaanderen-op-laagste-peil-in-bijna-25-jaar/"
+     "v": -87,
+     "t": "-87",
+     "title": "In Drongen zijn er nu amper, in Nieuw Gent meer dan 2.000: Gent wil evenwichtige verdeling nieuwe sociale woningen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/gent-sociale-woningen-groei-deelgemeenten-bewoners-stijn-de-roo/"
     },
     "max": {
-     "v": 247000000,
-     "t": "247 miljoen",
-     "title": "Spoorlijn tussen Hasselt en Maastricht heropenen? Eerste raming loopt op tot 247 miljoen euro",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/heropening-spoorlijn-hasselt-maastricht/"
+     "v": 800000000000,
+     "t": "800 miljard",
+     "title": "Tesla krijgt klappen op Amerikaanse beurs na mislukte fusiegesprekken met SpaceX",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/tesla-en-spacex-beeindigen-fusiegesprekken-door-onenigheid-over/"
     }
    },
    "money": {
@@ -2654,6 +2654,44 @@
     "gained": 0,
     "neutral": 0,
     "net": 0
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "headlines": {
+    "count": 22,
+    "numbers": 9,
+    "mean": 88903.1111,
+    "median": 10,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "Auto rijdt winkel van tankstation binnen in Friesland: 2 doden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/ongeval-tankstation-nederland-2-doden/"
+    },
+    "max": {
+     "v": 750000,
+     "t": "750.000",
+     "title": "Nieuwe trajectcontrole in Diest levert 750.000 euro op in 8 weken tijd: \"Hallucinant\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/diest-halensebaan-trajectcontrole-750-000-euro/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 1,
+    "lost": 0,
+    "gained": 750000,
+    "biggest_gained": {
+     "eur": 750000,
+     "t": "750.000 euro",
+     "title": "Nieuwe trajectcontrole in Diest levert 750.000 euro op in 8 weken tijd: \"Hallucinant\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/diest-halensebaan-trajectcontrole-750-000-euro/"
+    },
+    "neutral": 0,
+    "net": 750000
    }
   }
  ]
