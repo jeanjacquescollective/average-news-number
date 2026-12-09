@@ -2729,6 +2729,141 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/kan-verlinden-aanblijven-politicoloog-carl-devos-volgens-mij-~1796023339820/",
+   "title": "LIVE Kan Verlinden aanblijven? Politicoloog Carl Devos: \"Volgens mij is er te veel gebeurd\"",
+   "published": "2026-11-30T08:41:21+01:00",
+   "first_seen": "2026-12-09T23:06:39+01:00",
+   "numbers": [
+    {
+     "v": 2008,
+     "t": "2008"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 8,
+     "t": "acht"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 30000000,
+     "t": "30 miljoen"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1000000000,
+     "t": "1 miljard"
+    },
+    {
+     "v": 3000000,
+     "t": "3 miljoen"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    },
+    {
+     "v": 30000000,
+     "t": "30 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1000000000,
+     "t": "1 miljard euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "\"Elke maand uitstel van een besparing van 1 miljard euro kost ongeveer 3 miljoen euro rentelast per jaar, en dat elk jaar opnieuw\", aldus Van Peteghem."
+    },
+    {
+     "eur": 3000000,
+     "t": "3 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "\"Elke maand uitstel van een besparing van 1 miljard euro kost ongeveer 3 miljoen euro rentelast per jaar, en dat elk jaar opnieuw\", aldus Van Peteghem."
+    },
+    {
+     "eur": 10000000000,
+     "t": "10 miljard euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "\"Bij een inspanning van 10 miljard euro kost een maand uitstel ons theoretisch ongeveer 30 miljoen euro op jaarbasis\", geeft de minister van Begroting mee."
+    },
+    {
+     "eur": 30000000,
+     "t": "30 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "\"Bij een inspanning van 10 miljard euro kost een maand uitstel ons theoretisch ongeveer 30 miljoen euro op jaarbasis\", geeft de minister van Begroting mee."
+    }
+   ]
+  },
+  {
    "id": "p.M9mnGjO0d",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/wapenbeurs-op-de-heizel-komt-dubbel-zo-groot-terug-in-april-2027/",
    "title": "Wapenbeurs op de Heizel in Brussel komt dubbel zo groot terug in april 2027",

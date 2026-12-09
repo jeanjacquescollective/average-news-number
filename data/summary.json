@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-09T07:49:55+01:00",
+ "updated_at": "2026-12-09T23:06:39+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 104,
-    "numbers": 1181,
-    "mean": 150043297.0649,
-    "median": 20,
+    "count": 105,
+    "numbers": 1203,
+    "mean": 164808093.0321,
+    "median": 19,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2717,47 +2717,53 @@
   {
    "date": "2026-12-09",
    "headlines": {
-    "count": 6,
-    "numbers": 1,
-    "mean": 13.0,
-    "median": 13,
+    "count": 28,
+    "numbers": 12,
+    "mean": 483509.0,
+    "median": 9.0,
     "min": {
-     "v": 13,
-     "t": "13",
-     "title": "Een van bekendste wolkenkrabbers in Saoedi-Arabië getroffen bij raketaanval: 13 gewonden",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/een-van-bekendste-wolkenkrabbers-in-saoediarabie-getroffen-bij-~1784611610051/"
+     "v": 1,
+     "t": "één",
+     "title": "Brieven van 3 Iraanse politieke gevangenen naar buiten gesmokkeld: \"Mijn land is één grote gevangenis\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/brieven-uit-iraanse-gevangenissen-aan-europese-instellingen-do/"
     },
     "max": {
-     "v": 13,
-     "t": "13",
-     "title": "Een van bekendste wolkenkrabbers in Saoedi-Arabië getroffen bij raketaanval: 13 gewonden",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/een-van-bekendste-wolkenkrabbers-in-saoediarabie-getroffen-bij-~1784611610051/"
+     "v": 5800000,
+     "t": "5,8 miljoen",
+     "title": "Iconische 'revenge dress' van prinses Diana geveild voor 5,8 miljoen dollar",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/diana-revenge-dress-wraakjurk-verenigd-koninkrijk-geveild/"
     }
    },
    "articles": {
-    "count": 11,
-    "numbers": 100,
-    "mean": 13907549.57,
-    "median": 13.0,
+    "count": 89,
+    "numbers": 768,
+    "mean": 34191359666.2834,
+    "median": 25.0,
     "min": {
-     "v": 1,
-     "t": "1",
-     "title": "\"Ik was niet op de hoogte\": zo verweert Annelies Verlinden zich in elk dossier",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/hobbelig-parcours-annelies-verlinden/"
+     "v": 0,
+     "t": "19.00",
+     "title": "Al 140 miljoen euro aan bouwprojecten op campus Limburg DC in Diepenbeek: \"Nu nog grote bedrijven aantrekken\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/campus-diepenbeek-limburg-dc-pom-lrm-toekomst-van-limburg/"
     },
     "max": {
-     "v": 950000000,
-     "t": "950 miljoen",
-     "title": "Farmabedrijf Fagron verkozen tot Onderneming van het Jaar 2026",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/fagron-verkozen-tot-onderneming-van-het-jaar-2026/"
+     "v": 24000000000000,
+     "t": "24.000 miljard",
+     "title": "Europa wil noodrem tegen China, maar export groeit zolang Chinese gezinnen sparen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/europa-wil-noodrem-tegen-china-maar-chinese-export-groeit-zolan/"
     }
    },
    "money": {
-    "count": 0,
+    "count": 1,
     "lost": 0,
-    "gained": 0,
+    "gained": 4988000,
+    "biggest_gained": {
+     "eur": 4988000,
+     "t": "5,8 miljoen dollar",
+     "title": "Iconische 'revenge dress' van prinses Diana geveild voor 5,8 miljoen dollar",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/diana-revenge-dress-wraakjurk-verenigd-koninkrijk-geveild/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 4988000
    }
   }
  ]
