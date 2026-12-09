@@ -1,0 +1,623 @@
+{
+ "date": "2026-12-09",
+ "headlines": [
+  {
+   "title": "\"Ik was niet op de hoogte\": zo verweert Annelies Verlinden zich in elk dossier",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/hobbelig-parcours-annelies-verlinden/",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Antwerpen nieuwe halte voor Eurostar, Gent krijgt voor het eerst rechtstreekse trein met Parijs en Amsterdam",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/nieuwe-dienstregeling-nmbs/",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Een van bekendste wolkenkrabbers in Saoedi-Arabië getroffen bij raketaanval: 13 gewonden",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/een-van-bekendste-wolkenkrabbers-in-saoediarabie-getroffen-bij-~1784611610051/",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "David Dehenauw en opvallend veel Rudi Garcia: dit zochten we dit jaar op Google",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/populairste-google-zoektermen-van-2026-in-belgie/",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "De leukste citytrip met Steve Martin, Martin Short en Selena Gomez",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/strealingtip-only-murders-in-london-robin-broos/",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Microsoft-topman: \"Vanaf volgend jaar cyberaanval op watervoorziening mogelijk\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/microsofttopman-vanaf-volgend-jaar-cyberaanval-op-watervoorzi~1776671241366/",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [],
+   "money": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "p.Yb5yxL7NR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/hobbelig-parcours-annelies-verlinden/",
+   "title": "\"Ik was niet op de hoogte\": zo verweert Annelies Verlinden zich in elk dossier",
+   "published": "2026-12-09T05:22:25+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 299000000,
+     "t": "299 miljoen"
+    },
+    {
+     "v": 139000000,
+     "t": "139 miljoen"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    }
+   ],
+   "money": [
+    {
+     "eur": 299000000,
+     "t": "299 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Het project ging toen voor 299 miljoen euro naar een Frans IT-consultancybedrijf Sopra Steria."
+    },
+    {
+     "eur": 139000000,
+     "t": "139 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "i-Police zou de belastingbetaler ruim 139 miljoen euro kosten, maar het hele project flopte."
+    }
+   ]
+  },
+  {
+   "id": "p.M9mXxbXwq",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/strealingtip-only-murders-in-london-robin-broos/",
+   "title": "De leukste citytrip met Steve Martin, Martin Short en Selena Gomez",
+   "published": "2026-12-09T05:35:23+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1986,
+     "t": "1986"
+    },
+    {
+     "v": 3,
+     "t": "Three"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.APQXEwDQD",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/na-25-jaar-opnieuw-eindejaarsverlichting-op-sint-jansplein-antwe/",
+   "title": "Na 25 jaar opnieuw eindejaarsverlichting op Sint-Jansplein in Antwerpen: \"Brengt alle culturen samen\"",
+   "published": "2026-12-09T05:46:02+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJywMMlA",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/mechelen-investeert-1-35-miljoen-euro-in-theater-arsenaal/",
+   "title": "Mechelen investeert 1,35 miljoen euro in theater Arsenaal, bekend van Mechels Miniatuur Teater: \"Nieuwe tribune, lichten en repetitieruimte\"",
+   "published": "2026-12-09T06:01:58+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 1350000,
+     "t": "1,35 miljoen"
+    },
+    {
+     "v": 1350000,
+     "t": "1,35 miljoen"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2004,
+     "t": "2004"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1350000,
+     "t": "1,35 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "sentence",
+     "ctx": "Mechelen investeert 1,35 miljoen euro in theater Arsenaal, bekend van Mechels Miniatuur Teater: \"Nieuwe tribune, lichten en repetitieruimte\""
+    }
+   ]
+  },
+  {
+   "id": "p.dLRyjbnj3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/populairste-google-zoektermen-van-2026-in-belgie/",
+   "title": "David Dehenauw en opvallend veel Rudi Garcia: dit zochten we dit jaar op Google",
+   "published": "2026-12-09T06:02:00+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    },
+    {
+     "v": 49,
+     "t": "49"
+    },
+    {
+     "v": 33,
+     "t": "33"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.7nX57KJZO",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/chemhub-diepenbeek-vergunning-ucll-chemiehub-ku-leuven/",
+   "title": "CHEMHub van UCLL en KU Leuven in Diepenbeek krijgt omgevingsvergunning",
+   "published": "2026-12-09T06:08:45+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 7100,
+     "t": "7.100"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 168,
+     "t": "168"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.WkjjxnJDR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/nieuwe-dienstregeling-nmbs/",
+   "title": "Gent krijgt rechtstreekse trein naar Parijs en Amsterdam, Antwerpen wordt extra stop voor treinen uit Londen",
+   "published": "2026-12-09T06:48:53+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": [
+    {
+     "eur": 10,
+     "t": "10 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "title",
+     "ctx": "Tickets zijn beschikbaar vanaf 10 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.aDeeVNAql",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/eeklo-extra-gemeenteraad-oppositie-meerderheid-opgestapt/",
+   "title": "Meerderheid stapt al na 10 minuten op tijdens extra gemeenteraad in Eeklo: \"Bang om vertrouwensstemming te verliezen\"",
+   "published": "2026-12-09T06:55:29+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 5000,
+     "t": "5.000"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5000,
+     "t": "5.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "De extra zitting kost de stad ook geld, al snel zo'n 5.000 euro aan onder meer zitpenningen."
+    }
+   ]
+  },
+  {
+   "id": "p.VLNNAP3AY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/fagron-verkozen-tot-onderneming-van-het-jaar-2026/",
+   "title": "Farmabedrijf Fagron verkozen tot Onderneming van het Jaar 2026",
+   "published": "2026-12-09T06:55:30+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 4880,
+     "t": "4.880"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 950000000,
+     "t": "950 miljoen"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    }
+   ],
+   "money": [
+    {
+     "eur": 950000000,
+     "t": "950 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "kregen",
+     "how": "article",
+     "ctx": "In 2025 realiseerde het een omzet van ruim 950 miljoen euro."
+    }
+   ]
+  },
+  {
+   "id": "p.8eppBwOBY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/extra-vroege-en-late-treinen-van-en-naar-hasselt-vanaf-13-decemb/",
+   "title": "Extra vroege en late treinen van en naar Hasselt vanaf 13 december",
+   "published": "2026-12-09T07:31:19+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5.02"
+    },
+    {
+     "v": 2,
+     "t": "5.02"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5.53"
+    },
+    {
+     "v": 53,
+     "t": "5.53"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 22,
+     "t": "22.06"
+    },
+    {
+     "v": 6,
+     "t": "22.06"
+    },
+    {
+     "v": 22,
+     "t": "22.42"
+    },
+    {
+     "v": 42,
+     "t": "22.42"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.pAxxVxqO6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/kruisem-matrassenfabrikant-hilding-anders-belgium-failliet/",
+   "title": "Matrassenfabrikant Hilding Anders Belgium in Kruisem vraagt faillissement aan: 100 werknemers verliezen job",
+   "published": "2026-12-09T07:47:57+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
+  }
+ ]
+}

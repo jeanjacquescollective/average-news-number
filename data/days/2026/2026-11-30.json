@@ -2596,6 +2596,139 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/conclaaf-na-snuffelronde-afgelopen-jambonbon-op-onderhande~1796023339820/",
+   "title": "LIVE Conclaaf na 'snuffelronde' afgelopen, 'Jambon-bon' op onderhandelingstafel",
+   "published": "2026-11-30T08:41:21+01:00",
+   "first_seen": "2026-12-09T07:49:55+01:00",
+   "numbers": [
+    {
+     "v": 21,
+     "t": "21.30"
+    },
+    {
+     "v": 30,
+     "t": "21.30"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 22000000000,
+     "t": "22 miljard"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2009,
+     "t": "2009"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    }
+   ],
+   "money": [
+    {
+     "eur": 22000000000,
+     "t": "22 miljard euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "premier",
+     "how": "article",
+     "ctx": "De bon bracht maar liefst 22 miljard euro op bij spaarders."
+    },
+    {
+     "eur": 10000000000,
+     "t": "10 miljard euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "tekort",
+     "how": "sentence",
+     "ctx": "Zelfs als de regering 10 miljard euro zou vinden, blijft er nog een tekort van 5 procent."
+    }
+   ]
+  },
+  {
    "id": "p.M9mnGjO0d",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/wapenbeurs-op-de-heizel-komt-dubbel-zo-groot-terug-in-april-2027/",
    "title": "Wapenbeurs op de Heizel in Brussel komt dubbel zo groot terug in april 2027",

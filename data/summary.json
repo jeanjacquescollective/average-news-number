@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-08T23:13:21+01:00",
+ "updated_at": "2026-12-09T07:49:55+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 103,
-    "numbers": 1155,
-    "mean": 108399246.4066,
+    "count": 104,
+    "numbers": 1181,
+    "mean": 150043297.0649,
     "median": 20,
     "min": {
      "v": -6,
@@ -2712,6 +2712,52 @@
     },
     "neutral": 0,
     "net": 12650000
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "headlines": {
+    "count": 6,
+    "numbers": 1,
+    "mean": 13.0,
+    "median": 13,
+    "min": {
+     "v": 13,
+     "t": "13",
+     "title": "Een van bekendste wolkenkrabbers in Saoedi-Arabië getroffen bij raketaanval: 13 gewonden",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/een-van-bekendste-wolkenkrabbers-in-saoediarabie-getroffen-bij-~1784611610051/"
+    },
+    "max": {
+     "v": 13,
+     "t": "13",
+     "title": "Een van bekendste wolkenkrabbers in Saoedi-Arabië getroffen bij raketaanval: 13 gewonden",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/een-van-bekendste-wolkenkrabbers-in-saoediarabie-getroffen-bij-~1784611610051/"
+    }
+   },
+   "articles": {
+    "count": 11,
+    "numbers": 100,
+    "mean": 13907549.57,
+    "median": 13.0,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "\"Ik was niet op de hoogte\": zo verweert Annelies Verlinden zich in elk dossier",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/hobbelig-parcours-annelies-verlinden/"
+    },
+    "max": {
+     "v": 950000000,
+     "t": "950 miljoen",
+     "title": "Farmabedrijf Fagron verkozen tot Onderneming van het Jaar 2026",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/fagron-verkozen-tot-onderneming-van-het-jaar-2026/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
