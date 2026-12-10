@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-09T23:06:39+01:00",
+ "updated_at": "2026-12-10T11:23:25+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 105,
-    "numbers": 1203,
-    "mean": 164808093.0321,
-    "median": 19,
+    "count": 106,
+    "numbers": 1231,
+    "mean": 178169892.7893,
+    "median": 18,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2631,10 +2631,10 @@
     }
    },
    "articles": {
-    "count": 92,
-    "numbers": 940,
-    "mean": 1613992244.2541,
-    "median": 35.0,
+    "count": 93,
+    "numbers": 941,
+    "mean": 1612277055.918,
+    "median": 35,
     "min": {
      "v": -87,
      "t": "-87",
@@ -2677,10 +2677,10 @@
     }
    },
    "articles": {
-    "count": 83,
-    "numbers": 770,
-    "mean": 14775216554.8297,
-    "median": 28.0,
+    "count": 86,
+    "numbers": 778,
+    "mean": 14623286307.9664,
+    "median": 28.5,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -2735,10 +2735,10 @@
     }
    },
    "articles": {
-    "count": 89,
-    "numbers": 768,
-    "mean": 34191359666.2834,
-    "median": 25.0,
+    "count": 94,
+    "numbers": 844,
+    "mean": 31112570707.9771,
+    "median": 24.0,
     "min": {
      "v": 0,
      "t": "19.00",
@@ -2764,6 +2764,52 @@
     },
     "neutral": 0,
     "net": 4988000
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "headlines": {
+    "count": 23,
+    "numbers": 8,
+    "mean": 252.5625,
+    "median": 4.0,
+    "min": {
+     "v": 0.5,
+     "t": "0,5",
+     "title": "16 uur niet slapen = 0,5 promille alcohol: vermoeidheid kan worden gemeten met speekseltests",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/vermoeidheid-achter-het-stuur-voor-het-eerst-objectief-gemeten-v/"
+    },
+    "max": {
+     "v": 1890,
+     "t": "1890",
+     "title": "Na bijna een jaar stilstand: historische klok uit 1890 aan gemeentehuis van Zele tikt opnieuw",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/hertecant-klok-zele-gemeentehuis-restauratie/"
+    }
+   },
+   "articles": {
+    "count": 41,
+    "numbers": 359,
+    "mean": 8627602.0632,
+    "median": 16,
+    "min": {
+     "v": 0,
+     "t": "0",
+     "title": "Elke Vlaamse gemeente moet gratis huwelijk aanbieden: minister Crevits stuurt brief naar lokale besturen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/huwelijk-gratis-trouwen-minister-hilde-crevits-steden-gemeenten/"
+    },
+    "max": {
+     "v": 2500000000,
+     "t": "2,5 miljard",
+     "title": "Turkse Ciner Glass start eerste oven op van nieuwe glasfabriek in Lommel",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/ciner-glass-opstart-eerste-oven-nieuwe-glasfabriek-lommel/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]

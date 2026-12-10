@@ -985,6 +985,44 @@
    "money": []
   },
   {
+   "id": "p.93ppkLNdR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/mesen-ieper-ocmw-samenwerking-gaan-samenwerken/",
+   "title": "OCMW's van Mesen en Ieper gaan samenwerken: \"Dienstverlening in kleine stad blijven garanderen\"",
+   "published": "2026-12-09T09:09:34+01:00",
+   "first_seen": "2026-12-10T11:23:25+01:00",
+   "numbers": [
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 35000,
+     "t": "35.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.WkjjlkX01",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/moord-verdachte-claudia-van-der-stichelen-houtem/",
    "title": "Verdachte van moord op advocate Claudia Van Der Stichelen is toerekeningsvatbaar, oordelen psychiaters",
@@ -2769,6 +2807,82 @@
    "money": []
   },
   {
+   "id": "p.GvooW5Nmy",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/man-uit-de-panne-krijgt-7-jaar-cel-voor-zedenfeiten-bij-minderja/",
+   "title": "Man uit De Panne krijgt 7 jaar cel voor zedenfeiten bij minderjarige meisjes",
+   "published": "2026-12-09T14:44:51+01:00",
+   "first_seen": "2026-12-10T11:23:25+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 39,
+     "t": "39"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 35000,
+     "t": "35.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 35000,
+     "t": "35.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "schadevergoeding",
+     "how": "sentence",
+     "ctx": "De man krijgt nu 7 jaar effectieve cel en moet aan de burgerlijke partijen 35.000 euro schadevergoeding betalen."
+    }
+   ]
+  },
+  {
    "id": "p.pAxxLKQYm",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/afbraak-shoppingcenter-geraardsbergen/",
    "title": "Afbraak van leegstaand Denderland Shopping Center in Geraardsbergen gestart, KMO-bedrijvenpark komt in de plaats",
@@ -3268,6 +3382,74 @@
    "money": []
   },
   {
+   "id": "p.kQOONQlGY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/gingelom-nog-geen-nieuwe-huisarts/",
+   "title": "Gingelom heeft nog steeds geen nieuwe huisarts, ondanks premie van 20.000 euro",
+   "published": "2026-12-09T16:16:05+01:00",
+   "first_seen": "2026-12-10T11:23:25+01:00",
+   "numbers": [
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 9000,
+     "t": "9.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1100,
+     "t": "1.100"
+    },
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 20000,
+     "t": "20.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 20000,
+     "t": "20.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "premie",
+     "how": "sentence",
+     "ctx": "Gingelom heeft nog steeds geen nieuwe huisarts, ondanks premie van 20.000 euro"
+    }
+   ]
+  },
+  {
    "id": "p.11ppPQXo7",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/europa-wil-noodrem-tegen-china-maar-chinese-export-groeit-zolan/",
    "title": "Europa wil noodrem tegen China, maar export groeit zolang Chinese gezinnen sparen",
@@ -3488,6 +3670,163 @@
      "kw": "daling",
      "how": "article",
      "ctx": "China kocht in 2024 voor bijna 7,9 miljard euro Belgische goederen, vooral geneesmiddelen, chemische producten, machines en voeding zoals chocolade en bier."
+    }
+   ]
+  },
+  {
+   "id": "p.3Bww5LNw5",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/na-negen-jaar-sluiting-opent-museum-van-elsene-in-maart-opnieuw/",
+   "title": "Na 9 jaar sluiting opent Museum van Elsene in maart opnieuw de deuren",
+   "published": "2026-12-09T16:31:33+01:00",
+   "first_seen": "2026-12-10T11:23:25+01:00",
+   "numbers": [
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 11000000,
+     "t": "11 miljoen"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 11000000,
+     "t": "11 miljoen"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 6,
+     "t": "Zes"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 135,
+     "t": "135"
+    },
+    {
+     "v": 11000000,
+     "t": "11 miljoen"
+    },
+    {
+     "v": 11000000,
+     "t": "11 miljoen"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1892,
+     "t": "1892"
+    },
+    {
+     "v": 15000,
+     "t": "15.000"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1850,
+     "t": "1850"
+    },
+    {
+     "v": 1890,
+     "t": "1890"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    }
+   ],
+   "money": [
+    {
+     "eur": 11000000,
+     "t": "11 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "Op 19 maart heropent het Museum van Elsene na 9 jaar sluiting en een renovatie ter waarde van 11 miljoen euro."
+    },
+    {
+     "eur": 1000000,
+     "t": "1 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "article",
+     "ctx": "Volgens de gemeentelijke begroting moet de heropening meer dan 1 miljoen euro opleveren uit ticketverkoop, evenementen en sponsoring."
     }
    ]
   },
@@ -4137,6 +4476,60 @@
      "ctx": "Het gaat om een investering van 4 miljoen euro."
     }
    ]
+  },
+  {
+   "id": "p.mRJJNbjnk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/heizel-krijgt-grootste-waterspeelplaats-van-belgie-ideaal-vo/",
+   "title": "Heizelvlakte Brussel krijgt grootste 'waterspeelplaats' van België: \"Ideaal voor kinderen\"",
+   "published": "2026-12-09T18:41:19+01:00",
+   "first_seen": "2026-12-10T11:23:25+01:00",
+   "numbers": [
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2008,
+     "t": "2008"
+    },
+    {
+     "v": 250000,
+     "t": "250.000"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
   },
   {
    "id": "p.0YppqGxNA",
