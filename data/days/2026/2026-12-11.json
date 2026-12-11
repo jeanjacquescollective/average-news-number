@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-11",
+ "headlines": [
+  {
+   "title": "Premier De Wever laat minister Verlinden niet vallen: \"In al die jaren nooit aan haar integriteit getwijfeld\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/premier-de-wever-laat-minister-verlinden-niet-vallen-in-al-die~1796023339820/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "De zaak-Verlinden: normale onderzoeken of een oorlog tussen justitie en politiek?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/analyse-verlinden/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Verbod op de schop: vanaf 2027 opnieuw sigaretten te koop bij Colruyt en Aldi",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/colruyt-en-aldi-verkopen-vanaf-2027-opnieuw-sigaretten/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Zelfs op zolder van paleis in Brussel gekeken\": Limburgs museum vraagt publiek om mee te zoeken naar portret prinses Marie José",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/verdwenen-koninklijk-portret-gezocht-van-prinses-marie-jose-van/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Met 58 stemmen voor en 50 tegen: Gadi Eisenkot is benoemd tot nieuwe premier van Israël",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/met-58-stemmen-voor-en-50-tegen-gadi-eisenkot-is-benoemd-tot-ni~1793076564841/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [
+    {
+     "v": 58,
+     "t": "58"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Wie is Gadi Eisenkot, de nieuwe premier van Israël die Benjamin Netanyahu van de macht verdrijft?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/10/15/wie-is-gadi-eisenkot-de-belangrijkste-uitdager-van-premier-benj/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "'American Pie'-zanger Don McLean (81) overleden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/american-pie-zanger-don-mclean-81-overleden/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [
+    {
+     "v": 81,
+     "t": "81"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Politie betrapt groep op Brusselse kerstmarkt met 556 herbruikbare bekers: nummerplaten gelinkt aan eerdere misdrijven",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/politie-betrapt-groep-die-556-bekers-van-winterpret-wil-inruilen/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [
+    {
+     "v": 556,
+     "t": "556"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Na klacht van DAZN over illegale voetbalstreams: Cloudflare trekt populaire internetdienst terug uit België",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/geen-cloudflare-1-1-1-1-dns-resolver-in-belgie-vanaf-2-januari-2/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Zelensky zegt dat Rusland 40.000 militairen in Kaliningrad wil ontplooien",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/zelensky-zegt-dat-rusland-40000-militairen-in-kaliningrad-wil-o~1793644191149/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [
+    {
+     "v": 40000,
+     "t": "40.000"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Russen doen tijdens jaarlijkse tv-show beklag bij Poetin over oorlog, stijgende prijzen en brandstoftekorten",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/rusland-poetin-jaarlijkse-persconferentie/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Amerikaanse gemeente loopt 882 miljoen euro aan erfbelasting mis omdat Warren Buffett erfenis aan goede doelen schenkt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/erfbelasting-warren-buffet-nebraska-omaha/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [
+    {
+     "v": 882000000,
+     "t": "882 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 882000000,
+     "t": "882 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "erfbelasting",
+     "how": "sentence",
+     "ctx": "Amerikaanse gemeente loopt 882 miljoen euro aan erfbelasting mis omdat Warren Buffett erfenis aan goede doelen schenkt"
+    }
+   ]
+  },
+  {
+   "title": "Hongaarse inlichtingendiensten bespioneerden illegaal tegenstanders van Orbán",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/hongaarse-inlichtingendiensten-spionage-oppositie/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Politie ontving al 219 tips over Jean Claude Ledegen",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/politie-ontving-al-219-tips-over-jean-claude-ledegen~1796120895522/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [
+    {
+     "v": 219,
+     "t": "219"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Linde Merckpoel kon na geboorte van dochter niet meer slapen uit angst om niet te kunnen slapen, en ze is daarin niet alleen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/slapeloosheid-angst-jonge-ouders-linde-merckpoel/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Time Magazine roept Dario Amodei, CEO van AI-bedrijf Anthropic, uit tot 'Persoon van het Jaar'",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/time-persoon-van-het-jaar-2026-dario-amodei/",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [],
+   "money": []
+  }
+ ],
+ "articles": []
+}

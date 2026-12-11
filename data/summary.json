@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-10T11:23:25+01:00",
+ "updated_at": "2026-12-11T04:45:01+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 106,
-    "numbers": 1231,
-    "mean": 178169892.7893,
-    "median": 18,
+    "count": 107,
+    "numbers": 1238,
+    "mean": 177162470.4012,
+    "median": 18.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2319,10 +2319,10 @@
     }
    },
    "articles": {
-    "count": 102,
-    "numbers": 1121,
-    "mean": 6483581348.6451,
-    "median": 26.2,
+    "count": 103,
+    "numbers": 1134,
+    "mean": 6409254579.0619,
+    "median": 26.0,
     "min": {
      "v": -4.9,
      "t": "-4,9",
@@ -2787,10 +2787,10 @@
     }
    },
    "articles": {
-    "count": 41,
-    "numbers": 359,
-    "mean": 8627602.0632,
-    "median": 16,
+    "count": 98,
+    "numbers": 917,
+    "mean": 215273905.6148,
+    "median": 18,
     "min": {
      "v": 0,
      "t": "0",
@@ -2798,10 +2798,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/huwelijk-gratis-trouwen-minister-hilde-crevits-steden-gemeenten/"
     },
     "max": {
-     "v": 2500000000,
-     "t": "2,5 miljard",
-     "title": "Turkse Ciner Glass start eerste oven op van nieuwe glasfabriek in Lommel",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/ciner-glass-opstart-eerste-oven-nieuwe-glasfabriek-lommel/"
+     "v": 145700000000,
+     "t": "145,7 miljard",
+     "title": "Amerikaanse gemeente loopt 882 miljoen euro aan erfbelasting mis omdat Warren Buffett erfenis aan goede doelen schenkt",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/erfbelasting-warren-buffet-nebraska-omaha/"
     }
    },
    "money": {
@@ -2810,6 +2810,44 @@
     "gained": 0,
     "neutral": 0,
     "net": 0
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "headlines": {
+    "count": 16,
+    "numbers": 8,
+    "mean": 110255373.875,
+    "median": 387.5,
+    "min": {
+     "v": 50,
+     "t": "50",
+     "title": "Met 58 stemmen voor en 50 tegen: Gadi Eisenkot is benoemd tot nieuwe premier van Israël",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/met-58-stemmen-voor-en-50-tegen-gadi-eisenkot-is-benoemd-tot-ni~1793076564841/"
+    },
+    "max": {
+     "v": 882000000,
+     "t": "882 miljoen",
+     "title": "Amerikaanse gemeente loopt 882 miljoen euro aan erfbelasting mis omdat Warren Buffett erfenis aan goede doelen schenkt",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/erfbelasting-warren-buffet-nebraska-omaha/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 1,
+    "lost": 882000000,
+    "biggest_lost": {
+     "eur": 882000000,
+     "t": "882 miljoen euro",
+     "title": "Amerikaanse gemeente loopt 882 miljoen euro aan erfbelasting mis omdat Warren Buffett erfenis aan goede doelen schenkt",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/erfbelasting-warren-buffet-nebraska-omaha/"
+    },
+    "gained": 0,
+    "neutral": 0,
+    "net": -882000000
    }
   }
  ]

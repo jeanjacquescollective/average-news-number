@@ -3023,6 +3023,68 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/politie-ontving-al-219-tips-over-jean-claude-ledegen~1796120895522/",
+   "title": "LIVE Politie ontving al 219 tips over Jean Claude Ledegen",
+   "published": "2026-12-01T11:52:48+01:00",
+   "first_seen": "2026-12-11T04:45:01+01:00",
+   "numbers": [
+    {
+     "v": 219,
+     "t": "219"
+    },
+    {
+     "v": 219,
+     "t": "219"
+    },
+    {
+     "v": 219,
+     "t": "219"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.oLqawwkp8",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/noord-zuid-vrije-busbaan-hasselt/",
    "title": "Stad Hasselt wil geen rijstrook kwijt op Kempische Steenweg voor aparte busbaan voor trambus (HOV)",
