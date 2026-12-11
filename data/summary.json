@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-11T04:45:01+01:00",
+ "updated_at": "2026-12-11T21:12:48+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 107,
-    "numbers": 1238,
-    "mean": 177162470.4012,
-    "median": 18.0,
+    "count": 108,
+    "numbers": 1247,
+    "mean": 175883831.9564,
+    "median": 18,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2815,15 +2815,15 @@
   {
    "date": "2026-12-11",
    "headlines": {
-    "count": 16,
-    "numbers": 8,
-    "mean": 110255373.875,
-    "median": 387.5,
+    "count": 38,
+    "numbers": 13,
+    "mean": 67894461.2308,
+    "median": 556,
     "min": {
-     "v": 50,
-     "t": "50",
-     "title": "Met 58 stemmen voor en 50 tegen: Gadi Eisenkot is benoemd tot nieuwe premier van Israël",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/met-58-stemmen-voor-en-50-tegen-gadi-eisenkot-is-benoemd-tot-ni~1793076564841/"
+     "v": 2,
+     "t": "2",
+     "title": "Kleinere kleuterklassen en leerkrachten 2 uur langer op school: dit staat er in \"historisch\" onderwijspact",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/onderwijspact/"
     },
     "max": {
      "v": 882000000,
@@ -2833,8 +2833,22 @@
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 87,
+    "numbers": 886,
+    "mean": 32323519.6146,
+    "median": 30.0,
+    "min": {
+     "v": 0,
+     "t": "08.00",
+     "title": "Treinverkeer tussen Leuven en Brussel gehinderd door plaat op sporen in Herent",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/leuven-herent-treinen-plaat-vertraging-hinder/"
+    },
+    "max": {
+     "v": 8000000000,
+     "t": "8 miljard",
+     "title": "Canada richt nieuwe buitenlandse inlichtingendienst op: \"Zo kunnen Canadezen leven zoals zij willen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/canada-nieuwe-buitenlandse-inlichtingendienst/"
+    }
    },
    "money": {
     "count": 1,
