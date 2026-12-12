@@ -5040,6 +5040,313 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.lObXqyPOW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/familie-van-doodgeschoten-prepper-trekt-naar-hof-van-cassatie/",
+   "title": "Familie van doodgeschoten 'prepper' trekt naar Hof van Cassatie",
+   "published": "2026-12-11T21:22:48+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.jGkXJ3vPQ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/shamondavirus-vastgesteld-bij-5-mensen-in-beieren/",
+   "title": "Na sterfgeval in Frankrijk, nu ook in Duitsland mogelijk 5 mensen besmet met shamondavirus",
+   "published": "2026-12-11T21:48:51+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1440,
+     "t": "1.440"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mp6AWOB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/herman-brusselmans-dient-strafklacht-in-tegen-onbekenden/",
+   "title": "Na doodsbedreigingen dient Herman Brusselmans officieel strafklacht in tegen onbekenden, zegt advocaat Souidi",
+   "published": "2026-12-11T22:01:06+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3000,
+     "t": "3.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 3000,
+     "t": "3.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "kregen",
+     "how": "article",
+     "ctx": "Vorige maand besliste het Gentse hof van beroep nog dat in 2 zaken tegen Brusselmans 5 Joodse organisaties of personen een rechtsplegingsvergoeding van samen 3.000 euro moesten betalen."
+    }
+   ]
+  },
+  {
+   "id": "p.Yb5p6KA8X",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/de-grote-golf-van-japanse-kunstenaar-hokusai-geveild-voor-2-7/",
+   "title": "'De grote golf' van Japanse kunstenaar Hokusai geveild voor 2,7 miljoen euro",
+   "published": "2026-12-11T22:03:37+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 2700000,
+     "t": "2,7 miljoen"
+    },
+    {
+     "v": 2700000,
+     "t": "2,7 miljoen"
+    },
+    {
+     "v": 1830,
+     "t": "1830"
+    },
+    {
+     "v": 1831,
+     "t": "1831"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 38,
+     "t": "38"
+    },
+    {
+     "v": 500000,
+     "t": "500.000"
+    },
+    {
+     "v": 600000,
+     "t": "600.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2700000,
+     "t": "2,7 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "'De grote golf' van Japanse kunstenaar Hokusai geveild voor 2,7 miljoen euro"
+    },
+    {
+     "eur": 600000,
+     "t": "600.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "Experts schatten de waarde vooraf op 500.000 tot 600.000 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.5wa3jQlqJ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/schietpartij-bij-moskee-in-milwaukee-mogelijk-meerdere-slachtof/",
+   "title": "Dode en gewonde bij schietpartij bij moskee in Milwaukee, schutter (19) doodgeschoten door getuige",
+   "published": "2026-12-11T23:14:49+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.5wa3aVYYw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/belgische-artiest-gotye-daagt-amerikaanse-doechii-voor-rechter-o/",
+   "title": "Belgische artiest Gotye eist 10 miljoen dollar van rapper Doechii na gebruik van zijn hit",
+   "published": "2026-12-11T23:54:12+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 10000000,
+     "t": "10 miljoen"
+    },
+    {
+     "v": 2011,
+     "t": "2011"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 10000000,
+     "t": "10 miljoen"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 11,
+     "t": "Eleven"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    }
+   ],
+   "money": [
+    {
+     "eur": 8600000,
+     "t": "10 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "ontvangen",
+     "how": "article",
+     "ctx": "Belgische artiest Gotye eist 10 miljoen dollar van rapper Doechii na gebruik van zijn hit"
+    }
+   ]
   }
  ]
 }

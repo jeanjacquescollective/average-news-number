@@ -1,0 +1,1404 @@
+{
+ "date": "2026-12-12",
+ "headlines": [
+  {
+   "title": "Premier Bart De Wever (N-VA) gaat om 13 uur ontslag aanbieden aan de koning",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/premier-bart-de-wever-nva-gaat-om-13-uur-ontslag-aanbieden-aa~1796023339820/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Enorme ontploffing verwoest explosievenfabriek in Servië: zeker 700 gewonden, ook dodelijke slachtoffers",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/krachtige-ontploffingen-nabij-explosievenfabriek-in-servie-eers/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 700,
+     "t": "700"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Korneel De Clercq presenteert nieuw radioprogramma ondanks uitgezaaide darmkanker: \"Opnieuw ritme vinden\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/radio-1-presentator-korneel-de-clercq-presenteert-de-kracht-van/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "'Samson & Gert' was bijna 'Samson & Dana': \"Danny Verbiest vroeg of ik sidekick wou zijn\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/dana-winner-samson/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Gotye eist 10 miljoen dollar van rapper Doechii na gebruik van zijn hit",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/belgische-artiest-gotye-daagt-amerikaanse-doechii-voor-rechter-o/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 10000000,
+     "t": "10 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 8600000,
+     "t": "10 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Gotye eist 10 miljoen dollar van rapper Doechii na gebruik van zijn hit"
+    }
+   ]
+  },
+  {
+   "title": "Publieke omroep op zwart, 'remigratie' naar Oekraïne en minder Holocaust op school: zo wil AfD Duitsland veranderen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/wat-zijn-de-gevolgen-van-een-afd-regering/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"In 3 minuten had ik vals naaktbeeld\": ook na verbod blijft TikTok jongeren 'uitkleed'-apps tonen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/ondanks-europees-verbod-op-uitkleed-apps-duikt-reclame-op-tik/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Oudste mens ter wereld Ethel Caterham (117) overleden, Naomi Whitehead (116) neemt titel over",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/britse-117-jarige-overleden-amerikaanse-nu-oudste-mens-ter-were/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 117,
+     "t": "117"
+    },
+    {
+     "v": 116,
+     "t": "116"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Gadi Eisenkot wil Israël veranderen, Benjamin Netanyahu wil hem doen falen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/eisenkot-wil-israel-veranderen-netanyahu-wil-hem-laten-falen/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Choquerend in zijn tijd\": Doornik zet meesterwerken van Manet in de kijker",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/edouard-manet-doornik-tentoonstelling-victor-horta/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Strenggelovige sekte Shakers verliest weer volgeling: nu zijn er nog amper 2 over",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/strenggelovige-sekte-shakers-verliest-weer-een-volgeling-nu-zij/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "'De grote golf' van Japanse kunstenaar Hokusai geveild voor 2,7 miljoen euro",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/de-grote-golf-van-japanse-kunstenaar-hokusai-geveild-voor-2-7/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 2700000,
+     "t": "2,7 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2700000,
+     "t": "2,7 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "'De grote golf' van Japanse kunstenaar Hokusai geveild voor 2,7 miljoen euro"
+    }
+   ]
+  },
+  {
+   "title": "Na sterfgeval in Frankrijk, nu ook in Duitsland mogelijk 5 mensen besmet met shamondavirus",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/shamondavirus-vastgesteld-bij-5-mensen-in-beieren/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Geknelde vrachtwagenchauffeur in Oudenaarde na 6 uur bevrijd van onder betonnen platen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/beknelde-vrachtwagenchauffeur-in-oudenaarde-na-6-uur-bevrijd-van/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Hoe een cadeau via AI zoeken net waardevol kan zijn",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/gaat-ai-kerst-verpesten-je-kan-ook-liefde-in-de-prompt-steken/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Meer dan 153.000 Vlamingen deden AI Check van VRT NWS, jongeren herkennen AI beter dan ouderen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/resultaten-ai-check/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 153000,
+     "t": "153.000"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Maleisië stuurt opnieuw 1.450 migranten terug naar Myanmar: \"Onmiskenbaar gevaarlijk\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/maleisie-stuurt-opnieuw-migranten-terug-naar-myanmar/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 1450,
+     "t": "1.450"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Opnieuw tanker geraakt door projectiel in Straat van Hormuz",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/opnieuw-tanker-geraakt-door-projectiel-in-straat-van-hormuz-~1784611610051/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Brand suikerfabriek Tienen onder controle: vuur beperkt tot kalkoven, niemand gewond",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/brand-tienen-suikerfabriek-kalkoven/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Art Antwerp of ga je liever NUTS? Dit zijn onze 5 tips voor dit weekend",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/weekendtips-12-13-december-vesalius-lucky-luke-art-antwerp-nuts/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Werkgevers vragen regering in open brief om nucleaire deal met Engie af te ronden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/werkgevers-sporen-regering-aan-tot-akkoord-met-engie-over-overna/",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [],
+   "money": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "p.XEVVJvQnO",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/ondanks-europees-verbod-op-uitkleed-apps-duikt-reclame-op-tik/",
+   "title": "\"In 3 minuten had ik vals naaktbeeld van mezelf\": ook na verbod blijft TikTok jongeren 'uitkleed'-apps tonen",
+   "published": "2026-12-12T06:02:00+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 116,
+     "t": "116"
+    },
+    {
+     "v": 0,
+     "t": "000"
+    },
+    {
+     "v": 116000,
+     "t": "116000"
+    },
+    {
+     "v": 800,
+     "t": "0800"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 800,
+     "t": "800"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 1813,
+     "t": "1813"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.pAxXvZldw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/resultaten-ai-check/",
+   "title": "Meer dan 153.000 Vlamingen deden AI\nCheck van VRT NWS, jongeren herkennen AI beter dan ouderen",
+   "published": "2026-12-12T06:32:00+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 153000,
+     "t": "153.000"
+    },
+    {
+     "v": 153215,
+     "t": "153.215"
+    },
+    {
+     "v": 7.1,
+     "t": "7,1"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 84,
+     "t": "84"
+    },
+    {
+     "v": 82,
+     "t": "82"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 63.3,
+     "t": "63,3"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 27.5,
+     "t": "27,5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.DYMpkZNOX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/werkgevers-sporen-regering-aan-tot-akkoord-met-engie-over-overna/",
+   "title": "Werkgevers vragen regering in open brief om nucleaire deal met Engie af te ronden: \"Kernenergie opnieuw verankeren\"​‌",
+   "published": "2026-12-12T06:55:25+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.VLNXaODBE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/eisenkot-wil-israel-veranderen-netanyahu-wil-hem-laten-falen/",
+   "title": "Gadi Eisenkot wil Israël veranderen, Benjamin Netanyahu wil hem doen falen",
+   "published": "2026-12-12T07:05:00+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Wkj75BjY1",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/edouard-manet-doornik-tentoonstelling-victor-horta/",
+   "title": "\"Choquerend in zijn tijd\": Doornik zet meesterwerken van Edouard Manet in de kijker",
+   "published": "2026-12-12T07:32:00+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1832,
+     "t": "1832"
+    },
+    {
+     "v": 1883,
+     "t": "1883"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1874,
+     "t": "1874"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1879,
+     "t": "1879"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1998,
+     "t": "1998"
+    },
+    {
+     "v": 1928,
+     "t": "1928"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.DYMplkxvX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/krachtige-ontploffingen-nabij-explosievenfabriek-in-servie-eers/",
+   "title": "Enorme ontploffing verwoest explosievenfabriek in Servië: zeker 700 gewonden, ook dodelijke slachtoffers",
+   "published": "2026-12-12T07:44:04+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 700,
+     "t": "700"
+    },
+    {
+     "v": 700,
+     "t": "700"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2.8,
+     "t": "2,8"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 700,
+     "t": "700"
+    },
+    {
+     "v": 1938,
+     "t": "1938"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Nv3pMwdR4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/gaat-ai-kerst-verpesten-je-kan-ook-liefde-in-de-prompt-steken/",
+   "title": "\"Je kan ook liefde in de prompt steken\": hoe een cadeau via AI zoeken net waardevol kan zijn",
+   "published": "2026-12-12T08:01:00+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.qENX6D7q4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/wat-zijn-de-gevolgen-van-een-afd-regering/",
+   "title": "Publieke omroep op zwart, 'remigratie' naar Oekraïne en minder Holocaust op school: zo wil AfD Saksen-Anhalt regeren en Duitsland veranderen",
+   "published": "2026-12-12T08:07:48+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1871,
+     "t": "1871"
+    },
+    {
+     "v": 1918,
+     "t": "1918"
+    },
+    {
+     "v": 39,
+     "t": "39"
+    },
+    {
+     "v": 83,
+     "t": "83"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 69,
+     "t": "69"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJp3omXA",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/maleisie-stuurt-opnieuw-migranten-terug-naar-myanmar/",
+   "title": "Maleisië stuurt opnieuw 1.450 migranten terug naar Myanmar: \"Onmiskenbaar gevaarlijk\"",
+   "published": "2026-12-12T08:21:12+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 1450,
+     "t": "1.450"
+    },
+    {
+     "v": 1450,
+     "t": "1.450"
+    },
+    {
+     "v": 1450,
+     "t": "1.450"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6.30"
+    },
+    {
+     "v": 30,
+     "t": "6.30"
+    },
+    {
+     "v": 1,
+     "t": "1.30"
+    },
+    {
+     "v": 30,
+     "t": "1.30"
+    },
+    {
+     "v": 1265,
+     "t": "1.265"
+    },
+    {
+     "v": 152,
+     "t": "152"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1500,
+     "t": "1.500"
+    },
+    {
+     "v": 190000,
+     "t": "190.000"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 6800,
+     "t": "6.800"
+    },
+    {
+     "v": 1500,
+     "t": "1.500"
+    },
+    {
+     "v": 5300,
+     "t": "5.300"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.y31XO97RW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/buschauffeur-van-de-lijn-test-positief-op-cocaine-na-zwalpende-r/",
+   "title": "Buschauffeur van De Lijn test positief op cocaïne na zwalpende rit in Pittem",
+   "published": "2026-12-12T08:40:36+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 12,
+     "t": "12.20"
+    },
+    {
+     "v": 20,
+     "t": "12.20"
+    },
+    {
+     "v": 46,
+     "t": "46"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.mRJXM8VYe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/brand-tienen-suikerfabriek-kalkoven/",
+   "title": "Brand suikerfabriek Tienen onder controle: vuur beperkt tot\nkalkoven, niemand gewond",
+   "published": "2026-12-12T08:49:34+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvXQZM0x",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/12-jaar-cel-voor-asielzoeker-die-in-beringen-leeftijdsgenoot-4-k/",
+   "title": "12 jaar cel voor asielzoeker die in Beringen leeftijdsgenoot 4 keer neerstak",
+   "published": "2026-12-12T08:53:19+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.KK8pdAALq",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/radio-1-presentator-korneel-de-clercq-presenteert-de-kracht-van/",
+   "title": "Korneel De Clercq presenteert nieuw radioprogramma ondanks uitgezaaide darmkanker: \"Opnieuw ritme vinden\"",
+   "published": "2026-12-12T09:48:43+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mpZX3xa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/thor-park-in-genk-wil-facthory-uitbreiden-met-8-500-vierkante-me/",
+   "title": "Thor Park in Genk wil FacThory uitbreiden met 8.500 vierkante meter",
+   "published": "2026-12-12T10:02:34+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 8500,
+     "t": "8.500"
+    },
+    {
+     "v": 8500,
+     "t": "8.500"
+    },
+    {
+     "v": 82,
+     "t": "82"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 6500,
+     "t": "6.500"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 3200,
+     "t": "3.200"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ZWKpZGQVM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/beknelde-vrachtwagenchauffeur-in-oudenaarde-na-6-uur-bevrijd-van/",
+   "title": "Geknelde vrachtwagenchauffeur in Oudenaarde na 6 uur bevrijd van onder betonnen platen",
+   "published": "2026-12-12T10:07:11+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 15,
+     "t": "15.45"
+    },
+    {
+     "v": 45,
+     "t": "15.45"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 21,
+     "t": "21.45"
+    },
+    {
+     "v": 45,
+     "t": "21.45"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJpZG7qX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/dana-winner-samson/",
+   "title": "'Samson & Gert' was bijna 'Samson & Dana': \"Danny Verbiest vroeg of ik sidekick wou zijn\"",
+   "published": "2026-12-12T10:16:57+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1989,
+     "t": "1989"
+    },
+    {
+     "v": 1993,
+     "t": "1993"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1990,
+     "t": "1990"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Nv3pZd0Vk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/bossen-van-gerheserheide-in-tessenderlo-ham-en-leopoldsburg-afge/",
+   "title": "Bossen van Gerheserheide in Tessenderlo-Ham en Leopoldsburg afgesloten door drukjacht op everzwijnen",
+   "published": "2026-12-12T10:24:26+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.XEVp8mwKV",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/britse-117-jarige-overleden-amerikaanse-nu-oudste-mens-ter-were/",
+   "title": "Oudste mens ter wereld Ethel Caterham (117) overleden, Naomi Whitehead (116) neemt titel over",
+   "published": "2026-12-12T10:49:03+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 117,
+     "t": "117"
+    },
+    {
+     "v": 116,
+     "t": "116"
+    },
+    {
+     "v": 117,
+     "t": "117"
+    },
+    {
+     "v": 116,
+     "t": "116"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 1909,
+     "t": "1909"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 1931,
+     "t": "1931"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1976,
+     "t": "1976"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2005,
+     "t": "2005"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 104,
+     "t": "104"
+    },
+    {
+     "v": 78,
+     "t": "78"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 117,
+     "t": "117"
+    },
+    {
+     "v": 111,
+     "t": "111"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 110,
+     "t": "110"
+    },
+    {
+     "v": 116,
+     "t": "116"
+    },
+    {
+     "v": 77,
+     "t": "77"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 1910,
+     "t": "1910"
+    },
+    {
+     "v": 1930,
+     "t": "1930"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 115,
+     "t": "115"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqXZqejx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/sam-van-dyck-antwerpen-debuut-laatste-stuk-brik-van-dyck/",
+   "title": "Sam Van Dyck debuteert in laatste stuk van overleden\nvader Brik: \"Ik leer hem via zijn collega's anders kennen\"",
+   "published": "2026-12-12T10:58:47+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 52,
+     "t": "52"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 43,
+     "t": "43"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.3BwW8oJO5",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/overval-sporthal-beernem-droogenbrood-kris-jaagt-dieven-weg/",
+   "title": "Kris (57) verjaagt 's nachts 2 dieven uit sporthal in Beernem: \"Opgelucht dat het niet erger afgelopen is\"",
+   "published": "2026-12-12T11:06:25+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dp6lM4V",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/strenggelovige-sekte-shakers-verliest-weer-een-volgeling-nu-zij/",
+   "title": "Strenggelovige sekte Shakers verliest weer volgeling: nu zijn er nog amper 2 over",
+   "published": "2026-12-12T11:14:15+01:00",
+   "first_seen": "2026-12-12T11:36:01+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 88,
+     "t": "88"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    }
+   ],
+   "money": []
+  }
+ ]
+}

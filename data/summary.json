@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-11T21:12:48+01:00",
+ "updated_at": "2026-12-12T11:36:01+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 108,
-    "numbers": 1247,
-    "mean": 175883831.9564,
-    "median": 18,
+    "count": 109,
+    "numbers": 1264,
+    "mean": 173518305.8716,
+    "median": 16.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2833,9 +2833,9 @@
     }
    },
    "articles": {
-    "count": 87,
-    "numbers": 886,
-    "mean": 32323519.6146,
+    "count": 93,
+    "numbers": 938,
+    "mean": 30559883.2074,
     "median": 30.0,
     "min": {
      "v": 0,
@@ -2862,6 +2862,58 @@
     "gained": 0,
     "neutral": 0,
     "net": -882000000
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "headlines": {
+    "count": 21,
+    "numbers": 13,
+    "mean": 988878.2308,
+    "median": 116,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "Strenggelovige sekte Shakers verliest weer volgeling: nu zijn er nog amper 2 over",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/strenggelovige-sekte-shakers-verliest-weer-een-volgeling-nu-zij/"
+    },
+    "max": {
+     "v": 10000000,
+     "t": "10 miljoen",
+     "title": "Gotye eist 10 miljoen dollar van rapper Doechii na gebruik van zijn hit",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/belgische-artiest-gotye-daagt-amerikaanse-doechii-voor-rechter-o/"
+    }
+   },
+   "articles": {
+    "count": 21,
+    "numbers": 239,
+    "mean": 3160.5259,
+    "median": 21,
+    "min": {
+     "v": 0,
+     "t": "000",
+     "title": "\"In 3 minuten had ik vals naaktbeeld van mezelf\": ook na verbod blijft TikTok jongeren 'uitkleed'-apps tonen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/ondanks-europees-verbod-op-uitkleed-apps-duikt-reclame-op-tik/"
+    },
+    "max": {
+     "v": 190000,
+     "t": "190.000",
+     "title": "Maleisië stuurt opnieuw 1.450 migranten terug naar Myanmar: \"Onmiskenbaar gevaarlijk\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/maleisie-stuurt-opnieuw-migranten-terug-naar-myanmar/"
+    }
+   },
+   "money": {
+    "count": 2,
+    "lost": 0,
+    "gained": 11300000,
+    "biggest_gained": {
+     "eur": 8600000,
+     "t": "10 miljoen dollar",
+     "title": "Gotye eist 10 miljoen dollar van rapper Doechii na gebruik van zijn hit",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/belgische-artiest-gotye-daagt-amerikaanse-doechii-voor-rechter-o/"
+    },
+    "neutral": 0,
+    "net": 11300000
    }
   }
  ]
