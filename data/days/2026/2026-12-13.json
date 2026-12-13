@@ -126,7 +126,1941 @@
      "ctx": "Toch geen Rubensjaar in 2030: Antwerpen schrapt feest om 1,5 miljoen euro te besparen"
     }
    ]
+  },
+  {
+   "title": "Wie zegt nu wat over een doorstart? En wie zwijgt? Een overzicht",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/doorstart-regering-wat-zeggen-de-verschillende-partijen/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Grootschalige poging aan de gang om groot containerschip los te trekken op Westerschelde: \"Er zit beweging in\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/containerschip-ambition-westerschelde-vastgelopen/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Lee Majors (87) overleden, acteur bekend van 'The Six Million Dollar Man'",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/lee-majors-acteur-overleden/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 6000000,
+     "t": "Six Million"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5160000,
+     "t": "Six Million Dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Lee Majors (87) overleden, acteur bekend van 'The Six Million Dollar Man'"
+    }
+   ]
+  },
+  {
+   "title": "Hele politiekorps van stadje in Oklahoma stapt op na kritiek op hardhandige arrestatie vrouw van 70",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/vier-agenten-van-stadje-howe-stappen-op-na-politiegeweld-tegen-7/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 70,
+     "t": "70"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Val van verwende kinderen\" of \"showmannen in plaats van staatsmannen\": kranten in zuid én noord vernietigend",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/kranten/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Ook Van Peteghem (CD&V) hint op doorstart: \"Tussenweg tussen geen akkoord en nieuwe verkiezingen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/ook-van-peteghem-cdv-hint-op-doorstart-tussenweg-tussen-gee~1796023339820/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "2 doden en 20 gewonden na ongeval met touringcar in noorden van Duitsland",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/dode-en-meerdere-gewonden-na-ongeval-met-touringcar-in-noorden-v/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Groene partij steunt radicaal-linkse Mélenchon in strijd om presidentschap in Frankrijk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/franse-partij-ecologistes-steunt-presidentskandidatuur-melenchon/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Hield haar stevig tegen borst\": vrouw gitarist The Killers springt met baby uit raam om aan inbrekers te ontsnappen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/gitarist-the-killers-vrouw/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Vijf losgebroken paarden zetten Beersel op stelten en belanden op Brusselse Ring",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/vier-losgebroken-paarden-zetten-beersel-op-stelten/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "Vijf"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Ellie-May en Tore Sercu op veld KV Kortrijk: voetballers eren overleden kinderen op shirts",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/berrefonds-kv-kortrijk-speelt-met-overleden-kinderen-op-shirt-to/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Israël herstelt diplomatieke aanwezigheid in Ierland en Spanje: \"Einde van boycotbeleid\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/israel-diplomatieke-aanwezigheid-ierland-spanje-yair-lapid/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Duizenden mensen betogen in Tel Aviv voor én tegen nieuwe regering van Israël",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/duizenden-mensen-betogen-in-tel-aviv-voor-en-tegen-nieuwe-israel/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Dodental na zware ontploffingen in Servië stijgt naar 13, reddingsploegen kammen omgeving uit",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/servie-ontploffing-explosievenfabriek-president-meer-dan-1-700-g/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Poetin neemt via video deel aan G20-top in VS, Zelensky herinnert eraan dat Rusland agressor is",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/poetin-neemt-via-videoverbinding-deel-aan-g20-top/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Politie in Duitsland onderzoekt mogelijke sabotage op nieuwe spoorlijn naar Nederland",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/duitse-politie-onderzoekt-mogelijke-sabotage-op-nieuwe-spoorlijn/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Jongeman rijdt met wagen achterwaarts door vitrine van Aldi in Gingelom",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/jongeman-rijdt-met-wagen-achterwaarts-door-vitrine-van-aldi-in-g/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Defensie-industrie in België waarschuwt voor jarenlange achterstand: \"Technologie bestaat, regels blokkeren ons\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/defensie-innovatie-bedrijven-cronos-defense-senhive-regels-wette/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Ontsnapte tijger in India is levend gevangen: dier was uitgegroeid tot heuse internetsensatie",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/heel-india-was-in-de-ban-van-tijger-kumar-ontsnapt-dier-na-we/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Is duurste wijn ook beste? Topsommelier Trésor Vets ontkracht mythes over zijn vak",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/touche-tresor-vets-sommelier-the-jane-wijn-mythes-doe-maar-iets/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Het lief van een van mijn vrienden past niet in onze vriendenkring, wat nu?\": Rika Ponnet beantwoordt de vraag van Sander",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/rika-ponnet-lief-past-niet-in-vriendenkring/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Naam van Andrew duikt op in miljoenenfraudezaak: 2 overschrijvingen roepen lastige vragen op",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/britse-ex-prins-andrew-getuigt-in-rechtszaak-nebahat-isbilen-wa/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Meer vroege en late treinen: vanaf vandaag nieuwe dienstregeling op het spoor",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/meer-vroege-en-late-treinen-vanaf-vandaag-nieuwe-dienstregeling/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Een verslaving van 500 pagina’s",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/karl-ove-knausgard-boekentip-ruth-joos/",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 500,
+     "t": "500"
+    }
+   ],
+   "money": []
   }
  ],
- "articles": []
+ "articles": [
+  {
+   "id": "p.KK88Jwekq",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/britse-ex-prins-andrew-getuigt-in-rechtszaak-nebahat-isbilen-wa/",
+   "title": "Naam van Andrew duikt op in miljoenenfraudezaak: 2 overschrijvingen roepen lastige vragen op",
+   "published": "2026-12-13T06:02:00+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1800000,
+     "t": "1,8 miljoen"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 900000,
+     "t": "900.000"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 920000,
+     "t": "920.000"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 66,
+     "t": "66"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 81,
+     "t": "81"
+    },
+    {
+     "v": 900000,
+     "t": "900.000"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 81,
+     "t": "81"
+    },
+    {
+     "v": 1927,
+     "t": "1927"
+    },
+    {
+     "v": 2015,
+     "t": "2015"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 2400000,
+     "t": "2,4 miljoen"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2001,
+     "t": "2001"
+    },
+    {
+     "v": 2011,
+     "t": "2011"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 1700000,
+     "t": "1,7 miljoen"
+    },
+    {
+     "v": 900000,
+     "t": "900.000"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 920000,
+     "t": "920.000"
+    },
+    {
+     "v": 1,
+     "t": "Eén"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1800000,
+     "t": "1,8 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ontving",
+     "how": "article",
+     "ctx": "Er zullen lastige vragen gesteld worden over 2 overschrijvingen van samen een slordige 1,8 miljoen euro op zijn rekening."
+    },
+    {
+     "eur": 900000,
+     "t": "900.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ontving",
+     "how": "sentence",
+     "ctx": "In 2019 ontving Andrew Mountbatten-Windsor 900.000 euro van Turk."
+    },
+    {
+     "eur": 2400000,
+     "t": "2,4 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ontving",
+     "how": "article",
+     "ctx": "Turk zou 2,4 miljoen euro hebben overgemaakt naar diens bedrijf Alphabet Capital, waarvan een deel werd doorgesluisd naar Andrew zelf."
+    }
+   ]
+  },
+  {
+   "id": "p.aDee8LAka",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/karl-ove-knausgard-boekentip-ruth-joos/",
+   "title": "Een verslaving van 500 pagina’s",
+   "published": "2026-12-13T06:35:00+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2016,
+     "t": "2016"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.7nXZNevpA",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/heel-india-was-in-de-ban-van-tijger-kumar-ontsnapt-dier-na-we/",
+   "title": "Ontsnapte tijger in India is levend gevangen: dier was uitgegroeid tot heuse internetsensatie",
+   "published": "2026-12-13T07:01:16+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3682,
+     "t": "3.682"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lObb9LQ0W",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/touche-tresor-vets-sommelier-the-jane-wijn-mythes-doe-maar-iets/",
+   "title": "Is duurste wijn ook beste? Topsommelier Trésor Vets ontkracht mythes over zijn vak",
+   "published": "2026-12-13T07:04:00+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 600,
+     "t": "600"
+    },
+    {
+     "v": 700,
+     "t": "700"
+    },
+    {
+     "v": 200000,
+     "t": "200.000"
+    },
+    {
+     "v": 500000,
+     "t": "500.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 500000,
+     "t": "500.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "In zo’n zaak ligt toch gemakkelijk voor 200.000 tot 500.000 euro aan wijn."
+    }
+   ]
+  },
+  {
+   "id": "p.PqO8Lw8va",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/servie-ontploffing-explosievenfabriek-president-meer-dan-1-700-g/",
+   "title": "Dodentol na ontploffing in Servië stijgt naar 13, reddingsploegen kammen omgeving van explosievenfabriek uit",
+   "published": "2026-12-13T07:27:47+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 1770,
+     "t": "1.770"
+    },
+    {
+     "v": 122,
+     "t": "122"
+    },
+    {
+     "v": 41,
+     "t": "41"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.mRJ8Ea4bj",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/meer-vroege-en-late-treinen-vanaf-vandaag-nieuwe-dienstregeling/",
+   "title": "Meer vroege en late treinen: vanaf vandaag nieuwe dienstregeling op het spoor",
+   "published": "2026-12-13T07:30:08+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5.13"
+    },
+    {
+     "v": 13,
+     "t": "5.13"
+    },
+    {
+     "v": 5,
+     "t": "5.02"
+    },
+    {
+     "v": 2,
+     "t": "5.02"
+    },
+    {
+     "v": 5,
+     "t": "5.53"
+    },
+    {
+     "v": 53,
+     "t": "5.53"
+    },
+    {
+     "v": 700,
+     "t": "700"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mXqkKyE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/rika-ponnet-lief-past-niet-in-vriendenkring/",
+   "title": "\"Het lief van een van mijn vrienden past niet in onze vriendenkring, wat nu?\": Rika Ponnet beantwoordt de vraag van Sander",
+   "published": "2026-12-13T07:32:00+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epZAK0mG",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/poetin-neemt-via-videoverbinding-deel-aan-g20-top/",
+   "title": "Poetin neemt via videoverbinding deel aan G20-top in VS, Zelensky herinnert eraan dat Rusland agressor is",
+   "published": "2026-12-13T08:06:29+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.XEVvDlq47",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/duizenden-mensen-betogen-in-tel-aviv-voor-en-tegen-nieuwe-israel/",
+   "title": "Duizenden mensen betogen in Tel Aviv voor én tegen nieuwe regering van Israël",
+   "published": "2026-12-13T08:49:22+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.jGkXY4qKw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/defensie-innovatie-bedrijven-cronos-defense-senhive-regels-wette/",
+   "title": "Defensie-industrie in België waarschuwt voor jarenlange achterstand: \"Technologie bestaat, regels blokkeren ons\"",
+   "published": "2026-12-13T09:04:21+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 160000000,
+     "t": "160 miljoen"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    }
+   ],
+   "money": [
+    {
+     "eur": 160000000,
+     "t": "160 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "Dat zou dit jaar alleen al gaan om een investering van 160 miljoen euro."
+    }
+   ]
+  },
+  {
+   "id": "p.Yb5q7yq5X",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/kranten/",
+   "title": "\"Val van verwende kinderen\" of \"showmannen in plaats van staatsmannen\": kranten in zuid én noord vernietigend over val regering",
+   "published": "2026-12-13T10:15:57+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "vijf"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.KK8eEqdBa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/woning-onbewoonbaar-verklaard-na-uitslaande-brand-in-lubbeek/",
+   "title": "Huis onbewoonbaar na uitslaande brand in Lubbeek: gezin opgevangen bij vrienden of familie",
+   "published": "2026-12-13T10:38:51+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20.30"
+    },
+    {
+     "v": 30,
+     "t": "20.30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqO8EX9Je",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/jongeman-rijdt-met-wagen-achterwaarts-door-vitrine-van-aldi-in-g/",
+   "title": "Jongeman rijdt met wagen achterwaarts door vitrine van Aldi in Gingelom",
+   "published": "2026-12-13T10:40:17+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dlnlDxj",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/dode-en-meerdere-gewonden-na-ongeval-met-touringcar-in-noorden-v/",
+   "title": "2 doden en 20 gewonden na ongeval met touringcar in noorden van Duitsland",
+   "published": "2026-12-13T10:42:23+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.qENkbkBol",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/duitse-politie-onderzoekt-mogelijke-sabotage-op-nieuwe-spoorlijn/",
+   "title": "Politie in Duitsland onderzoekt mogelijke sabotage op nieuwe spoorlijn naar Nederland",
+   "published": "2026-12-13T11:11:33+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1910,
+     "t": "1910"
+    },
+    {
+     "v": 1950,
+     "t": "1950"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1,
+     "t": "1 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Gisteren konden passagiers de nieuwe verbinding voor 1 euro uitproberen."
+    }
+   ]
+  },
+  {
+   "id": "p.oLqmD8EWa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/vier-losgebroken-paarden-zetten-beersel-op-stelten/",
+   "title": "Vijf losgebroken paarden zetten Beersel op stelten en belanden op Brusselse Ring",
+   "published": "2026-12-13T11:24:51+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "Vijf"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLRYNZQQ4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/knal-op-schaatsbaan-be-mine-on-ice-in-beringen-verdachte-geiden/",
+   "title": "Knal op schaatsbaan be-MINE On Ice in Beringen: verdachte geïdentificeerd die bommetjes gooit",
+   "published": "2026-12-13T11:57:25+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 21,
+     "t": "21.30"
+    },
+    {
+     "v": 30,
+     "t": "21.30"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew41DaqjN",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/bilzen-hoeselt-duikt-in-de-wereld-van-dickens-met-nieuwe-musical/",
+   "title": "Bilzen-Hoeselt duikt in de wereld van Charles Dickens met nieuwe musical 'Een leven op papier'",
+   "published": "2026-12-13T12:17:15+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epZ56vkd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/brussel-co-vergiftiging-7-mesen-ziekenhuis-sint-gillis/",
+   "title": "Zeven personen naar ziekenhuis na CO-vergiftiging in Sint-Gillis, 1 bewoner verkeert in ernstige toestand",
+   "published": "2026-12-13T12:41:13+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "Zeven"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 21,
+     "t": "21.35"
+    },
+    {
+     "v": 35,
+     "t": "21.35"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 112,
+     "t": "112"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJmY6ALe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/anderlecht-steekpartij-gewonde-politie-mes/",
+   "title": "Zwaargewonde door mesaanval tijdens vechtpartij in Anderlecht",
+   "published": "2026-12-13T12:50:34+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20.30"
+    },
+    {
+     "v": 30,
+     "t": "20.30"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWo8RPn7",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/vier-agenten-van-stadje-howe-stappen-op-na-politiegeweld-tegen-7/",
+   "title": "Politiekorps van stadje in Oklahoma stapt op na kritiek op gebruik pepperspray en stroomstoten tegen vrouw van 70",
+   "published": "2026-12-13T12:53:13+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 64,
+     "t": "64"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 625,
+     "t": "625"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.QAbW0bGMP",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/heizijde-turnhout-actie-verkeer-drukte/",
+   "title": "\"Levensbedreigend verkeer\" en \"geen moment stilte\": buurt in Turnhout plaatst protestborden in voortuinen",
+   "published": "2026-12-13T13:31:18+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 600,
+     "t": "600"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.3BwZq6y0E",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/pajottegem-oetingen-cannabisplantage-politie-4-mensen-opgepakt/",
+   "title": "Politie ontdekt \"professioneel ingerichte\"\ncannabisplantage in woning in Oetingen: 4 mensen opgepakt",
+   "published": "2026-12-13T13:39:21+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 380,
+     "t": "380"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epZMXaxd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/containerschip-ambition-westerschelde-vastgelopen/",
+   "title": "Grootschalige poging aan de gang om groot containerschip los te trekken op Westerschelde: \"Er zit beweging in\"",
+   "published": "2026-12-13T13:41:50+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 4,
+     "t": "4.30"
+    },
+    {
+     "v": 30,
+     "t": "4.30"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 366,
+     "t": "366"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJmYmYQd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/twee-mensen-uit-dessel-gewond-bij-ongeval-in-heusden-zolder-ze/",
+   "title": "Twee mensen gewond bij ongeval in Heusden-Zolder: brandweer moest inzittende bevrijden",
+   "published": "2026-12-13T13:49:14+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 20,
+     "t": "20.15"
+    },
+    {
+     "v": 15,
+     "t": "20.15"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.JN4dWZbmQ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/berrefonds-kv-kortrijk-speelt-met-overleden-kinderen-op-shirt-to/",
+   "title": "Ellie-May en Tore Sercu op veld KV Kortrijk: voetballers eren overleden kinderen op shirts",
+   "published": "2026-12-13T13:50:29+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mLkpqnM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/doorstart-regering-wat-zeggen-de-verschillende-partijen/",
+   "title": "Vier partijen zinspelen op doorstart, alleen Vooruit zwijgt: dit zeggen de hoofdrolspelers (niet)",
+   "published": "2026-12-13T14:12:11+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "Vier"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 1000000000,
+     "t": "1 miljard"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dlbGkLe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/franse-partij-ecologistes-steunt-presidentskandidatuur-melenchon/",
+   "title": "Groene partij steunt radicaal-linkse Mélenchon in strijd om presidentschap in Frankrijk",
+   "published": "2026-12-13T14:34:10+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 67,
+     "t": "67"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Nv3RdaDpw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/ongeval-loppem-auto-op-dak-vrouw/",
+   "title": "Bestuurder belandt met auto ondersteboven in gracht langs E403 in Loppem: omstaanders bevrijden haar",
+   "published": "2026-12-13T14:40:29+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.WkjJ3QM31",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/bierbeek-meerdaalwoud-heg-akkervogels-geelgors/",
+   "title": "Lange heg aan rand van Meerdaalwoud in Bierbeek moet\nakkervogels helpen overleven",
+   "published": "2026-12-13T14:42:50+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 8000,
+     "t": "8.000"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWodxvmM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/vijf-leerlingen-uit-voeren-zingen-mee-in-het-koor-van-andre-rieu/",
+   "title": "Vijf leerlingen uit Voeren zingen mee in het koor van André Rieu in Maastricht",
+   "published": "2026-12-13T14:52:36+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "Vijf"
+    },
+    {
+     "v": 5,
+     "t": "Vijf"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.DYMZjMAxX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/israel-diplomatieke-aanwezigheid-ierland-spanje-yair-lapid/",
+   "title": "Israël gaat diplomatieke aanwezigheid in Ierland en Spanje herstellen: \"Einde van boycotbeleid\"",
+   "published": "2026-12-13T15:07:27+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 1400000,
+     "t": "1,4 miljoen"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lOb4kQP4o",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/voetbalbeurs-met-speciale-shirts-in-bokrijk-in-genk-lokt-veel-vo/",
+   "title": "Voetbalshirtbeurs in Bokrijk in Genk trekt honderden bezoekers: \"Shirts van Ronaldo, Platini en Anele\"",
+   "published": "2026-12-13T15:18:14+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 58,
+     "t": "58"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 58,
+     "t": "58"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 58,
+     "t": "58"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqmJkeDa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/gitarist-the-killers-vrouw/",
+   "title": "\"Ik hield haar stevig tegen mijn borst\": vrouw van gitarist The Killers springt met baby uit raam om aan inbrekers te ontsnappen",
+   "published": "2026-12-13T15:21:37+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 15000,
+     "t": "15.000"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2000,
+     "t": "2000"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": [
+    {
+     "eur": 12900,
+     "t": "15.000 dollar",
+     "cur": "USD",
+     "dir": "lost",
+     "kw": "buit",
+     "how": "sentence",
+     "ctx": "Volgens verschillende Amerikaanse media konden de dieven zo'n 15.000 dollar aan goederen - waaronder luxehandtassen - buitmaken, maar de politie wil voorlopig niets prijsgeven over een eventuele buit."
+    }
+   ]
+  },
+  {
+   "id": "p.kQORbKXE5",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/huisarresten-oudejaarsnacht-antwerpen/",
+   "title": "Antwerpen legt tientallen jongeren huisarrest op tijdens oudejaarsnacht, burgemeester stuurt 250 brieven naar ouders",
+   "published": "2026-12-13T15:41:23+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 101,
+     "t": "101"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 18,
+     "t": "18.00"
+    },
+    {
+     "v": 0,
+     "t": "18.00"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 8,
+     "t": "08.00"
+    },
+    {
+     "v": 0,
+     "t": "08.00"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 51,
+     "t": "51"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Ovk45kA8J",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/lee-majors-acteur-overleden/",
+   "title": "Lee Majors (87) overleden, acteur bekend van 'The Six Million Dollar Man'",
+   "published": "2026-12-13T15:49:51+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 6000000,
+     "t": "Six Million"
+    },
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 1939,
+     "t": "1939"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 140,
+     "t": "140"
+    },
+    {
+     "v": 6000000,
+     "t": "Six Million"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5160000,
+     "t": "Six Million Dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Lee Majors (87) overleden, acteur bekend van 'The Six Million Dollar Man'"
+    }
+   ]
+  },
+  {
+   "id": "p.M9mLQRMXp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/toerisme-vlaanderen-zoekt-partner-en-start-overleg-over-toekomst/",
+   "title": "Hoe ziet toekomst eruit voor kasteel Vilain XIIII\nin Leut? Toerisme Vlaanderen zoekt partner en start overleg",
+   "published": "2026-12-13T16:16:10+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mLnd6nq",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/kindje-jezus-gestolen-vorst-laakdal/",
+   "title": "Kindje Jezus gestolen uit kerststal op markt van Groot-Vorst: \"Bijzonder pijnlijk voor het hele dorp\"",
+   "published": "2026-12-13T16:48:26+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.mRJ8GMAv7",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/auto-rijdt-in-vitrine-van-jumbo-in-genk-geen-gewonden/",
+   "title": "Auto rijdt in vitrine van Jumbo in Genk: geen gewonden",
+   "published": "2026-12-13T17:11:46+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14.15"
+    },
+    {
+     "v": 15,
+     "t": "14.15"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYN7Gq9e",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/foutparkeerders-op-plaatsen-mensen-met-beperking/",
+   "title": "Meer dan 400 foutparkeerders per jaar op plaatsen voor mensen met beperking in Sint-Niklaas",
+   "published": "2026-12-13T17:12:55+01:00",
+   "first_seen": "2026-12-13T17:27:04+01:00",
+   "numbers": [
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 413,
+     "t": "413"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 413,
+     "t": "413"
+    }
+   ],
+   "money": []
+  }
+ ]
 }

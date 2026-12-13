@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-13T03:20:20+01:00",
+ "updated_at": "2026-12-13T17:27:04+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 110,
-    "numbers": 1272,
-    "mean": 172426995.8409,
+    "count": 111,
+    "numbers": 1276,
+    "mean": 171886472.3587,
     "median": 16.0,
     "min": {
      "v": -6,
@@ -2919,10 +2919,10 @@
   {
    "date": "2026-12-13",
    "headlines": {
-    "count": 12,
-    "numbers": 7,
-    "mean": 215663.5714,
-    "median": 1600,
+    "count": 36,
+    "numbers": 16,
+    "mean": 469396.5,
+    "median": 45.0,
     "min": {
      "v": 2,
      "t": "Twee",
@@ -2930,28 +2930,42 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/twee-lichamen-aangetroffen-in-woning-in-erpe-mere/"
     },
     "max": {
-     "v": 1500000,
-     "t": "1,5 miljoen",
-     "title": "Toch geen Rubensjaar in 2030: Antwerpen schrapt feest om 1,5 miljoen euro te besparen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/antwerpen-trekt-stekker-uit-rubensjaar-in-2030/"
+     "v": 6000000,
+     "t": "Six Million",
+     "title": "Lee Majors (87) overleden, acteur bekend van 'The Six Million Dollar Man'",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/lee-majors-acteur-overleden/"
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 40,
+    "numbers": 309,
+    "mean": 3833874.4369,
+    "median": 17,
+    "min": {
+     "v": 0,
+     "t": "18.00",
+     "title": "Antwerpen legt tientallen jongeren huisarrest op tijdens oudejaarsnacht, burgemeester stuurt 250 brieven naar ouders",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/huisarresten-oudejaarsnacht-antwerpen/"
+    },
+    "max": {
+     "v": 1000000000,
+     "t": "1 miljard",
+     "title": "Vier partijen zinspelen op doorstart, alleen Vooruit zwijgt: dit zeggen de hoofdrolspelers (niet)",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/doorstart-regering-wat-zeggen-de-verschillende-partijen/"
+    }
    },
    "money": {
-    "count": 1,
+    "count": 2,
     "lost": 0,
-    "gained": 1500000,
+    "gained": 6660000,
     "biggest_gained": {
-     "eur": 1500000,
-     "t": "1,5 miljoen euro",
-     "title": "Toch geen Rubensjaar in 2030: Antwerpen schrapt feest om 1,5 miljoen euro te besparen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/antwerpen-trekt-stekker-uit-rubensjaar-in-2030/"
+     "eur": 5160000,
+     "t": "Six Million Dollar",
+     "title": "Lee Majors (87) overleden, acteur bekend van 'The Six Million Dollar Man'",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/lee-majors-acteur-overleden/"
     },
     "neutral": 0,
-    "net": 1500000
+    "net": 6660000
    }
   }
  ]
