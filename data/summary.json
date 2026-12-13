@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-12T11:36:01+01:00",
+ "updated_at": "2026-12-13T03:20:20+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 109,
-    "numbers": 1264,
-    "mean": 173518305.8716,
+    "count": 110,
+    "numbers": 1272,
+    "mean": 172426995.8409,
     "median": 16.0,
     "min": {
      "v": -6,
@@ -2885,10 +2885,10 @@
     }
    },
    "articles": {
-    "count": 21,
-    "numbers": 239,
-    "mean": 3160.5259,
-    "median": 21,
+    "count": 50,
+    "numbers": 601,
+    "mean": 168698433.4727,
+    "median": 23,
     "min": {
      "v": 0,
      "t": "000",
@@ -2896,10 +2896,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/ondanks-europees-verbod-op-uitkleed-apps-duikt-reclame-op-tik/"
     },
     "max": {
-     "v": 190000,
-     "t": "190.000",
-     "title": "Maleisië stuurt opnieuw 1.450 migranten terug naar Myanmar: \"Onmiskenbaar gevaarlijk\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/maleisie-stuurt-opnieuw-migranten-terug-naar-myanmar/"
+     "v": 10000000000,
+     "t": "10 miljard",
+     "title": "\"Helaas is het niet gelukt\": deze sms van De Wever luidde einde begrotingsoverleg in, dit waren de kantelmomenten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/begroting-tijdslijn/"
     }
    },
    "money": {
@@ -2914,6 +2914,44 @@
     },
     "neutral": 0,
     "net": 11300000
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "headlines": {
+    "count": 12,
+    "numbers": 7,
+    "mean": 215663.5714,
+    "median": 1600,
+    "min": {
+     "v": 2,
+     "t": "Twee",
+     "title": "Twee lichamen aangetroffen in woning in Erpe-Mere",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/twee-lichamen-aangetroffen-in-woning-in-erpe-mere/"
+    },
+    "max": {
+     "v": 1500000,
+     "t": "1,5 miljoen",
+     "title": "Toch geen Rubensjaar in 2030: Antwerpen schrapt feest om 1,5 miljoen euro te besparen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/antwerpen-trekt-stekker-uit-rubensjaar-in-2030/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 1,
+    "lost": 0,
+    "gained": 1500000,
+    "biggest_gained": {
+     "eur": 1500000,
+     "t": "1,5 miljoen euro",
+     "title": "Toch geen Rubensjaar in 2030: Antwerpen schrapt feest om 1,5 miljoen euro te besparen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/antwerpen-trekt-stekker-uit-rubensjaar-in-2030/"
+    },
+    "neutral": 0,
+    "net": 1500000
    }
   }
  ]
