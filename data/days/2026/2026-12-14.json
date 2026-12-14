@@ -1,0 +1,913 @@
+{
+ "date": "2026-12-14",
+ "headlines": [
+  {
+   "title": "Rousseau doorbreekt stilzwijgen en is wantrouwig over doorstart: \"Met deze inhoud gaat het niet lukken\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/rousseau-doorbreekt-stilzwijgen-en-is-wantrouwig-over-doorstart~1796023339820/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Wereldwijd problemen bij Instagram, Whatsapp en Facebook",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/problemen-bij-meta-instagram-whatsapp-en-facebook/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Al 100 keer gezegd dat ik geen goud heb meegenomen\": hoe gaat het nu met Kobe na de goudvondst in Dendermonde?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/eindejaar-terugblik-mensen-van-2026-kobe-goudschat-dendermonde-9/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Gezondheidsproblemen door PFAS kunnen samenleving in Vlaanderen tientallen miljarden euro's kosten",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/gezondheidskosten-pfas-voor-vlaanderen/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nog een reeks over Breendonk? Jawel, maar dit nieuwe perspectief moet je gehoord hebben",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/podcast-breendonk/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nieuwe treinverbinding tussen Amsterdam en Parijs, via Antwerpen en Gent: \"Lovenswaardig initiatief, maar...\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/govolta-rijdt-vanaf-vandaag-tussen-amsterdam-en-parijs-via-antw/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Zeker 61 doden bij aardbeving met kracht van 5.8 in noordwesten van China",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/china-aardbeving-ganzu/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 61,
+     "t": "61"
+    },
+    {
+     "v": 5.8,
+     "t": "5.8"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Trump rekent op respect van andere leiders voor Poetin nu Russische president virtueel deelneemt aan G20-top",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/trump-burnham-poetin-g20/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"De Conservatieven zijn er\": voormalig CD&V-boegbeeld Pieter De Crem richt nieuwe partij op",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/pieter-de-crem-nieuwe-partij-de-conservatieven/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Val van verwende kinderen\" of \"showmannen in plaats van staatsmannen\": kranten in zuid én noord vernietigend over val regering",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/kranten/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "17 sleepboten slagen erin om gestrande containerreus vlot te trekken op Westerschelde",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/containerschip-ambition-westerschelde-vastgelopen/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Nieuwe Israëlische regering wil onderzoekscommissie voor Hamas-aanval van 2023",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/nieuwe-israelische-regering-wil-onderzoekscommissie-voor-hamasa~1787143375321/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2023,
+     "t": "2023"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Dodentol na ontploffing in Servië stijgt naar 14, reddingsploegen kammen omgeving van explosievenfabriek uit",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/servie-ontploffing-explosievenfabriek-president-meer-dan-1-700-g/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Tomorrowland Thailand krijgt tweede editie in 2027",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/tomorrowland-thailand-krijgt-tweede-editie-in-2027/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "2 doden en 20 gewonden na ongeval met Flixbus in noorden van Duitsland",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/dode-en-meerdere-gewonden-na-ongeval-met-touringcar-in-noorden-v/",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "p.nwvYMeqbb",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/eindejaar-terugblik-mensen-van-2026-kobe-goudschat-dendermonde-9/",
+   "title": "\"Al 100 keer gezegd dat ik geen goud heb meegenomen\": hoe gaat het nu met Kobe na de goudvondst in Dendermonde?",
+   "published": "2026-12-14T05:06:40+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 4,
+     "t": "Vier"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 9000000,
+     "t": "9 miljoen"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 49,
+     "t": "49"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 9000000,
+     "t": "9 miljoen"
+    },
+    {
+     "v": 49,
+     "t": "49"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 9000000,
+     "t": "9 miljoen"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 9000000,
+     "t": "9 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "gevonden",
+     "how": "sentence",
+     "ctx": "Vier maanden nadat jobstudent Kobe (18) een goudschat van 9 miljoen euro heeft gevonden op een bouwwerf in Dendermonde, blijft de vraag terugkomen op school en bij vrienden."
+    }
+   ]
+  },
+  {
+   "id": "p.8epb5Ep0M",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/podcast-breendonk/",
+   "title": "Nog een reeks over Breendonk? Jawel, maar dit nieuwe perspectief moet je gehoord hebben",
+   "published": "2026-12-14T05:08:44+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3600,
+     "t": "3.600"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1942,
+     "t": "1942"
+    },
+    {
+     "v": 1945,
+     "t": "1945"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.11pvJ43ya",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/govolta-rijdt-vanaf-vandaag-tussen-amsterdam-en-parijs-via-antw/",
+   "title": "Nieuwe treinverbinding tussen Amsterdam en Parijs, via Antwerpen en Gent: \"Lovenswaardig initiatief, maar...\"",
+   "published": "2026-12-14T05:17:38+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2030,
+     "t": "2030"
+    },
+    {
+     "v": 8,
+     "t": "acht"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 2030,
+     "t": "2030"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.0YpZGnw4M",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/twee-gewonden-bij-vechtpartij-in-winkel-in-brussel/",
+   "title": "Twee gewonden bij vechtpartij in winkel in Brussel",
+   "published": "2026-12-14T05:53:17+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.3BwZbpPDE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/wijkschool-zonnebloempje-lokeren-dicht-onbereikbaar/",
+   "title": "18 van de 22 kleuters komen uit Nederland: wijkschool Zonnebloempje in Lokeren sluit de deuren",
+   "published": "2026-12-14T06:00:26+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2.5,
+     "t": "2,5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWoevlmB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/china-aardbeving-ganzu/",
+   "title": "Zeker 61 doden bij aardbeving met kracht van 5.8 in noordwesten van China",
+   "published": "2026-12-14T06:41:49+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 61,
+     "t": "61"
+    },
+    {
+     "v": 5.8,
+     "t": "5.8"
+    },
+    {
+     "v": 61,
+     "t": "61"
+    },
+    {
+     "v": 5.8,
+     "t": "5,8"
+    },
+    {
+     "v": 61,
+     "t": "61"
+    },
+    {
+     "v": 116,
+     "t": "116"
+    },
+    {
+     "v": 5,
+     "t": "5.13"
+    },
+    {
+     "v": 13,
+     "t": "5.13"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 5.8,
+     "t": "5,8"
+    },
+    {
+     "v": 5.4,
+     "t": "5,4"
+    },
+    {
+     "v": 41,
+     "t": "41"
+    },
+    {
+     "v": 5,
+     "t": "5.00"
+    },
+    {
+     "v": 0,
+     "t": "5.00"
+    },
+    {
+     "v": 900,
+     "t": "900"
+    },
+    {
+     "v": 202,
+     "t": "202"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 151,
+     "t": "151"
+    },
+    {
+     "v": 10,
+     "t": "tien"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.GvoonxKYd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/gezondheidskosten-pfas-voor-vlaanderen/",
+   "title": "Gezondheidsproblemen door PFAS kunnen samenleving in Vlaanderen tientallen miljarden euro's kosten",
+   "published": "2026-12-14T07:00:00+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 61000000000,
+     "t": "61 miljard"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 8,
+     "t": "acht"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 13612,
+     "t": "13.612"
+    },
+    {
+     "v": 0.5,
+     "t": "0,5"
+    },
+    {
+     "v": 116,
+     "t": "116"
+    },
+    {
+     "v": 7.8,
+     "t": "7,8"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1100000,
+     "t": "1,1 miljoen"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 61000000000,
+     "t": "61 miljard"
+    },
+    {
+     "v": 1400,
+     "t": "1.400"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": [
+    {
+     "eur": 61000000000,
+     "t": "61 miljard euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "Alleen al luchtweginfecties die veroorzaakt zijn door PFAS-vervuiling, kunnen Vlaanderen naar schatting 61 miljard euro kosten."
+    },
+    {
+     "eur": 1100000,
+     "t": "1,1 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "title",
+     "ctx": "Voor teelbalkanker gaat het nog om een behapbare 1,1 miljoen euro gespreid over de volgende 65 jaar."
+    }
+   ]
+  },
+  {
+   "id": "p.y31jOLo9n",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/frituur-spiegelplein-jette-betaalt-voorlopig-geen-huur-belangri/",
+   "title": "Nieuwe uitbaters van frietkot op Koningin Astridplein in Jette betalen na anderhalve maand nog geen huur aan gemeente",
+   "published": "2026-12-14T07:06:00+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 90000,
+     "t": "90.000"
+    },
+    {
+     "v": 55000,
+     "t": "55.000"
+    },
+    {
+     "v": 145000,
+     "t": "145.000"
+    },
+    {
+     "v": 4500,
+     "t": "4.500"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 540000,
+     "t": "540.000"
+    },
+    {
+     "v": 145000,
+     "t": "145.000"
+    },
+    {
+     "v": 25000,
+     "t": "25.000"
+    },
+    {
+     "v": 175000,
+     "t": "175.000"
+    },
+    {
+     "v": 4500,
+     "t": "4.500"
+    }
+   ],
+   "money": [
+    {
+     "eur": 90000,
+     "t": "90.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeringen",
+     "how": "article",
+     "ctx": "Daar maakte de gemeente in augustus dit jaar 90.000 euro voor vrij."
+    },
+    {
+     "eur": 55000,
+     "t": "55.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeringssubsidie",
+     "how": "sentence",
+     "ctx": "Op de gemeenteraad van vorige maand keurde de meerderheid (LBJette, MR-Anders, Ecolo-Groen) een investeringssubsidie goed van 55.000 euro voor overige renovatiekosten."
+    },
+    {
+     "eur": 145000,
+     "t": "145.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kostte",
+     "how": "sentence",
+     "ctx": "Het in orde brengen van het frietkot kostte de gemeente dus al 145.000 euro."
+    },
+    {
+     "eur": 4500,
+     "t": "4.500 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeringen",
+     "how": "article",
+     "ctx": "In ruil vraagt de gemeente wel een maandelijkse huur van 4.500 euro."
+    },
+    {
+     "eur": 540000,
+     "t": "540.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeringen",
+     "how": "article",
+     "ctx": "\"Op 10 jaar tijd moet dat voor 540.000 euro aan gemeentelijke inkomsten zorgen\", zei schepen van Patrimonium Nathalie De Swaef (Groen) daar tijdens de gemeenteraad van vorige maand over in een antwoord op een vraag van gemeenteraadslid Fouad Ahidar."
+    },
+    {
+     "eur": 145000,
+     "t": "145.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "Voor de gemeente loopt de factuur voorlopig nog, want naast de investering van 145.000 euro die de gemeente tot nu toe heeft goedgekeurd, kondigde schepen De Swaef tijdens de gemeenteraad aan dat er nog een laatste schijf van 25.000 euro zit aan te komen."
+    },
+    {
+     "eur": 25000,
+     "t": "25.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "Voor de gemeente loopt de factuur voorlopig nog, want naast de investering van 145.000 euro die de gemeente tot nu toe heeft goedgekeurd, kondigde schepen De Swaef tijdens de gemeenteraad aan dat er nog een laatste schijf van 25.000 euro zit aan te komen."
+    },
+    {
+     "eur": 175000,
+     "t": "175.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeren",
+     "how": "sentence",
+     "ctx": "\"Het was toen niet duidelijk dat de gemeente zelf 175.000 euro zou investeren in de renovatie van het frietkot\", zegt Ahidar aan BRUZZ."
+    }
+   ]
+  },
+  {
+   "id": "p.8epZkBvwY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/man-gestoken-in-de-hals-bij-vechtpartij-in-antwerpen-noord-een/",
+   "title": "Man gestoken in hals bij vechtpartij in Antwerpen-Noord, één verdachte opgepakt",
+   "published": "2026-12-14T07:07:38+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 3,
+     "t": "3.45"
+    },
+    {
+     "v": 45,
+     "t": "3.45"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epZGbaEJ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/trump-burnham-poetin-g20/",
+   "title": "Trump rekent op respect van andere leiders voor Poetin nu Russische president virtueel deelneemt aan G20-top",
+   "published": "2026-12-14T07:13:02+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epZkLqVG",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/problemen-bij-meta-instagram-whatsapp-en-facebook/",
+   "title": "Wereldwijd problemen bij Instagram, Whatsapp en Facebook",
+   "published": "2026-12-14T07:20:39+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.mRJ8MBJ59",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/monument-vermoorde-pater-pol-feyen-de-hoef-hechtel-hechtel-eksel/",
+   "title": "3 jaar na zijn dood in Congo krijgt vermoorde missionaris Pol Feyen een herdenkingsmonument in Hechtel",
+   "published": "2026-12-14T07:34:25+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 82,
+     "t": "82"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 82,
+     "t": "82"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epZk79mM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/kortenaken-gemeentehuis-renovatie-verbouwing-toegankelijkheid-di/",
+   "title": "Kortenaken renoveert gemeentehuis voor 1 miljoen euro: nieuw onthaal, aparte spreekkamers en snelloket",
+   "published": "2026-12-14T07:39:33+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1000000,
+     "t": "1 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "article",
+     "ctx": "Kortenaken renoveert gemeentehuis voor 1 miljoen euro: nieuw onthaal, aparte spreekkamers en snelloket"
+    },
+    {
+     "eur": 1000000,
+     "t": "1 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "De renovatie kost in totaal 1 miljoen euro en duurt naar verwachting 1 jaar."
+    }
+   ]
+  }
+ ]
+}

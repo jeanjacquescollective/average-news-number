@@ -2061,6 +2061,418 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.JN4dnDOPw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/brand-in-keuken-van-cultureel-centrum-vroenhoven-2-gewonden/",
+   "title": "Brand in keuken parochiezaal Vroenhoven: 2 gewonden",
+   "published": "2026-12-13T17:47:45+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15.30"
+    },
+    {
+     "v": 30,
+     "t": "15.30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dl9NjGV",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/pieter-de-crem-nieuwe-partij-de-conservatieven/",
+   "title": "\"De Conservatieven zijn er\": voormalig\nCD&V-boegbeeld Pieter De Crem richt nieuwe partij op",
+   "published": "2026-12-13T18:02:42+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 64,
+     "t": "64"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.11pZaZ4VJ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/leuven-verkeerscontrole-spookrijder-ring-22-alcohol/",
+   "title": "Politie vat 22-jarige spookrijder met voorlopig rijbewijs op\nLeuvense ring",
+   "published": "2026-12-13T18:06:08+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 240,
+     "t": "240"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1700,
+     "t": "1.700"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1700,
+     "t": "1.700 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "kreeg",
+     "how": "article",
+     "ctx": "Hij had ook 1.700 euro cash op zak."
+    }
+   ]
+  },
+  {
+   "id": "p.E1dl9Q07Q",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/nieuwe-buslijn-396-verbindt-gent-met-terneuzen/",
+   "title": "Nieuwe snelle buslijn 396 verbindt Gent met Terneuzen",
+   "published": "2026-12-13T18:38:33+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 396,
+     "t": "396"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1.5,
+     "t": "anderhalf"
+    },
+    {
+     "v": 396,
+     "t": "396"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 0,
+     "t": "00"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 0,
+     "t": "00"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epZ6wn5K",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/tomorrowland-thailand-krijgt-tweede-editie-in-2027/",
+   "title": "Tomorrowland Thailand krijgt tweede editie in 2027",
+   "published": "2026-12-13T18:43:17+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 150000,
+     "t": "150.000"
+    },
+    {
+     "v": 187,
+     "t": "187"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 170,
+     "t": "170"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.APQZl7Kmw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/personeel-ocmw-sint-joost-voert-maandag-actie-dreiging-ontslage/",
+   "title": "Personeel OCMW Sint-Joost voert maandag actie: ‘Dreiging ontslagen en geen transparantie'",
+   "published": "2026-12-13T19:45:24+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.pAx3lxAm7",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/ieper-kerstkoren-zingen-op-5-plekken-100-mensen/",
+   "title": "Van kathedraal tot Vleeshuis: 11 Ieperse koren gaven concerten op 5 plekken in het centrum",
+   "published": "2026-12-13T20:10:47+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 14,
+     "t": "14.30"
+    },
+    {
+     "v": 30,
+     "t": "14.30"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pZayVnk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/groen-park-geraardsbergen-op-plek-van-openluchtzwembad-landscha/",
+   "title": "Landschapspark Den Bleek geopend op plek van openluchtzwembad in Geraardsbergen",
+   "published": "2026-12-13T20:13:42+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 130,
+     "t": "130"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1933,
+     "t": "1933"
+    },
+    {
+     "v": 1956,
+     "t": "1956"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqmbWWKe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/gedenksteen-voor-sterrenkindjes-onthuld-in-eeklo-aan-az-alma/",
+   "title": "Gedenkteken voor sterrenkindjes onthuld in Eeklo aan AZ Alma",
+   "published": "2026-12-13T20:45:49+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.GvoYX038n",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/spectaculaire-sterrenregen-vannacht-of-bederft-bewolking-de-pret/",
+   "title": "Spectaculaire sterrenregen vannacht of bederft bewolking de pret?",
+   "published": "2026-12-13T21:11:31+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvWXqV4N",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/man-gooit-inboedel-op-straat-in-maasmechelen-speciale-eenheden/",
+   "title": "Man gooit inboedel op straat in Maasmechelen: speciale eenheden gevraagd voor bijstand",
+   "published": "2026-12-13T23:00:07+01:00",
+   "first_seen": "2026-12-14T07:42:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 0,
+     "t": "0.30"
+    },
+    {
+     "v": 30,
+     "t": "0.30"
+    }
+   ],
+   "money": []
   }
  ]
 }

@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-13T17:27:04+01:00",
+ "updated_at": "2026-12-14T07:42:08+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 111,
-    "numbers": 1276,
-    "mean": 171886472.3587,
-    "median": 16.0,
+    "count": 112,
+    "numbers": 1292,
+    "mean": 169757847.3828,
+    "median": 15.5,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2937,10 +2937,10 @@
     }
    },
    "articles": {
-    "count": 40,
-    "numbers": 309,
-    "mean": 3833874.4369,
-    "median": 17,
+    "count": 51,
+    "numbers": 382,
+    "mean": 3101668.0982,
+    "median": 16.5,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -2966,6 +2966,52 @@
     },
     "neutral": 0,
     "net": 6660000
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "headlines": {
+    "count": 15,
+    "numbers": 9,
+    "mean": 474.4222,
+    "median": 20,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "2 doden en 20 gewonden na ongeval met Flixbus in noorden van Duitsland",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/dode-en-meerdere-gewonden-na-ongeval-met-touringcar-in-noorden-v/"
+    },
+    "max": {
+     "v": 2027,
+     "t": "2027",
+     "title": "Tomorrowland Thailand krijgt tweede editie in 2027",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/tomorrowland-thailand-krijgt-tweede-editie-in-2027/"
+    }
+   },
+   "articles": {
+    "count": 13,
+    "numbers": 127,
+    "mean": 960884616.5008,
+    "median": 26,
+    "min": {
+     "v": 0,
+     "t": "5.00",
+     "title": "Zeker 61 doden bij aardbeving met kracht van 5.8 in noordwesten van China",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/china-aardbeving-ganzu/"
+    },
+    "max": {
+     "v": 61000000000,
+     "t": "61 miljard",
+     "title": "Gezondheidsproblemen door PFAS kunnen samenleving in Vlaanderen tientallen miljarden euro's kosten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/gezondheidskosten-pfas-voor-vlaanderen/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
