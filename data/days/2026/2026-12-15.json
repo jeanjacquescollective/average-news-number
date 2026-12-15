@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-15",
+ "headlines": [
+  {
+   "title": "Verougstraete (Les Engagés) geschokt door \"valse informatie\" van Rousseau over tabel: \"Geen grenzen van schaamte\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/verougstraete-les-engages-geschokt-door-valse-informatie-van~1796023339820/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Frank Vandenbroucke (Vooruit) over politieke crisis na 30 jaar ervaring: \"Zoiets heb ik nog nooit meegemaakt\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/frank-vandenbroucke-over-ontslag-regering-de-wever/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Pensioensparen levert niet zoveel meer op door hoge instapkosten: \"Er zijn alternatieven die meer opbrengen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/pensioensparen/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Duitse bondskanselier Merz tegen Russische minister Lavrov: \"Hoeveel soldaten wil Rusland nog opofferen?\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/duitse-bondskanselier-merz-tegen-russische-minister-lavrov-hoe~1797265346443/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Raoni (94) overleden: de man met lippenschijf die decennialang vocht voor Amazonewoud",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/braziliaanse-stamhoofd-en-milieuactivits-raoni-overleden/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 94,
+     "t": "94"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Haar dochters zaten intussen in woonkamer: hoe Jessica Lancini haar man vermoordde",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/jessica-lancini-proces-achtergrond/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Politie verspreidt opsporingsbericht van partner, al tientallen tips na ontsnapping",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/lancini-opsporingsbericht-tips/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Bekijk: dit zijn de nieuwe eurobankbiljetten",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bekijk-dit-zijn-de-nieuwe-euro-bankbiljetten/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Brugse Maryke mocht mee beslissen over nieuwe eurobiljetten: \"Verfrissend en kleurrijk\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bankbiljetten-europa-marieke-brugge-enige-belgische-nieuw-ontwer/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "25 euro voor 15 minuten bij wereldberoemd fresco: blik op 'Het laatste avondmaal' van Da Vinci wordt fors duurder",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/blik-op-da-vinci-s-laatste-avondmaal-wordt-fors-duurder/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": [
+    {
+     "eur": 25,
+     "t": "25 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "duurder",
+     "how": "sentence",
+     "ctx": "25 euro voor 15 minuten bij wereldberoemd fresco: blik op 'Het laatste avondmaal' van Da Vinci wordt fors duurder"
+    }
+   ]
+  },
+  {
+   "title": "Rechter beslist: 17-jarige verdachte van moord op Chinese chef-kok in Brooklyn berecht als volwassene",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/17-jarige-verdachte-van-moord-op-chinese-chef-kok-in-brooklyn-za/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Ontmanteling van grootschalige crypto-fraude met ruim 2.600 slachtoffers in Europa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/ontmanteling-van-grootschalige-crypto-fraude-met-ruim-2-600-slac/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2600,
+     "t": "2.600"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Is België nog bestuurbaar? Ivan De Vadder beantwoordt jullie vragen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/ivan-de-vadder-beantwoordt-jullie-vragen-over-de-politieke-crisi/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Politicologen over crisis: \"Het was wellicht om schokeffect te creëren, maar dit is niet ernstig\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/politicologen-politieke-crisis/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Van 'sterkste schouders' tot 'doorstart': waarom klinken in deze regeringscrisis plots overal dezelfde woorden?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/politiek-uitdrukkingen-verklaring-laatste-rechte-lijn-zwarte-pie/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "17-jarige gedood bij steekpartij in middelbare school in Dordrecht, 2 verdachten opgepakt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/dode-bij-steekpartij-in-middelbare-school-in-dordrecht/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Zaten er dichtbij, maar politiek zat in de weg\": Europese CO2-taks voor industrie wordt voorlopig niet aangepast",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/hertekening-europese-co2-taks-loopt-spaak/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Na cyberaanval: ook deze week geen oplossing in zicht voor wie cadeaukaart heeft van HEMA, Coolblue en bol.com",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/cadeaubonnen-nog-niet-opnieuw-bruikbaar/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Texas en Louisiana mogen openbare scholen verplichten om de 'Tien Geboden' in de klas op te hangen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/verenigde-staten-tien-geboden-in-openbare-scholen/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "Tien"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Geboortelantaarns in Gent branden (even) niet: \"Digitaal signaal moet vaste lijn vervangen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/gent-geboorte-veerleplein-lichtkunstwerk-gravensteen-reparatie/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nigeria is na Oekraïne dodelijkste land ter wereld: hoe komt dat?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/nigeria-tweede-dodelijkste-conflict/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Dode en 15 gewonden bij brand in tehuis voor mensen met verstandelijke beperking: parket onderzoekt brandstichting",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/brandstichting-henegouwen-dode-tehuis/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Politicoloog over comeback De Crem: \"Nieuwe poging om opnieuw burgemeester te worden\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/conservatieven-de-crem-bouteca-analyse/",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  }
+ ],
+ "articles": []
+}

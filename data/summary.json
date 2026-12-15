@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-14T07:42:08+01:00",
+ "updated_at": "2026-12-15T03:52:08+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 112,
-    "numbers": 1292,
-    "mean": 169757847.3828,
-    "median": 15.5,
+    "count": 113,
+    "numbers": 1294,
+    "mean": 169495470.4997,
+    "median": 15.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2989,10 +2989,10 @@
     }
    },
    "articles": {
-    "count": 13,
-    "numbers": 127,
-    "mean": 960884616.5008,
-    "median": 26,
+    "count": 90,
+    "numbers": 841,
+    "mean": 181374897.4423,
+    "median": 20,
     "min": {
      "v": 0,
      "t": "5.00",
@@ -3012,6 +3012,44 @@
     "gained": 0,
     "neutral": 0,
     "net": 0
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "headlines": {
+    "count": 23,
+    "numbers": 10,
+    "mean": 282.5,
+    "median": 17.0,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "17-jarige gedood bij steekpartij in middelbare school in Dordrecht, 2 verdachten opgepakt",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/dode-bij-steekpartij-in-middelbare-school-in-dordrecht/"
+    },
+    "max": {
+     "v": 2600,
+     "t": "2.600",
+     "title": "Ontmanteling van grootschalige crypto-fraude met ruim 2.600 slachtoffers in Europa",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/ontmanteling-van-grootschalige-crypto-fraude-met-ruim-2-600-slac/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 1,
+    "lost": 25,
+    "biggest_lost": {
+     "eur": 25,
+     "t": "25 euro",
+     "title": "25 euro voor 15 minuten bij wereldberoemd fresco: blik op 'Het laatste avondmaal' van Da Vinci wordt fors duurder",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/blik-op-da-vinci-s-laatste-avondmaal-wordt-fors-duurder/"
+    },
+    "gained": 0,
+    "neutral": 0,
+    "net": -25
    }
   }
  ]

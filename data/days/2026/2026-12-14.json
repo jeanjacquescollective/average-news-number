@@ -908,6 +908,4096 @@
      "ctx": "De renovatie kost in totaal 1 miljoen euro en duurt naar verwachting 1 jaar."
     }
    ]
+  },
+  {
+   "id": "p.xZYNko7L0",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/buckingham-palace-waarschuwde-luxemburg-nadat-bankier-van-andrew/",
+   "title": "Andrew, zijn bankier en een omstreden reis naar Noord-Korea: zelfs Buckingham Palace sloeg alarm",
+   "published": "2026-12-14T07:54:02+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.aDeEa7Vka",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/bdw-i-is-dood-lang-leve-bdw-ii/",
+   "title": "BDW I is dood, lang leve BDW II?",
+   "published": "2026-12-14T08:10:34+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 81,
+     "t": "81"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 8,
+     "t": "acht"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dlE5JXj",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/erfgoedcel-oost-vlaanderen/",
+   "title": "Erfgoedcellen Oost-Vlaanderen schrappen projecten door Vlaamse besparingen: \"Jammer, want erfgoed kan mensen dichter bij elkaar brengen\"",
+   "published": "2026-12-14T08:14:43+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 548000,
+     "t": "548.000"
+    },
+    {
+     "v": 443000,
+     "t": "443.000"
+    },
+    {
+     "v": 311000,
+     "t": "311.000"
+    },
+    {
+     "v": 220000,
+     "t": "220.000"
+    },
+    {
+     "v": 311000,
+     "t": "311.000"
+    },
+    {
+     "v": 251000,
+     "t": "251.000"
+    },
+    {
+     "v": 351000,
+     "t": "351.000"
+    },
+    {
+     "v": 248000,
+     "t": "248.000"
+    },
+    {
+     "v": 260000,
+     "t": "260.000"
+    },
+    {
+     "v": 184000,
+     "t": "184.000"
+    },
+    {
+     "v": 66000,
+     "t": "66.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10000,
+     "t": "10.000"
+    },
+    {
+     "v": 30000,
+     "t": "30.000"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": [
+    {
+     "eur": 443000,
+     "t": "443.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "besparingen",
+     "how": "title",
+     "ctx": "Ook de andere Oost-Vlaamse erfgoedcellen krijgen minder: Gent gaat van 548.000 naar 443.000 euro, Interwaas van 311.000 naar 220.000 euro en Erfgoedcel Denderland van 311.000 naar 251.000 euro."
+    },
+    {
+     "eur": 220000,
+     "t": "220.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "besparingen",
+     "how": "title",
+     "ctx": "Ook de andere Oost-Vlaamse erfgoedcellen krijgen minder: Gent gaat van 548.000 naar 443.000 euro, Interwaas van 311.000 naar 220.000 euro en Erfgoedcel Denderland van 311.000 naar 251.000 euro."
+    },
+    {
+     "eur": 251000,
+     "t": "251.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "besparingen",
+     "how": "title",
+     "ctx": "Ook de andere Oost-Vlaamse erfgoedcellen krijgen minder: Gent gaat van 548.000 naar 443.000 euro, Interwaas van 311.000 naar 220.000 euro en Erfgoedcel Denderland van 311.000 naar 251.000 euro."
+    },
+    {
+     "eur": 248000,
+     "t": "248.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daalt",
+     "how": "sentence",
+     "ctx": "Dijk92 daalt van 351.000 naar 248.000 euro en Viersprong van 260.000 naar 184.000 euro."
+    },
+    {
+     "eur": 184000,
+     "t": "184.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "daalt",
+     "how": "sentence",
+     "ctx": "Dijk92 daalt van 351.000 naar 248.000 euro en Viersprong van 260.000 naar 184.000 euro."
+    },
+    {
+     "eur": 66000,
+     "t": "66.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verliest",
+     "how": "sentence",
+     "ctx": "De erfgoedcel in de Vlaamse Ardennen verliest ongeveer 66.000 euro."
+    },
+    {
+     "eur": 30000,
+     "t": "30.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verliest",
+     "how": "sentence",
+     "ctx": "De erfgoedcel in de regio Leie-Schelde verliest 30.000 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.DYMZEwwXK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/fietstunnel-evergem-annick-de-ridder-miljoen/",
+   "title": "Gevaarlijke oversteek in Evergem verdwijnt: Vlaanderen betaalt bijna 5,8 miljoen euro voor fietstunnel",
+   "published": "2026-12-14T09:06:11+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 5800000,
+     "t": "5,8 miljoen"
+    },
+    {
+     "v": 5800000,
+     "t": "5,8 miljoen"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5800000,
+     "t": "5,8 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verdwijnt",
+     "how": "sentence",
+     "ctx": "Gevaarlijke oversteek in Evergem verdwijnt: Vlaanderen betaalt bijna 5,8 miljoen euro voor fietstunnel"
+    }
+   ]
+  },
+  {
+   "id": "p.RaJmdWwwd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/anthropic-uitspraak/",
+   "title": "Anthropic-topman Amodei: \"We weten niet hoe AI-modellen precies werken\"",
+   "published": "2026-12-14T09:06:30+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.GvoYwv0Oe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/250-mensen-herdenken-overleden-kinderen-in-japanse-tuin-hier-v/",
+   "title": "250 mensen herdenken overleden kinderen in Japanse Tuin in Hasselt: \"Hier voelen we ons verbonden, maar ook de diepe pijn\"",
+   "published": "2026-12-14T09:09:24+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 2.5,
+     "t": "2,5"
+    },
+    {
+     "v": 2.5,
+     "t": "2,5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqmAYGKo",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vuurwerk-vilvoorde-jo-de-ro-totaalverbod/",
+   "title": "Ondanks lokaal verbod worden in Vilvoorde al vuurpijlen afgeschoten, burgemeester vraagt totaalverbod in België",
+   "published": "2026-12-14T09:17:36+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 3,
+     "t": "Drie"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvW8G8kx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/interview-conner-rousseau-vooruit-begroting-doorstart-regering-d/",
+   "title": "Is een doorstart met Vooruit mogelijk? En wat is daarvoor nodig? 5 grote vragen aan Conner Rousseau",
+   "published": "2026-12-14T09:27:43+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2000,
+     "t": "2.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "article",
+     "ctx": "\"En daar stond ook iets heel hard in, iets dat mij heel veel pijn doet: mensen die heel lang ziek zijn, langer dan 2 jaar, die je plots 1.000 tot 2.000 euro zou afnemen deze legislatuur."
+    }
+   ]
+  },
+  {
+   "id": "p.GvoYw80GP",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/auto-rijdt-door-vangrail-op-e19-in-sint-job-in-t-goor-duikt-na/",
+   "title": "Auto duikt naar beneden op E19 afrit Sint-Job-in-'t-Goor, belandt in berm en vliegt in brand",
+   "published": "2026-12-14T09:42:22+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew41Yq11j",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/terminaal-zieke-steven-gaat-kleiner-wonen-om-te-kunnen-reizen/",
+   "title": "\"Het lot bepaalt\": terminaal zieke Steven verkoopt zijn huis om met zijn gezin te reizen",
+   "published": "2026-12-14T09:42:25+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1.5,
+     "t": "1,5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Yb5qwdKoN",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/flor-bressers-belaging-cipier-proces/",
+   "title": "Drugscrimineel Flor Bressers krijgt 5 jaar cel voor belagen van cipier",
+   "published": "2026-12-14T09:43:07+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 8000,
+     "t": "8.000"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    }
+   ],
+   "money": [
+    {
+     "eur": 8000,
+     "t": "8.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "schadevergoeding",
+     "how": "sentence",
+     "ctx": "De cipier krijgt een schadevergoeding toegewezen van ruim 8.000 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.QAbW5Xpx5",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/uz-brussel-ontwikkelt-pilootproject-orgaandonatie-euthanasie-thu/",
+   "title": "Orgaandonatie na euthanasie thuis wordt mogelijk dankzij nieuwe methode bij UZ Brussel",
+   "published": "2026-12-14T10:35:49+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.Yb5qwZEKD",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/martelarenplein-leuven-troostcaravan-kerstperiode-lotgenoten-tro/",
+   "title": "Troostcaravan in Leuven wil rouw en verdriet bespreekbaar maken tijdens de feestdagen",
+   "published": "2026-12-14T11:14:27+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.APQZMlqn4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/2-mannen-aangehouden-verdacht-overlijden-voorstraat-hasselt/",
+   "title": "Twee mannen uit Hasselt blijven aangehouden na verdachte dood van vrouw (48) in de Voorstraat",
+   "published": "2026-12-14T11:29:17+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 48,
+     "t": "48"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 48,
+     "t": "48"
+    },
+    {
+     "v": 48,
+     "t": "48"
+    },
+    {
+     "v": 55,
+     "t": "55"
+    },
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYNQLmwR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/ivan-de-vadder-beantwoordt-jullie-vragen-over-de-politieke-crisi/",
+   "title": "Is België nog bestuurbaar? Ivan De Vadder beantwoordt jullie vragen",
+   "published": "2026-12-14T11:31:37+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 9000000000,
+     "t": "9 miljard"
+    },
+    {
+     "v": 1000000000,
+     "t": "1 miljard"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    },
+    {
+     "v": 9000000000,
+     "t": "9 miljard"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 2011,
+     "t": "2011"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.BlYZGMNA4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vanaf-1-januari-kunnen-mensen-met-vermoeden-van-slaapapneu-ook-t/",
+   "title": "Vanaf 1 januari kunnen mensen met vermoeden van slaapapneu ook thuis onderzoek laten doen",
+   "published": "2026-12-14T11:42:58+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 200000,
+     "t": "200.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 0.25,
+     "t": "0,25"
+    },
+    {
+     "v": 91.2,
+     "t": "91,2"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2031,
+     "t": "2031"
+    }
+   ],
+   "money": [
+    {
+     "eur": 0.25,
+     "t": "0,25 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "terugbetalingsregeling",
+     "how": "article",
+     "ctx": "Voor een CPAP-toestel betaal je, als je remgeld verschuldigd bent, 0,25 euro per dag."
+    },
+    {
+     "eur": 91.2,
+     "t": "91,2 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "terugbetalingsregeling",
+     "how": "article",
+     "ctx": "Voor een beugel betaalt men eenmalig 91,2 euro remgeld."
+    }
+   ]
+  },
+  {
+   "id": "p.vLlqbqMQB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/koppel-uit-tongeren-borgloon-steelt-handtassen-en-rijdt-rond-met/",
+   "title": "Koppel uit Tongeren-Borgloon steelt handtassen en rijdt rond met auto van slachtoffer: voorwaardelijke celstraffen",
+   "published": "2026-12-14T11:45:34+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1150,
+     "t": "1.150"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1150,
+     "t": "1.150 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "schadevergoeding",
+     "how": "sentence",
+     "ctx": "De 2 moeten de eigenares van de auto ook een schadevergoeding van 1.150 euro betalen."
+    }
+   ]
+  },
+  {
+   "id": "p.XEVvBnQWe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/tram-aanrijding-schaarbeek/",
+   "title": "Voetganger overleden na aanrijding door tram in Schaarbeek",
+   "published": "2026-12-14T11:46:00+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19.30"
+    },
+    {
+     "v": 30,
+     "t": "19.30"
+    },
+    {
+     "v": 23,
+     "t": "23.45"
+    },
+    {
+     "v": 45,
+     "t": "23.45"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.vLlqjlMXx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vermoeden-slaapapneu-vanaf-1-januari-thuis-onderzoek-doen-uza/",
+   "title": "Slaapspecialist UZA over thuisonderzoek naar slaapapneu: \"Toegankelijker, maar hoe minder je meet, hoe minder je weet\"",
+   "published": "2026-12-14T11:49:33+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 66,
+     "t": "66"
+    },
+    {
+     "v": 66,
+     "t": "66"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 66,
+     "t": "66"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 59,
+     "t": "59"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.GvoY49yky",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/volledig-onder-narcose-anesthesisten/",
+   "title": "Vlaamse keten zet tattoos onder volledige narcose: beroepsvereniging van anesthesisten raadt collega's af mee te werken",
+   "published": "2026-12-14T11:50:30+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 10000,
+     "t": "10.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 10000,
+     "t": "10.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "article",
+     "ctx": "Volgens Cirusso Art betaal je minstens 10.000 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.vLlqb8ym3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/kortrijk-leefloners-fietsenstallen-controleren-werkbereidheid/",
+   "title": "Kortrijk laat leeflooncliënten weesfietsen ophalen in fietsenstallingen",
+   "published": "2026-12-14T11:53:19+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.KK8e3q50G",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/na-annulatie-door-storm-organiseert-leuven-kersteditie-van-dag-v/",
+   "title": "Na afgelasting door storm organiseert Leuven nieuwe 'Dag van de Jeugdbeweging': \"Met chocomelk en smoutebollen\"",
+   "published": "2026-12-14T11:56:21+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.0YpZyDGKM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/moeder-uit-gingelom-mogelijk-voor-assisen-voor-doodslag-op-haar/",
+   "title": "Zes jaar na onverwachte dood in Gingelom: moeder (64) verdacht van vergiftiging van eigen zoon",
+   "published": "2026-12-14T12:07:03+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 6,
+     "t": "Zes"
+    },
+    {
+     "v": 64,
+     "t": "64"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 1995,
+     "t": "1995"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 64,
+     "t": "64"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dlAyKRn",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vrouw-levenslang-rijverbod-drugs-glabbeek/",
+   "title": "Levenslang rijverbod en onder invloed van drugs: politie betrapt vrouw tijdens controle in Bunsbeek",
+   "published": "2026-12-14T12:38:42+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1300,
+     "t": "1.300"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.93pZn4Bx7",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/recreatieve-visvangst-noordzee-belgische-kust/",
+   "title": "VLIZ roept Belgische hobbyvissers op om vangsten door te geven: \"Belangrijk voor juiste quota\"",
+   "published": "2026-12-14T12:45:15+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 37,
+     "t": "37"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 4.8,
+     "t": "4,8"
+    },
+    {
+     "v": 7.5,
+     "t": "7,5"
+    },
+    {
+     "v": 37,
+     "t": "37"
+    },
+    {
+     "v": 72000,
+     "t": "72.000"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 114,
+     "t": "114"
+    },
+    {
+     "v": 366000,
+     "t": "366.000"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLRYVaYdj",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/boete-rijverbod-en-alcoholslot-voor-man-uit-beveren-er-zat-te/",
+   "title": "Boete, rijverbod en alcoholslot voor man uit Beveren: \"Er zat te veel alcohol in de haargel\"",
+   "published": "2026-12-14T12:50:52+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 1600,
+     "t": "1600"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1600,
+     "t": "1600 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "sentence",
+     "ctx": "Hij moet ook een boete van 1600 euro betalen en gedurende 1 jaar een alcoholslot in zijn auto installeren."
+    }
+   ]
+  },
+  {
+   "id": "p.WkjJKQ3A3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/zoekactie-met-drone-naar-vermiste-hond-gaston-aarschot/",
+   "title": "Speurtocht met speurhonden en drones levert niets op: gezin uit Aarschot zoekt al bijna maand naar hond Gaston",
+   "published": "2026-12-14T12:51:19+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pZyandN",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/hasselts-bedrijf-alfa-zet-systems-installeert-handpalmscanners-v/",
+   "title": "Hasseltse bedrijven installeren handpalmscanners voor identiteitscontrole in Europees parlement",
+   "published": "2026-12-14T13:06:10+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2024,
+     "t": "2024"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.pAx39ORdY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/brandweerzone-vlaams-brabant-west-en-vakbonden-zetten-overleg-vo/",
+   "title": "Brandweerzone Vlaams-Brabant West en vakbonden zetten overleg voort, stakingsaanzegging blijft",
+   "published": "2026-12-14T13:07:45+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epZx9EOl",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/jonge-limburgse-verkeersovertreders-moeten-voortaan-op-verkeersl/",
+   "title": "Jonge Limburgse verkeersovertreders moeten voortaan op verkeersles in politieschool",
+   "published": "2026-12-14T13:08:29+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 1300,
+     "t": "1.300"
+    },
+    {
+     "v": 2003,
+     "t": "2003"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mLO7Gvd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/israelische-regering-keurt-onderzoekscommissie-naar-7-oktober-20/",
+   "title": "Israëlische regering opent onderzoek naar aanval van Hamas: \"Meest zekere manier om nieuwe ramp te voorkomen\"",
+   "published": "2026-12-14T13:12:34+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 1200,
+     "t": "1200"
+    },
+    {
+     "v": 75000,
+     "t": "75.000"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    },
+    {
+     "v": 2015,
+     "t": "2015"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLRYVXlPY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/sint-niklaas-e-stop-67-km-u-veroordeeld/",
+   "title": "Jongeman 4 keer in 1 dag geflitst met e-step die 67 kilometer per uur haalt: boete en rijverbod",
+   "published": "2026-12-14T13:15:30+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 67,
+     "t": "67"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 67,
+     "t": "67"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2400,
+     "t": "2.400"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2400,
+     "t": "2.400"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2400,
+     "t": "2.400 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "sentence",
+     "ctx": "De rechtbank legt hem een boete van 2.400 euro en een rijverbod van 15 dagen op."
+    }
+   ]
+  },
+  {
+   "id": "p.Yb5q9x3KX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/merriam-webster-kiest-voor-agency-als-woord-van-het-jaar/",
+   "title": "'Agency' is voor woordenboek Merriam-Webster woord van het jaar",
+   "published": "2026-12-14T13:16:19+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.pAx38WLN7",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/conservatieven-de-crem-bouteca-analyse/",
+   "title": "Politicoloog over comeback De Crem: \"Nieuwe poging om opnieuw burgemeester te worden\"",
+   "published": "2026-12-14T13:30:24+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2030,
+     "t": "2030"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lOb46AK8q",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/gent-petra-de-sutter-dierengeneeskunde-studentenvereniging-tucht/",
+   "title": "\"Omerta lijkt gebroken\": UGent start nieuwe procedures na extra meldingen over studentenkring VDK",
+   "published": "2026-12-14T14:40:28+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.DYMZQxLdN",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/stationsplein-in-blankenberge-volledig-ontruimd-na-ernstig-gasle/",
+   "title": "50 bewoners mogen opnieuw naar huis na gaslek aan stationsplein in Blankenberge",
+   "published": "2026-12-14T14:42:00+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 10,
+     "t": "10.30"
+    },
+    {
+     "v": 30,
+     "t": "10.30"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew41N6oWq",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/kerstcircus-malter-oostende-toch-niet-door-stad-organisator-niet/",
+   "title": "Geen kerstcircus aan Mercatorlaan na negatief advies: \"Al duizenden euro's aan drukwerk uitgegeven\"",
+   "published": "2026-12-14T14:50:02+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Yb5qeyqEa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/brandstichting-henegouwen-dode-tehuis/",
+   "title": "Dode en 15 gewonden bij brand in tehuis voor mensen met verstandelijke beperking: parket onderzoekt brandstichting",
+   "published": "2026-12-14T14:53:41+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.XEVvM5AAG",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/cadeaubonnen-nog-niet-opnieuw-bruikbaar/",
+   "title": "Na cyberaanval: ook deze week geen oplossing in zicht voor wie cadeaukaart heeft van HEMA, Coolblue en bol.com",
+   "published": "2026-12-14T14:53:52+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.BlYZ1PVQ4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/reuzegrote-cadeaus-in-herent-moeten-vrijwilligers-aantrekken-om/",
+   "title": "Grote cadeaus in Herent moeten vrijwilligers aantrekken om gezinnen te helpen: \"Ook wachtlijsten in Herent\"",
+   "published": "2026-12-14T15:01:31+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWojom87",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/politie-carma-neemt-meer-dan-100-000-euro-cocaine-en-luxegoeder/",
+   "title": "Meer dan 100.000 euro cash, cocaïne en luxegoederen ontdekt bij huiszoekingen in Genk en Maasmechelen: 5 mannen aangehouden",
+   "published": "2026-12-14T15:04:44+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 100000,
+     "t": "100.000"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 100000,
+     "t": "100.000"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 100000,
+     "t": "100.000"
+    },
+    {
+     "v": 5,
+     "t": "Vijf"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    },
+    {
+     "v": 42,
+     "t": "42"
+    },
+    {
+     "v": 46,
+     "t": "46"
+    },
+    {
+     "v": 53,
+     "t": "53"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": [
+    {
+     "eur": 100000,
+     "t": "100.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ontdekt",
+     "how": "sentence",
+     "ctx": "Meer dan 100.000 euro cash, cocaïne en luxegoederen ontdekt bij huiszoekingen in Genk en Maasmechelen: 5 mannen aangehouden"
+    }
+   ]
+  },
+  {
+   "id": "p.8epZK1X7K",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/lancini-opsporingsbericht-tips/",
+   "title": "Al tientallen tips over voortvluchtige Lancini, politie verspreidt opsporingsbericht voor partner",
+   "published": "2026-12-14T15:04:59+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 473,
+     "t": "473"
+    },
+    {
+     "v": 37,
+     "t": "37"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 112,
+     "t": "112"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.3BwZpleMx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/nigeria-tweede-dodelijkste-conflict/",
+   "title": "Nigeria is na Oekraïne dodelijkste land ter wereld: hoe komt dat?",
+   "published": "2026-12-14T15:26:05+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 15402,
+     "t": "15.402"
+    },
+    {
+     "v": 42,
+     "t": "42"
+    },
+    {
+     "v": 34,
+     "t": "34"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 7637,
+     "t": "7.637"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 61941,
+     "t": "61.941"
+    },
+    {
+     "v": 170,
+     "t": "170"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 13272,
+     "t": "13.272"
+    },
+    {
+     "v": 11811,
+     "t": "11.811"
+    },
+    {
+     "v": 11757,
+     "t": "11.757"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 230000000,
+     "t": "230 miljoen"
+    },
+    {
+     "v": 100000000,
+     "t": "100 miljoen"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lOb40VanB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/roken-en-vapen-verbod-antwerpse-domeinen-recreatie-natuur/",
+   "title": "Roken en vapen binnenkort verboden in Antwerpse groen- en recreatiedomeinen: \"Volgende generatie rookvrij laten opgroeien\"",
+   "published": "2026-12-14T15:26:15+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWR4MEOE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bosgroep-oost-vlaanderen-bosprojecten-subsidies/",
+   "title": "Vlaanderen keurt 11 bosprojecten in Oost-Vlaanderen goed: 27,8 hectare nieuw bos",
+   "published": "2026-12-14T15:46:54+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 27.8,
+     "t": "27,8"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 27.8,
+     "t": "27,8"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 9.9,
+     "t": "9,9"
+    },
+    {
+     "v": 2000,
+     "t": "2000"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 27.8,
+     "t": "27,8"
+    },
+    {
+     "v": 0.81,
+     "t": "0,81"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4.14,
+     "t": "4,14"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4.69,
+     "t": "4,69"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4.53,
+     "t": "4,53"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4.1,
+     "t": "4,1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2.4,
+     "t": "2,4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 9.9,
+     "t": "9,9"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 3000000,
+     "t": "3 miljoen"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    }
+   ],
+   "money": [
+    {
+     "eur": 3000000,
+     "t": "3 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "budget",
+     "how": "sentence",
+     "ctx": "Vlaanderen trekt voor de 13 goedgekeurde projecten een budget uit van 3 miljoen euro."
+    }
+   ]
+  },
+  {
+   "id": "p.VLNvV3qPZ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/leuven-opschorting-cafebaas-gevecht/",
+   "title": "Leuvense ex-cafébaas die kaken breekt en sigaret uitdrukt op gezicht, moet fikse schadevergoeding betalen",
+   "published": "2026-12-14T15:54:07+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 600,
+     "t": "600"
+    },
+    {
+     "v": 13895.25,
+     "t": "13.895,25"
+    },
+    {
+     "v": 2726.8,
+     "t": "2.726,80"
+    },
+    {
+     "v": 2668.6,
+     "t": "2.668,60"
+    }
+   ],
+   "money": [
+    {
+     "eur": 600,
+     "t": "600 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "sentence",
+     "ctx": "Het slachtoffer van de jaarmarkt krijgt 600 euro."
+    },
+    {
+     "eur": 13895.25,
+     "t": "13.895,25 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "schadevergoeding",
+     "how": "title",
+     "ctx": "Ook is hij - samen met zijn medewerker – 13.895,25 euro verschuldigd aan de man die zijn kaken brak."
+    },
+    {
+     "eur": 2726.8,
+     "t": "2.726,80 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "schadevergoeding",
+     "how": "title",
+     "ctx": "Aan zijn vriend moet de uitbater nog eens 2.726,80 euro betalen."
+    },
+    {
+     "eur": 2668.6,
+     "t": "2.668,60 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "Bij die sommen komen nog rechtsplegingsvergoedingen, ter waarde van 2.668,60 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.ew41pLJbq",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/osv-trekt-aan-alarmbel-situatie-krc-genk/",
+   "title": "Genkse supportersfederatie OSV trekt aan alarmbel na verlies tegen OH Leuven: \"Clubliefde kan geen excuus blijven\"",
+   "published": "2026-12-14T16:00:05+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.7nXDPpanb",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/personeel-krant-l-avenir-legt-werk-neer/",
+   "title": "Bijna helft van jobs op redactie verdwijnt: personeel Waalse krant L'Avenir legt werk neer",
+   "published": "2026-12-14T16:00:49+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 69,
+     "t": "69"
+    },
+    {
+     "v": 69,
+     "t": "69"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 115,
+     "t": "115"
+    },
+    {
+     "v": 55,
+     "t": "55"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLR1OJZqj",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/dode-bij-steekpartij-in-middelbare-school-in-dordrecht/",
+   "title": "17-jarige gedood bij steekpartij in middelbare school in Dordrecht, 2 verdachten opgepakt",
+   "published": "2026-12-14T16:02:59+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 11,
+     "t": "11.30"
+    },
+    {
+     "v": 30,
+     "t": "11.30"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pZko4yN",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/politicologen-politieke-crisis/",
+   "title": "Politicologen over crisis: \"Het was wellicht om schokeffect te creëren, maar dit is niet ernstig\"",
+   "published": "2026-12-14T16:04:12+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.7nXZVwmx3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/incident-scheidsrechter-fc-galmaarden/",
+   "title": "Scheidsrechter stopt match in Galmaarden omdat hij zich onveilig voelt: Voetbal Vlaanderen opent tuchtonderzoek",
+   "published": "2026-12-14T16:11:25+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 0,
+     "t": "0"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 9000,
+     "t": "9.000"
+    },
+    {
+     "v": 330000,
+     "t": "330.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.mRJ831oOk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/aanwezigheidsmedewerkers-in-17-scholen-antwerpen/",
+   "title": "Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: \"Gaan aanbellen bij ouders thuis\"",
+   "published": "2026-12-14T16:15:38+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 29,
+     "t": "29"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1300,
+     "t": "1.300"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 0,
+     "t": "0"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.bDolVyX5N",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/heule-kortrijk-brugge-inni-verkiezingsdrukwerk/",
+   "title": "Drukkerij in Heule stand-by voor als er verkiezingen komen: \"Het is haalbaar\"",
+   "published": "2026-12-14T16:33:13+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 8000000,
+     "t": "8 miljoen"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLq3BJb3o",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/curd-reyrinck-korpschef-politie-riho-roeselare/",
+   "title": "Korpschef Curd Neyrinck van zone RIHO gaat na 43 jaar bij de politie met pensioen",
+   "published": "2026-12-14T16:38:10+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 43,
+     "t": "43"
+    },
+    {
+     "v": 43,
+     "t": "43"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2001,
+     "t": "2001"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.qENOqmmZX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/gent-gaelle-de-smet-groen-gemeenteraad-volt-nieuwe-fractie-polit/",
+   "title": "Groen-gemeenteraadslid Gent stapt over naar Volt: \"Meer dynamiek en minder particratie\"",
+   "published": "2026-12-14T16:38:59+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.OvkW7lekp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/miljoenenroof-op-brucargo-dieven-laden-vrachtwagens-vol-met-ipa/",
+   "title": "Parket eist tot 3 jaar cel voor miljoenenroof op BruCargo: dieven laden vrachtwagens vol met iPads en MacBooks",
+   "published": "2026-12-14T16:46:26+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 3000000,
+     "t": "3 miljoen"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 1500000,
+     "t": "1,5 miljoen"
+    },
+    {
+     "v": 29,
+     "t": "29"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2628,
+     "t": "2.628"
+    },
+    {
+     "v": 1700000,
+     "t": "1,7 miljoen"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    }
+   ],
+   "money": [
+    {
+     "eur": 3000000,
+     "t": "3 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "Voor de correctionele rechtbank van Brussel is maandag het proces van start gegaan tegen 7 verdachten die betrokken zouden zijn geweest bij de roof van 25 paletten met iPads en MacBooks, ter waarde van meer dan 3 miljoen euro."
+    },
+    {
+     "eur": 1290000,
+     "t": "1,5 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "De vrachtwagen bleek volgeladen te zijn met 8 paletten iPads, ter waarde van 1,5 miljoen dollar."
+    },
+    {
+     "eur": 1700000,
+     "t": "1,7 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "De buit had volgens het parket een waarde van 1,7 miljoen euro."
+    },
+    {
+     "eur": 200,
+     "t": "200 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "kreeg",
+     "how": "sentence",
+     "ctx": "\"Mijn cliënt kreeg 200 euro betaald om met die vrachtwagen te rijden."
+    }
+   ]
+  },
+  {
+   "id": "p.kQO4nRmZD",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/500-nieuwe-bomen-mechelen/",
+   "title": "Mechelen plant dit jaar bijna 500 nieuwe bomen in parken en straten",
+   "published": "2026-12-14T16:50:59+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 16800,
+     "t": "16.800"
+    },
+    {
+     "v": 20500,
+     "t": "20.500"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 137,
+     "t": "137"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 33,
+     "t": "33"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 48,
+     "t": "48"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lOb8EdKxv",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bankbiljetten-europa-marieke-brugge-enige-belgische-nieuw-ontwer/",
+   "title": "Brugse Maryke mocht mee beslissen over nieuwe eurobiljetten: \"Verfrissend en kleurrijk\"",
+   "published": "2026-12-14T16:57:55+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    }
+   ],
+   "money": [
+    {
+     "eur": 200,
+     "t": "200 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Als je de biljetten van 5 tot 200 euro bekijkt, moet je het cijfer op dezelfde plaats kunnen terugvinden."
+    }
+   ]
+  },
+  {
+   "id": "p.XEVxN8VDJ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/leuven-depot-domo-nachtclub-1-4-miljoen-investering/",
+   "title": "Leuven investeert nog 1,4 miljoen\neuro in nieuwe nachtclub van Het Depot, ondanks besparingen",
+   "published": "2026-12-14T16:58:20+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 1400000,
+     "t": "1,4 miljoen"
+    },
+    {
+     "v": 1400000,
+     "t": "1,4 miljoen"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 4000000,
+     "t": "4 miljoen"
+    },
+    {
+     "v": 15000000,
+     "t": "15 miljoen"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 4000000,
+     "t": "4 miljoen"
+    },
+    {
+     "v": 400000,
+     "t": "400.000"
+    },
+    {
+     "v": 5000000,
+     "t": "5 miljoen"
+    },
+    {
+     "v": 260000,
+     "t": "260.000"
+    },
+    {
+     "v": 1400000,
+     "t": "1,4 miljoen"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 26000000,
+     "t": "26 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1400000,
+     "t": "1,4 miljoen\neuro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "sentence",
+     "ctx": "Leuven investeert nog 1,4 miljoen euro in nieuwe nachtclub van Het Depot, ondanks besparingen"
+    },
+    {
+     "eur": 15000000,
+     "t": "15 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "title",
+     "ctx": "Het project van de nieuwe nachtclub loopt zo op tot bijna 15 miljoen euro."
+    },
+    {
+     "eur": 4000000,
+     "t": "4 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "subsidie",
+     "how": "sentence",
+     "ctx": "Vlaanderen kende Het Depot in 2024 een subsidie van 4 miljoen euro toe."
+    },
+    {
+     "eur": 400000,
+     "t": "400.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "title",
+     "ctx": "Daar komen nog een eigen bijdrage van 400.000 euro en leningen tot 5 miljoen euro bij, waarvan 260.000 euro is geleend bij de stad."
+    },
+    {
+     "eur": 5000000,
+     "t": "5 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "title",
+     "ctx": "Daar komen nog een eigen bijdrage van 400.000 euro en leningen tot 5 miljoen euro bij, waarvan 260.000 euro is geleend bij de stad."
+    },
+    {
+     "eur": 260000,
+     "t": "260.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "title",
+     "ctx": "Daar komen nog een eigen bijdrage van 400.000 euro en leningen tot 5 miljoen euro bij, waarvan 260.000 euro is geleend bij de stad."
+    },
+    {
+     "eur": 26000000,
+     "t": "26 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "subsidies",
+     "how": "sentence",
+     "ctx": "Voor Leuven kwam dat neer op 26 miljoen euro aan misgelopen subsidies."
+    }
+   ]
+  },
+  {
+   "id": "p.VLNvxWRA6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/investering-van-6-4-miljoen-euro-in-flageygebouw-vzw-flagey-bli/",
+   "title": "Investering van 6,4 miljoen euro in Flageygebouw Brussel, vzw Flagey blijft tot 2042",
+   "published": "2026-12-14T17:30:43+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 6400000,
+     "t": "6,4 miljoen"
+    },
+    {
+     "v": 2042,
+     "t": "2042"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2042,
+     "t": "2042"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6400000,
+     "t": "6,4 miljoen"
+    },
+    {
+     "v": 2007,
+     "t": "2007"
+    },
+    {
+     "v": 12000,
+     "t": "12.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2042,
+     "t": "2042"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2042,
+     "t": "2042"
+    },
+    {
+     "v": 6000000,
+     "t": "6 miljoen"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3200000,
+     "t": "3,2 miljoen"
+    },
+    {
+     "v": 200000,
+     "t": "200.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 6400000,
+     "t": "6,4 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "Investering",
+     "how": "sentence",
+     "ctx": "Investering van 6,4 miljoen euro in Flageygebouw Brussel, vzw Flagey blijft tot 2042"
+    },
+    {
+     "eur": 3200000,
+     "t": "3,2 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "Investering",
+     "how": "title",
+     "ctx": "De nv Flagey zal gedurende de looptijd van de overeenkomst een totaalbedrag van 3,2 miljoen euro vrijmaken, wat gemiddeld 200.000 euro per jaar is."
+    },
+    {
+     "eur": 200000,
+     "t": "200.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "Investering",
+     "how": "title",
+     "ctx": "De nv Flagey zal gedurende de looptijd van de overeenkomst een totaalbedrag van 3,2 miljoen euro vrijmaken, wat gemiddeld 200.000 euro per jaar is."
+    }
+   ]
+  },
+  {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/duitse-bondskanselier-merz-tegen-russische-minister-lavrov-hoe~1797265346443/",
+   "title": "LIVE Duitse bondskanselier Merz tegen Russische minister Lavrov: \"Hoeveel soldaten wil Rusland nog opofferen?\"",
+   "published": "2026-12-14T17:31:55+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 37,
+     "t": "37"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJkqYaLM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/uitreiking-van-michelinsterren-komt-voor-het-eerst-naar-limburg/",
+   "title": "Uitreiking van Michelinsterren komt voor het eerst naar Limburg: Hasseltse Corda Arena vormt het decor in 2027",
+   "published": "2026-12-14T17:49:14+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvm45GLx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/politiek-uitdrukkingen-verklaring-laatste-rechte-lijn-zwarte-pie/",
+   "title": "Van 'sterkste schouders' tot 'doorstart': waarom klinken in deze regeringscrisis plots overal dezelfde woorden?",
+   "published": "2026-12-14T18:16:34+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLq3BOlvq",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/hertekening-europese-co2-taks-loopt-spaak/",
+   "title": "\"Zaten er dichtbij, maar politiek zat in de weg\": Europese CO2-taks voor industrie wordt voorlopig niet aangepast",
+   "published": "2026-12-14T18:23:43+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 2035,
+     "t": "2035"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 80,
+     "t": "80 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "taks",
+     "how": "title",
+     "ctx": "Het land wil onder meer een plafond op de ETS-prijs, die nu 80 euro per ton CO2 bedraagt."
+    }
+   ]
+  },
+  {
+   "id": "p.WkjqPV1Xx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/verenigde-staten-tien-geboden-in-openbare-scholen/",
+   "title": "Texas en Louisiana mogen openbare scholen verplichten om de 'Tien Geboden' in de klas op te hangen",
+   "published": "2026-12-14T18:24:50+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "Tien"
+    },
+    {
+     "v": 10,
+     "t": "Tien"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 10,
+     "t": "Tien"
+    },
+    {
+     "v": 10,
+     "t": "Tien"
+    },
+    {
+     "v": 10,
+     "t": "Tien"
+    },
+    {
+     "v": 10,
+     "t": "Tien"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 10,
+     "t": "Tien"
+    },
+    {
+     "v": 1980,
+     "t": "1980"
+    },
+    {
+     "v": 10,
+     "t": "Tien"
+    },
+    {
+     "v": 1980,
+     "t": "1980"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pD1JkWO",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bekijk-dit-zijn-de-nieuwe-euro-bankbiljetten/",
+   "title": "Bekijk: dit zijn de nieuwe eurobankbiljetten",
+   "published": "2026-12-14T18:46:57+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2030,
+     "t": "2030"
+    }
+   ],
+   "money": [
+    {
+     "eur": 200,
+     "t": "200 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Ook op de 5 andere biljetten (van 5, 20, 50, 100 en 200 euro) staat er telkens een iconisch gebouw van een van de Europese instellingen en een typisch Europese vogelsoort."
+    },
+    {
+     "eur": 500,
+     "t": "500 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Zal je ook niet in je portefeuille kunnen stoppen: een briefje van 500 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.PqOmabwe6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/blik-op-da-vinci-s-laatste-avondmaal-wordt-fors-duurder/",
+   "title": "25 euro voor 15 minuten bij wereldberoemd fresco: blik op 'Het laatste avondmaal' van Da Vinci wordt fors duurder",
+   "published": "2026-12-14T18:48:04+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 116,
+     "t": "116"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    }
+   ],
+   "money": [
+    {
+     "eur": 25,
+     "t": "25 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "duurder",
+     "how": "sentence",
+     "ctx": "25 euro voor 15 minuten bij wereldberoemd fresco: blik op 'Het laatste avondmaal' van Da Vinci wordt fors duurder"
+    },
+    {
+     "eur": 15,
+     "t": "15 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "Een bezoek van amper een kwartier zal dan 25 euro kosten in plaats van 15 euro nu."
+    },
+    {
+     "eur": 2,
+     "t": "2 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "duurder",
+     "how": "title",
+     "ctx": "Een vijfde van de bezoekers betaalt weinig tot niets: voor minderjarigen is een bezoek gratis, jongeren van 18 tot 25 jaar uit de EU kunnen voor 2 euro een blik werpen op het beroemde fresco."
+    }
+   ]
+  },
+  {
+   "id": "p.11pZQV8p9",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/jessica-lancini-proces-achtergrond/",
+   "title": "Haar dochters zaten intussen in woonkamer: hoe Jessica Lancini haar man vermoordde",
+   "published": "2026-12-14T19:04:47+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 44,
+     "t": "44"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 18,
+     "t": "18.30"
+    },
+    {
+     "v": 30,
+     "t": "18.30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 18,
+     "t": "18.49"
+    },
+    {
+     "v": 49,
+     "t": "18.49"
+    },
+    {
+     "v": 2010,
+     "t": "2010"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Nv387ELX4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/gent-geboorte-veerleplein-lichtkunstwerk-gravensteen-reparatie/",
+   "title": "Geboortelantaarns in Gent branden (even) niet: \"Digitaal signaal moet vaste lijn vervangen\"",
+   "published": "2026-12-14T19:07:38+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2000,
+     "t": "2000"
+    },
+    {
+     "v": 2011,
+     "t": "2011"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.pAxkWwmY4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/pensioensparen/",
+   "title": "Pensioensparen levert niet zoveel meer op door hoge instapkosten: \"Er zijn alternatieven die meer opbrengen\"",
+   "published": "2026-12-14T19:22:23+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 6.5,
+     "t": "6,5"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1.5,
+     "t": "1,5"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1000,
+     "t": "1.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "article",
+     "ctx": "Als je bijvoorbeeld al 30 jaar zo'n 1.000 euro jaarlijks oplegt, dan loopt dat bedrag enorm hoog op."
+    }
+   ]
+  },
+  {
+   "id": "p.93pDW1xVM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/braziliaanse-stamhoofd-en-milieuactivits-raoni-overleden/",
+   "title": "Raoni (94) overleden: de man met lippenschijf die decennialang vocht voor Amazonewoud",
+   "published": "2026-12-14T19:29:31+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 94,
+     "t": "94"
+    },
+    {
+     "v": 94,
+     "t": "94"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1932,
+     "t": "1932"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 2002,
+     "t": "2002"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 1993,
+     "t": "1993"
+    },
+    {
+     "v": 180000,
+     "t": "180.000"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 1500,
+     "t": "1.500"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.5waDMOyKN",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bestuurder-rijdt-in-voortuin-in-wemmel-en-vlucht-te-voet-weg/",
+   "title": "Bestuurder rijdt in voortuin in Wemmel en vlucht te voet weg: politie zoekt hem",
+   "published": "2026-12-14T19:30:50+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "twee"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.w70NZ5XxZ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/einde-gevleugelde-stad-ieper-stopt-2029-nieuw-concept/",
+   "title": "Bekend straattheaterfestival De Gevleugelde Stad in Ieper stopt na editie van 2027: \"Grenzen bereikt\"",
+   "published": "2026-12-14T19:52:44+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2004,
+     "t": "2004"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": [
+    {
+     "eur": 50000,
+     "t": "50.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "financiering",
+     "how": "article",
+     "ctx": "Het schepencollege voorziet 50.000 euro extra voor de afscheidseditie in 2027."
+    }
+   ]
+  },
+  {
+   "id": "p.y31VwRq9K",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/acv-besparingen-stad-antwerpen-personeel-400-personeelsleden-ope/",
+   "title": "ACV voert actie aan stadhuis Antwerpen tegen besparingen: \"400 medewerkers getroffen, Antwerpenaar zal het voelen\"",
+   "published": "2026-12-14T19:56:43+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 564000000,
+     "t": "564 miljoen"
+    },
+    {
+     "v": 140000000,
+     "t": "140 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 564000000,
+     "t": "564 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "De stad wil de komende jaren in totaal bijna 564 miljoen euro besparen omdat er minder geld van Vlaanderen komt en door hogere kosten voor onder meer personeel en energie."
+    }
+   ]
+  },
+  {
+   "id": "p.mRJWDO44e",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/17-jarige-verdachte-van-moord-op-chinese-chef-kok-in-brooklyn-za/",
+   "title": "Rechter beslist: 17-jarige verdachte van moord op Chinese chef-kok in Brooklyn berecht als volwassene",
+   "published": "2026-12-14T20:44:05+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 42,
+     "t": "42"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvmw3a4R",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/frank-vandenbroucke-over-ontslag-regering-de-wever/",
+   "title": "Frank Vandenbroucke (Vooruit) over politieke crisis na 30 jaar ervaring: \"Zoiets heb ik nog nooit meegemaakt\"",
+   "published": "2026-12-14T21:27:07+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 300000000,
+     "t": "300 miljoen"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": [
+    {
+     "eur": 300000000,
+     "t": "300 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "premier",
+     "how": "sentence",
+     "ctx": "In zijn eerste voorstel enkele maanden geleden had de premier een voorstel om 300 miljoen euro te besparen op overheidsuitgaven door op een andere manier de interesten van de kosten te betalen."
+    }
+   ]
+  },
+  {
+   "id": "p.QAb3PqvJP",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/ontmanteling-van-grootschalige-crypto-fraude-met-ruim-2-600-slac/",
+   "title": "Ontmanteling van grootschalige crypto-fraude met ruim 2.600 slachtoffers in Europa",
+   "published": "2026-12-14T23:20:13+01:00",
+   "first_seen": "2026-12-15T03:52:08+01:00",
+   "numbers": [
+    {
+     "v": 2600,
+     "t": "2.600"
+    },
+    {
+     "v": 2600,
+     "t": "2.600"
+    },
+    {
+     "v": 48000000,
+     "t": "48 miljoen"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 5.6,
+     "t": "5,6"
+    },
+    {
+     "v": 6800000,
+     "t": "6,8 miljoen"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": [
+    {
+     "eur": 48000000,
+     "t": "48 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "fraude",
+     "how": "title",
+     "ctx": "Het netwerk zou zo'n 48 miljoen euro hebben buitgemaakt."
+    },
+    {
+     "eur": 6800000,
+     "t": "6,8 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "De actie leidde tot \"voorlopige inbeslagnames\" ter waarde van 5,6 tot 6,8 miljoen euro, in de vorm van luxegoederen en bankrekeningen, aldus het parket van Troyes."
+    }
+   ]
   }
  ]
 }
