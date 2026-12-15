@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-15T03:52:08+01:00",
+ "updated_at": "2026-12-15T23:41:25+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 113,
-    "numbers": 1294,
-    "mean": 169495470.4997,
-    "median": 15.0,
+    "count": 114,
+    "numbers": 1295,
+    "mean": 169364585.9719,
+    "median": 15,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2989,10 +2989,10 @@
     }
    },
    "articles": {
-    "count": 90,
-    "numbers": 841,
-    "mean": 181374897.4423,
-    "median": 20,
+    "count": 91,
+    "numbers": 864,
+    "mean": 176546637.118,
+    "median": 20.5,
     "min": {
      "v": 0,
      "t": "5.00",
@@ -3017,10 +3017,10 @@
   {
    "date": "2026-12-15",
    "headlines": {
-    "count": 23,
-    "numbers": 10,
-    "mean": 282.5,
-    "median": 17.0,
+    "count": 49,
+    "numbers": 16,
+    "mean": 315.125,
+    "median": 16.0,
     "min": {
      "v": 2,
      "t": "2",
@@ -3035,8 +3035,22 @@
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 81,
+    "numbers": 950,
+    "mean": 1133632818.6992,
+    "median": 24.0,
+    "min": {
+     "v": 0.03,
+     "t": "0,03",
+     "title": "Wat kost de val van de regering België, en zal Europa ons land dwingen om te besparen?",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/wat-kost-de-val-van-de-regering-de-wever-belgie/"
+    },
+    "max": {
+     "v": 273000000000,
+     "t": "273 miljard",
+     "title": "Vergelijking met Griekenland klinkt steeds vaker: wat was de schuldencrisis en hoe ver staat België ervan af?",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/wat-hield-de-griekse-schuldencrisis-ook-alweer-in-waar-zo-vaak/"
+    }
    },
    "money": {
     "count": 1,
