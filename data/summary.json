@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-16T10:58:58+01:00",
+ "updated_at": "2026-12-16T20:54:29+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 115,
-    "numbers": 1310,
-    "mean": 176594764.018,
-    "median": 15.0,
+    "count": 116,
+    "numbers": 1327,
+    "mean": 183384433.2559,
+    "median": 15,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3069,10 +3069,10 @@
   {
    "date": "2026-12-16",
    "headlines": {
-    "count": 16,
-    "numbers": 9,
-    "mean": 365007.6667,
-    "median": 8,
+    "count": 39,
+    "numbers": 21,
+    "mean": 156742.8571,
+    "median": 24,
     "min": {
      "v": 2,
      "t": "2",
@@ -3087,10 +3087,10 @@
     }
    },
    "articles": {
-    "count": 34,
-    "numbers": 448,
-    "mean": 451866699.981,
-    "median": 20.0,
+    "count": 107,
+    "numbers": 1048,
+    "mean": 670737939.0832,
+    "median": 27.5,
     "min": {
      "v": 0,
      "t": "0",
@@ -3098,16 +3098,16 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/testaankoop-fiscaal-pensioensparen-wat-zijn-alternatieven/"
     },
     "max": {
-     "v": 120000000000,
-     "t": "120 miljard",
-     "title": "Van Antwerpse diamant tot schone energie: waarom het bezoek van de Indiase premier Modi zo belangrijk is voor België",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/van-antwerpse-diamant-tot-europese-auto-s-waarom-het-bezoek-van/"
+     "v": 500000000000,
+     "t": "500 miljard",
+     "title": "Wat heeft G20 nu opgeleverd? 5 conclusies na bewogen tweedaagse top in Florida",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/conclusies-g20-miami/"
     }
    },
    "money": {
-    "count": 2,
+    "count": 3,
     "lost": 0,
-    "gained": 3285000,
+    "gained": 3286100,
     "biggest_gained": {
      "eur": 3000000,
      "t": "3 miljoen euro",
@@ -3115,7 +3115,7 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vlaanderen-trekt-jaarlijks-3-miljoen-euro-extra-uit-voor-aanpak/"
     },
     "neutral": 0,
-    "net": 3285000
+    "net": 3286100
    }
   }
  ]
