@@ -2126,6 +2126,24 @@
    "money": []
   },
   {
+   "id": "p.43pmRkDw6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/fietstunnels-onder-drukke-gewestweg-zijn-goede-zaak-voor-jongere/",
+   "title": "Nieuwe fietstunnels tussen Geluwe en Menen: \"Goeie zaak voor scholieren die nu veilig kunnen fietsen\"",
+   "published": "2026-12-11T09:08:10+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.3BwWRY6Ne",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/leuven-herent-treinen-plaat-vertraging-hinder/",
    "title": "Treinverkeer tussen Leuven en Brussel gehinderd door plaat op sporen in Herent",
@@ -2656,6 +2674,62 @@
    "money": []
   },
   {
+   "id": "p.aDeXQnaYa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/helmplicht-op-e-steps-politie-stelde-al-bijna-350-pv-s-op-in-br/",
+   "title": "Helmplicht op e-steps: politie stelde al bijna 350 pv's op in Brussel",
+   "published": "2026-12-11T10:54:14+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 350,
+     "t": "350"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 350,
+     "t": "350"
+    },
+    {
+     "v": 103,
+     "t": "103"
+    },
+    {
+     "v": 91,
+     "t": "91"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 74,
+     "t": "74"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": [
+    {
+     "eur": 74,
+     "t": "74 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "sentence",
+     "ctx": "Wie geen helm draagt, riskeert een boete van 74 euro."
+    }
+   ]
+  },
+  {
    "id": "p.xZYXmv0P9",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/tienen-vredeslicht-vlammetje-leerlingen-stadhuis-warmte-versprei/",
    "title": "Vredeslicht uit Bethlehem komt na tocht van 4.000 kilometer aan in Tienen",
@@ -2923,6 +2997,20 @@
     {
      "v": 30,
      "t": "30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWpYDyEV",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/seniorenraad-ieper-maakt-zich-zorgen-over-nieuw-parkeerbeleid/",
+   "title": "Seniorenraad Ieper maakt zich zorgen over nieuw parkeerbeleid: \"Wij kunnen niet met een app werken\"",
+   "published": "2026-12-11T12:16:00+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
     }
    ],
    "money": []
@@ -3370,6 +3458,24 @@
     {
      "v": 2025,
      "t": "2025"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvX7DkGK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/opnieuw-lidl-winkels-dicht-door-staking/",
+   "title": "Opnieuw Lidl-winkels dicht door staking, onder meer in Vorst en Jette",
+   "published": "2026-12-11T14:00:00+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 4,
+     "t": "4"
     }
    ],
    "money": []
@@ -4155,6 +4261,46 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.dLRwDmQ15",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/alle-camera-s-op-het-openbaar-domein-werken-weer-in-sint-truiden/",
+   "title": "Alle camera's op het openbaar domein werken weer in Sint-Truiden: nu nog de camera's in openbare gebouwen",
+   "published": "2026-12-11T16:21:40+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 900000,
+     "t": "900.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 86,
+     "t": "86"
+    },
+    {
+     "v": 86,
+     "t": "86"
+    }
+   ],
+   "money": [
+    {
+     "eur": 900000,
+     "t": "900.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "Met een investering van bijna 900.000 euro werd het cameranetwerk in orde gemaakt."
+    }
+   ]
   },
   {
    "id": "p.11p4qBdNn",

@@ -3498,6 +3498,82 @@
    "money": []
   },
   {
+   "id": "p.Gvooyxvk6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/buurtcomite-tervanterheide-geeft-petitie-af-aan-stad-beringen-te/",
+   "title": "Buurtcomité Tervanterheide dient petitie in bij stad Beringen tegen uitbreiding industriezone West-Limburg",
+   "published": "2026-12-10T15:05:47+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 667,
+     "t": "667"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 667,
+     "t": "667"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.XEVV79b6V",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/vrachtwagenchauffeurs-in-roeselare-krijgen-op-de-dag-van-de-vrac/",
+   "title": "\"Trucker zijn is een microbe\": chauffeurs krijgen in Roeselare en Wingene ontbijt en bodywarmer op hun feestdag",
+   "published": "2026-12-10T15:05:59+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 44,
+     "t": "44"
+    },
+    {
+     "v": 6,
+     "t": "6.30"
+    },
+    {
+     "v": 30,
+     "t": "6.30"
+    },
+    {
+     "v": 44,
+     "t": "44"
+    },
+    {
+     "v": 44,
+     "t": "44"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.PqOO1Kn47",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/vub-schrapt-komende-drie-jaar-110-jobs/",
    "title": "VUB schrapt nog 110 jobs, vooral via vrijwillig vertrek en pensioen",
@@ -4754,6 +4830,32 @@
    ]
   },
   {
+   "id": "p.Yb55wmOVD",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/nobelprijswinnaar-navi-pillay-kritiek-vs-rusland-icc-schandalig/",
+   "title": "Nobelprijswinnares Navi Pillay noemt Amerikaanse sancties tegen Internationaal Strafhof \"schandalig\"",
+   "published": "2026-12-10T17:30:00+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 85,
+     "t": "85"
+    },
+    {
+     "v": 2002,
+     "t": "2002"
+    },
+    {
+     "v": 125,
+     "t": "125"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.lObb75xNE",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/analyse-verlinden/",
    "title": "De zaak-Verlinden: normale onderzoeken of een oorlog tussen justitie en politiek?",
@@ -4988,6 +5090,68 @@
      "ctx": "Doet het dat niet, dan krijgt het bedrijf een dwangsom van 100.000 euro per dag opgelegd."
     }
    ]
+  },
+  {
+   "id": "p.LNWWlLBA4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/nieuwe-vleugel-psychiatrische-zorg-sint-franciscusziekenhuis-heu/",
+   "title": "Van donkere afdeling en containers naar veel ruimte met zonlicht: nieuwe psychiatrische vleugel geopend in ziekenhuis van Heusden-Zolder",
+   "published": "2026-12-10T18:30:04+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 919,
+     "t": "919"
+    },
+    {
+     "v": 77,
+     "t": "77"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 37,
+     "t": "37"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
   },
   {
    "id": "p.QAbbdb1Yj",

@@ -599,6 +599,59 @@
    "money": []
   },
   {
+   "id": "p.bDoXpNm7A",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/net-brussel-en-haven-van-brussel-bekvechten-over-factuur-van-5-m/",
+   "title": "Net Brussel en Haven van Brussel bekvechten over factuur van 5 miljoen euro",
+   "published": "2026-12-12T07:45:49+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 5000000,
+     "t": "5 miljoen"
+    },
+    {
+     "v": 5000000,
+     "t": "5 miljoen"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 1000000,
+     "t": "een miljoen"
+    },
+    {
+     "v": 5000000,
+     "t": "5 miljoen"
+    },
+    {
+     "v": 1000000,
+     "t": "een miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5000000,
+     "t": "5 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "kreeg",
+     "how": "article",
+     "ctx": "Net Brussel en Haven van Brussel bekvechten over factuur van 5 miljoen euro"
+    },
+    {
+     "eur": 1000000,
+     "t": "een miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "kreeg",
+     "how": "article",
+     "ctx": "Engie betaalde jarenlang iets meer dan een miljoen euro per jaar aan de Haven van Brussel, de beheerder van het kanaal, voor het gebruik van het water."
+    }
+   ]
+  },
+  {
    "id": "p.Nv3pMwdR4",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/gaat-ai-kerst-verpesten-je-kan-ook-liefde-in-de-prompt-steken/",
    "title": "\"Je kan ook liefde in de prompt steken\": hoe een cadeau via AI zoeken net waardevol kan zijn",
@@ -1674,6 +1727,91 @@
      "kw": "financieren",
      "how": "sentence",
      "ctx": "De Stad Brussel rekent op een bijkomende 27 miljoen euro van het Brussels Gewest en de federale overheid om de renovatie van het Koning Boudewijnstadion te financieren."
+    }
+   ]
+  },
+  {
+   "id": "p.E1dpwEyYL",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/lysbrug-ingelmunster-geopend-nieuwe-brug-vaart/",
+   "title": "Nieuwe Lysbrug in Ingelmunster geopend, 5 jaar na afbraak van oude brug over kanaal Roeselare-Leie",
+   "published": "2026-12-12T12:17:57+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 7300000,
+     "t": "7,3 miljoen"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 7320000,
+     "t": "7,32 miljoen"
+    },
+    {
+     "v": 7300000,
+     "t": "7,3 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 7300000,
+     "t": "7,3 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "aanwinst",
+     "how": "article",
+     "ctx": "De brug heeft zo'n 7,3 miljoen euro gekost."
+    },
+    {
+     "eur": 7300000,
+     "t": "7,3 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kostte",
+     "how": "sentence",
+     "ctx": "De brug kostte 7,3 miljoen euro.Foto: Frank Meurisse"
     }
    ]
   },
@@ -3187,6 +3325,56 @@
      "ctx": "\"Deze soort kost tussen 10.000 en 20.000 euro\", vertelt de jonge ondernemer."
     }
    ]
+  },
+  {
+   "id": "p.BlYB13PDW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/wevelgem-wolken-blauwe-brievenbus-koesterweek-overledene-dierbar/",
+   "title": "Wevelgem hangt blauwe brievenbussen in elke gemeente: \"Post sturen naar overleden dierbaren in de wolken\"",
+   "published": "2026-12-12T17:56:05+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 38,
+     "t": "38"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": []
   },
   {
    "id": "p.ew413PKKK",

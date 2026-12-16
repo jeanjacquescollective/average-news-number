@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-15T23:41:25+01:00",
+ "updated_at": "2026-12-16T10:58:58+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 114,
-    "numbers": 1295,
-    "mean": 169364585.9719,
-    "median": 15,
+    "count": 115,
+    "numbers": 1310,
+    "mean": 176594764.018,
+    "median": 15.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -2735,15 +2735,15 @@
     }
    },
    "articles": {
-    "count": 94,
-    "numbers": 844,
-    "mean": 31112570707.9771,
-    "median": 24.0,
+    "count": 95,
+    "numbers": 851,
+    "mean": 30856650619.9841,
+    "median": 23,
     "min": {
      "v": 0,
-     "t": "19.00",
-     "title": "Al 140 miljoen euro aan bouwprojecten op campus Limburg DC in Diepenbeek: \"Nu nog grote bedrijven aantrekken\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/campus-diepenbeek-limburg-dc-pom-lrm-toekomst-van-limburg/"
+     "t": "03.00",
+     "title": "Politie vindt dader van steekpartij op de Slachthuislaan in Anderlecht",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/politie-zoekt-dader-van-steekpartij-op-de-slachthuislaan-in-ande/"
     },
     "max": {
      "v": 24000000000000,
@@ -2787,10 +2787,10 @@
     }
    },
    "articles": {
-    "count": 98,
-    "numbers": 917,
-    "mean": 215273905.6148,
-    "median": 18,
+    "count": 102,
+    "numbers": 948,
+    "mean": 208234365.4449,
+    "median": 18.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -2833,10 +2833,10 @@
     }
    },
    "articles": {
-    "count": 93,
-    "numbers": 938,
-    "mean": 30559883.2074,
-    "median": 30.0,
+    "count": 98,
+    "numbers": 957,
+    "mean": 29954098.0831,
+    "median": 30,
     "min": {
      "v": 0,
      "t": "08.00",
@@ -2885,10 +2885,10 @@
     }
    },
    "articles": {
-    "count": 50,
-    "numbers": 601,
-    "mean": 168698433.4727,
-    "median": 23,
+    "count": 53,
+    "numbers": 631,
+    "mean": 160739592.3884,
+    "median": 22,
     "min": {
      "v": 0,
      "t": "000",
@@ -2937,10 +2937,10 @@
     }
    },
    "articles": {
-    "count": 51,
-    "numbers": 382,
-    "mean": 3101668.0982,
-    "median": 16.5,
+    "count": 54,
+    "numbers": 424,
+    "mean": 2846330.367,
+    "median": 15.5,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -2989,10 +2989,10 @@
     }
    },
    "articles": {
-    "count": 91,
-    "numbers": 864,
-    "mean": 176546637.118,
-    "median": 20.5,
+    "count": 92,
+    "numbers": 889,
+    "mean": 171581892.3296,
+    "median": 22,
     "min": {
      "v": 0,
      "t": "5.00",
@@ -3064,6 +3064,58 @@
     "gained": 0,
     "neutral": 0,
     "net": -25
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "headlines": {
+    "count": 16,
+    "numbers": 9,
+    "mean": 365007.6667,
+    "median": 8,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "Vandaag is Dunesday: 2 van de meest verwachte films van het jaar komen tegelijk uit, wie verdient de winst?",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/vandaag-is-dunesday-2-van-de-meest-langverwachte-films-van-het/"
+    },
+    "max": {
+     "v": 3000000,
+     "t": "3 miljoen",
+     "title": "Vlaanderen trekt jaarlijks 3 miljoen euro extra uit voor aanpak kindermishandeling",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vlaanderen-trekt-jaarlijks-3-miljoen-euro-extra-uit-voor-aanpak/"
+    }
+   },
+   "articles": {
+    "count": 34,
+    "numbers": 448,
+    "mean": 451866699.981,
+    "median": 20.0,
+    "min": {
+     "v": 0,
+     "t": "0",
+     "title": "Fiscaal pensioensparen is niet meer voor iedereen de beste keuze: dit moet je weten over kosten, alternatieven en overstappen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/testaankoop-fiscaal-pensioensparen-wat-zijn-alternatieven/"
+    },
+    "max": {
+     "v": 120000000000,
+     "t": "120 miljard",
+     "title": "Van Antwerpse diamant tot schone energie: waarom het bezoek van de Indiase premier Modi zo belangrijk is voor België",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/van-antwerpse-diamant-tot-europese-auto-s-waarom-het-bezoek-van/"
+    }
+   },
+   "money": {
+    "count": 2,
+    "lost": 0,
+    "gained": 3285000,
+    "biggest_gained": {
+     "eur": 3000000,
+     "t": "3 miljoen euro",
+     "title": "Vlaanderen trekt jaarlijks 3 miljoen euro extra uit voor aanpak kindermishandeling",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vlaanderen-trekt-jaarlijks-3-miljoen-euro-extra-uit-voor-aanpak/"
+    },
+    "neutral": 0,
+    "net": 3285000
    }
   }
  ]

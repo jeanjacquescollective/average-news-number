@@ -1242,6 +1242,60 @@
    "money": []
   },
   {
+   "id": "p.PqO8lRxlV",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/silt-truck-run-vrachtwagens-middelkerke-parade-kerstparade/",
+   "title": "96 versierde trucks trekken door Middelkerke tijdens 1e vrachtwagenparade voor goed doel",
+   "published": "2026-12-13T13:00:44+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.QAbW0bGMP",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/heizijde-turnhout-actie-verkeer-drukte/",
    "title": "\"Levensbedreigend verkeer\" en \"geen moment stilte\": buurt in Turnhout plaatst protestborden in voortuinen",
@@ -2063,6 +2117,110 @@
    "money": []
   },
   {
+   "id": "p.bDolnZmQM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/heilig-hart-ieper-nieuwe-afdelingen-verslavingszorg-opendeurweek/",
+   "title": "Meer daglicht, groen en ruimte: 2.000 mensen bezoeken nieuw gebouw van psychiatrisch ziekenhuis in Ieper",
+   "published": "2026-12-13T17:46:29+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 22000000,
+     "t": "22 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 22000000,
+     "t": "22 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeerde",
+     "how": "sentence",
+     "ctx": "De Vlaamse overheid investeerde 22 miljoen euro in het project."
+    }
+   ]
+  },
+  {
    "id": "p.JN4dnDOPw",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/brand-in-keuken-van-cultureel-centrum-vroenhoven-2-gewonden/",
    "title": "Brand in keuken parochiezaal Vroenhoven: 2 gewonden",
@@ -2262,6 +2420,56 @@
     {
      "v": 170,
      "t": "170"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dl9EKvE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/college-izegem-plannen-internaat-appartementen-deel-school/",
+   "title": "Plannen voor 60 appartementen op college in Izegem, maar leerlingen kunnen wel in historisch gebouw blijven",
+   "published": "2026-12-13T18:43:41+01:00",
+   "first_seen": "2026-12-16T10:58:58+01:00",
+   "numbers": [
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2.12,
+     "t": "2.12"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 17,
+     "t": "17"
     }
    ],
    "money": []
