@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-17T15:37:43+01:00",
+ "updated_at": "2026-12-17T20:24:32+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 117,
-    "numbers": 1339,
-    "mean": 183234610.1588,
-    "median": 15,
+    "count": 118,
+    "numbers": 1344,
+    "mean": 184710674.9023,
+    "median": 15.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3121,9 +3121,9 @@
   {
    "date": "2026-12-17",
    "headlines": {
-    "count": 45,
-    "numbers": 27,
-    "mean": 71489121.7315,
+    "count": 58,
+    "numbers": 33,
+    "mean": 58491139.5379,
     "median": 26,
     "min": {
      "v": 2,
@@ -3139,10 +3139,10 @@
     }
    },
    "articles": {
-    "count": 68,
-    "numbers": 688,
-    "mean": 11947420.8322,
-    "median": 27.5,
+    "count": 91,
+    "numbers": 844,
+    "mean": 16880112.8762,
+    "median": 26.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -3150,14 +3150,14 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/durf-te-vragen-jeugdhulp-dww/"
     },
     "max": {
-     "v": 1910000000,
-     "t": "1,91 miljard",
-     "title": "Te verslavend en schadelijk voor welzijn: TikTok krijgt Europese recordboete van 1,91 miljard euro",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/te-verslavend-en-schadelijk-voor-welzijn-tiktok-krijgt-europese/"
+     "v": 4000000000,
+     "t": "4 miljard",
+     "title": "Vooruit en CD&V weigeren in lopende zaken groen licht voor aankoop 11 extra F-35's",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/geen-aankoop-extra-f-35/"
     }
    },
    "money": {
-    "count": 3,
+    "count": 4,
     "lost": 1930001100,
     "biggest_lost": {
      "eur": 1910000000,
@@ -3165,9 +3165,15 @@
      "title": "Te verslavend en schadelijk voor welzijn: TikTok krijgt Europese recordboete van 1,91 miljard euro",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/te-verslavend-en-schadelijk-voor-welzijn-tiktok-krijgt-europese/"
     },
-    "gained": 0,
+    "gained": 1100,
+    "biggest_gained": {
+     "eur": 1100,
+     "t": "1.100 euro",
+     "title": "\"Plots staat leerling met 1.100 euro op speelplaats\": kind van 10 blijkt eerlijke vinder portefeuille in Hasselt",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/bs-leerplein-leerling-4e-leerjaar-vindt-1-100-euro-opeens-leerl/"
+    },
     "neutral": 0,
-    "net": -1930001100
+    "net": -1930000000
    }
   }
  ]

@@ -476,6 +476,135 @@
    "first_seen": "2026-12-17T15:37:43+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "\"Spreek je over Grondwet, dan spreek je over staatshervorming\": heeft De Wever kiescampagne N-VA afgetrapt?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/nicolas-bouteca-over-bart-de-wever-en-procedure-grondwetsherzien/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Michaël Van Droogenbroeck: \"Geest is uit de fles, we zitten op snelweg richting verkiezingen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/michael-van-droogenbroeck-geest-is-uit-de-fles-we-zitten-op-s~1796023339820/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Huis én Senaat maken veto van Trump over Epstein-wet bijna unaniem ongedaan",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/trump-veto-epstein-wet/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Jury spreekt supermarktuitbater Hasan Yetik vrij van uitgelokte doodslag op inbreker",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/assisen-doodslag-inbreker-supermarkt-houthalen-oost/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Vooruit en CD&V weigeren in lopende zaken groen licht voor aankoop 11 extra F-35's",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/geen-aankoop-extra-f-35/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Strippers snappen ophef over striptease-act niet: \"We gaan wel vaker langs bij Defensie\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/brussel-militaire-school-striptease-stripteaseuse-kritiek/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Defensie onderzoekt striptease op sinterklaasfeest Koninklijke Militaire School",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/onderzoek-striptease-koninklijke-militaire-school-sinterklaas/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"U schaadt uw land\": minister van Handel oogst scherpe kritiek tijdens hoorzitting over Nvidia-schandaal",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/lutnick-getuigenis-senaat-vs-nvidia-export-grafische-chips/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Wielergrootheid Oscar Freire aangehouden na mishandeling van 2 mensen, onder wie ex-vrouw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/drievoudig-wereldkampioen-oscar-freire-aangehouden-na-mishandeli/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Plots staat leerling met 1.100 euro op speelplaats\": kind van 10 blijkt eerlijke vinder portefeuille in Hasselt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/bs-leerplein-leerling-4e-leerjaar-vindt-1-100-euro-opeens-leerl/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 1100,
+     "t": "1.100"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1100,
+     "t": "1.100 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "\"Plots staat leerling met 1.100 euro op speelplaats\": kind van 10 blijkt eerlijke vinder portefeuille in Hasselt"
+    }
+   ]
+  },
+  {
+   "title": "Doechii had wél toestemming van Gotye voor gebruik sample 'Somebody that I used to know', zegt label",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/doechii-gotye-klacht-fup/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "M/V/X verdwijnt over enkele jaren van identiteitskaart in Nederland",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/nederland-geen-m-v-x-op-identiteitskaart/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Kaasspecialist Velder wil vestiging in Brugge sluiten: 160 banen bedreigd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/velder-sluit-160-banen-op-de-tocht/",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 160,
+     "t": "160"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -3128,6 +3257,68 @@
    "money": []
   },
   {
+   "id": "p.jGkVkQKGV",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/drievoudig-wereldkampioen-oscar-freire-aangehouden-na-mishandeli/",
+   "title": "Wielergrootheid Oscar Freire aangehouden na mishandeling van 2 mensen, onder wie ex-vrouw",
+   "published": "2026-12-17T13:03:00+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 9,
+     "t": "negen"
+    },
+    {
+     "v": 2003,
+     "t": "2003"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 1999,
+     "t": "1999"
+    },
+    {
+     "v": 2001,
+     "t": "2001"
+    },
+    {
+     "v": 2004,
+     "t": "2004"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.Yb5onpqRD",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/home-invasion-kinrooi-4-verdachten-gearresteerd/",
    "title": "Politie arresteert 4 verdachten voor home invasion in Kinrooi",
@@ -4435,6 +4626,875 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.JN4jBqjjk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/kortrijk-markt-integratie-jobs-opleidingen-nieuwkomers/",
+   "title": "Van bouw tot industrie: 23 sectoren organiseren markt om nieuwkomers te helpen met job en opleidingen",
+   "published": "2026-12-17T15:42:01+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.QAbp6mDOx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/opnieuw-mondmaskers-zas-antwerpen-luchtweginfecties/",
+   "title": "Mondmasker opnieuw verplicht in alle Antwerpse ZAS-ziekenhuizen",
+   "published": "2026-12-17T16:02:26+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epd6NjqK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/noorderhart-pelt-nieuwe-vleugel/",
+   "title": "Ziekenhuis van Pelt neemt deel van nieuwbouw in gebruik: \"De bestaande capaciteit bereikte steeds vaker haar grenzen\"",
+   "published": "2026-12-17T16:10:06+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.11p9yOkba",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/live-partituren-in-real-time-op-het-scherm-open-source-software/",
+   "title": "Partituren in real time op het scherm: PXL verbindt improvisatie met klassieke muziek",
+   "published": "2026-12-17T16:23:14+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43p0L8B6D",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/nederland-geen-m-v-x-op-identiteitskaart/",
+   "title": "M/V/X verdwijnt over enkele jaren van identiteitskaart in Nederland",
+   "published": "2026-12-17T16:32:39+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 2030,
+     "t": "2030"
+    },
+    {
+     "v": 2032,
+     "t": "2032"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqO6XN4Wx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/mcdonald-s-schoonbroek-gemeente-weigert-omgevingsvergunning/",
+   "title": "Gemeente weigert vergunning voor McDonald’s in Schoonbroek na meer dan 2.000 bezwaren",
+   "published": "2026-12-17T16:42:28+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 2069,
+     "t": "2.069"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2069,
+     "t": "2.069"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Yb5oyR8kR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/oplichter-tweedehands-uitspraak/",
+   "title": "Vier mannen uit het Waasland veroordeeld voor oplichting via tweedehandssites en als valse bankmedewerkers",
+   "published": "2026-12-17T16:43:56+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "Vier"
+    },
+    {
+     "v": 4,
+     "t": "vier"
+    },
+    {
+     "v": 3,
+     "t": "Drie"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 4,
+     "t": "vier"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 4,
+     "t": "vier"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 12,
+     "t": "twaalf"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lObKq6KjV",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/geurhinder-in-bieststraat-boortmeerbeek/",
+   "title": "Buurtbewoners en oppositie klagen over stinkende Bieststraatbeek in Boortmeerbeek",
+   "published": "2026-12-17T16:46:31+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqO69vKoy",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/herentals-winterstad-grote-markt-kritiek-uitzicht-slordig/",
+   "title": "Winterstad op de Grote Markt in Herentals krijgt opnieuw kritiek: \"Ziet eruit als containerpark\"",
+   "published": "2026-12-17T16:50:38+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.y31nm4XBK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/velder-sluit-160-banen-op-de-tocht/",
+   "title": "Kaasspecialist Velder wil vestiging in Brugge sluiten: 160 banen bedreigd",
+   "published": "2026-12-17T16:52:00+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 160,
+     "t": "160"
+    },
+    {
+     "v": 160,
+     "t": "160"
+    },
+    {
+     "v": 160,
+     "t": "160"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.7nXM658R3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/renson-pensioen-bedrijf-waregem/",
+   "title": "4 collega's bij Renson in Waregem hebben samen 162 dienstjaren op de teller: \"Al onze ouders werkten hier ook al\"",
+   "published": "2026-12-17T17:15:11+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 162,
+     "t": "162"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 162,
+     "t": "162"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1300,
+     "t": "1.300"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.JN4j64L1w",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/politie-neemt-6-verwaarloosde-paarden-in-beslag-in-nieuwerkerken/",
+   "title": "Politie neemt 6 verwaarloosde paarden in beslag in Nieuwerkerken",
+   "published": "2026-12-17T17:25:53+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew4v0ablj",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/vernieuwing-kolderbos-genk-wijkcentrum-en-dienstencentrum-wonen/",
+   "title": "120 nieuwe sociale woningen, 16 seniorenwoningen en een nieuwe ontmoetingsplek: vernieuwing van Genkse wijk Kolderbos is ingezet",
+   "published": "2026-12-17T17:48:17+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 99,
+     "t": "99"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 500000,
+     "t": "500.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2030,
+     "t": "2030"
+    }
+   ],
+   "money": [
+    {
+     "eur": 500000,
+     "t": "€500.000",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "sentence",
+     "ctx": "Daarvoor investeert de stad €500.000."
+    }
+   ]
+  },
+  {
+   "id": "p.xZYnYXQm9",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/nieuwe-kalkovenbrug-kortrijk-geopend/",
+   "title": "Buurtbewoners vieren nieuwe Kalkovenbrug in Kortrijk: \"Zal voor minder verkeersoverlast zorgen\"",
+   "published": "2026-12-17T18:17:46+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 892000,
+     "t": "892.000"
+    },
+    {
+     "v": 100000,
+     "t": "100.000"
+    },
+    {
+     "v": 300000,
+     "t": "300.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 892000,
+     "t": "892.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steunpilaren",
+     "how": "article",
+     "ctx": "Er werd 892.000 euro geïnvesteerd, waarvan 100.000 euro betaald door de Provincie."
+    },
+    {
+     "eur": 100000,
+     "t": "100.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steunpilaren",
+     "how": "article",
+     "ctx": "Er werd 892.000 euro geïnvesteerd, waarvan 100.000 euro betaald door de Provincie."
+    },
+    {
+     "eur": 300000,
+     "t": "300.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steunpilaren",
+     "how": "article",
+     "ctx": "300.000 euro ging naar de nieuwe brug die wat dichter bij de Broeltorens ligt dan de vorige brug."
+    }
+   ]
+  },
+  {
+   "id": "p.M9mKmav0y",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/school-waregem-vrije-basisschool-nieuwenhove-belgisch-record-sch/",
+   "title": "\"Sinterklaas kapoentje, gooi wat in mijn schoentje\": school uit Waregem verzamelt 13.878 schoenen en verbreekt zo Belgisch record",
+   "published": "2026-12-17T18:20:39+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 13878,
+     "t": "13.878"
+    },
+    {
+     "v": 13878,
+     "t": "13.878"
+    },
+    {
+     "v": 10000,
+     "t": "10.000"
+    },
+    {
+     "v": 10124,
+     "t": "10.124"
+    },
+    {
+     "v": 13878,
+     "t": "13.878"
+    },
+    {
+     "v": 1500,
+     "t": "1.500"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 13878,
+     "t": "13.878"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLRJwY61e",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/geen-aankoop-extra-f-35/",
+   "title": "Vooruit en CD&V weigeren in lopende zaken groen licht voor aankoop 11 extra F-35's",
+   "published": "2026-12-17T18:50:21+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 34,
+     "t": "34"
+    },
+    {
+     "v": 4000000000,
+     "t": "4 miljard"
+    },
+    {
+     "v": 2000000000,
+     "t": "2 miljard"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 34,
+     "t": "34"
+    }
+   ],
+   "money": [
+    {
+     "eur": 4000000000,
+     "t": "4 miljard euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "vicepremier",
+     "how": "article",
+     "ctx": "\"Het gaat om bijna 4 miljard euro."
+    },
+    {
+     "eur": 2000000000,
+     "t": "2 miljard euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "vicepremier",
+     "how": "article",
+     "ctx": "Dit gaat over een dossier van meer dan 2 miljard euro (de F-35's, red.)\""
+    }
+   ]
+  },
+  {
+   "id": "p.43p0pXmDY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/assisen-doodslag-inbreker-supermarkt-houthalen-oost/",
+   "title": "Jury spreekt supermarktuitbater Hasan Yetik vrij van uitgelokte doodslag op inbreker",
+   "published": "2026-12-17T18:50:38+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 53,
+     "t": "53"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLRJWx8Be",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/lutnick-getuigenis-senaat-vs-nvidia-export-grafische-chips/",
+   "title": "\"U schaadt de president en uw land\": VS-minister van Handel oogst scherpe kritiek tijdens hoorzitting in Senaat over Nvidia-schandaal",
+   "published": "2026-12-17T19:04:00+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 25000000,
+     "t": "25 miljoen"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 21500000,
+     "t": "25 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "donatie",
+     "how": "sentence",
+     "ctx": "Trump was naar verluidt van plan om Lutnick te ontslaan, tot de minister een genereuze donatie van 25 miljoen dollar gaf aan de presidentiële bibliotheek van Trump in Miami."
+    }
+   ]
+  },
+  {
+   "id": "p.8epdbOyna",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/grimbergen-banksy-kunstwerken-verkoop-abdij-gaza-oekraine/",
+   "title": "Abdij van Grimbergen verkoopt opnieuw kunstwerken van Banksy voor goed doel",
+   "published": "2026-12-17T19:18:45+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.vLlnqP5Ll",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/nicolas-bouteca-over-bart-de-wever-en-procedure-grondwetsherzien/",
+   "title": "\"Spreek je over Grondwet, dan spreek je over staatshervorming\": heeft Bart De Wever kiescampagne N-VA afgetrapt met verklaring in Kamer?",
+   "published": "2026-12-17T19:32:22+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.VLNMbajN1",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/groen-licht-terwaas/",
+   "title": "Vlaams Parlement zet licht op groen voor naamsverandering: Beveren-Kruibeke-Zwijndrecht heet vanaf 15 april Terwaas",
+   "published": "2026-12-17T19:49:36+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 14583,
+     "t": "14.583"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dJlvwJe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/huiszoekingen-as-en-genk/",
+   "title": "Twee mannen opgepakt na huiszoekingen in As en Genk: grote som geld en hoeveelheid drugs in beslag genomen",
+   "published": "2026-12-17T20:02:41+01:00",
+   "first_seen": "2026-12-17T20:24:32+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "Drie"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 45000,
+     "t": "45.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 45000,
+     "t": "45.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "aangetroffen",
+     "how": "sentence",
+     "ctx": "Tijdens die huiszoekingen werden 45.000 euro cash geld en een kleine hoeveelheid drugs aangetroffen en meegenomen."
+    }
+   ]
   }
  ]
 }
