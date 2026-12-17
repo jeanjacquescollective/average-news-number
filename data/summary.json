@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-17T08:36:35+01:00",
+ "updated_at": "2026-12-17T15:37:43+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 116,
-    "numbers": 1327,
-    "mean": 183384433.2559,
+    "count": 117,
+    "numbers": 1339,
+    "mean": 183234610.1588,
     "median": 15,
     "min": {
      "v": -6,
@@ -3121,10 +3121,10 @@
   {
    "date": "2026-12-17",
    "headlines": {
-    "count": 23,
-    "numbers": 12,
-    "mean": 16692.5833,
-    "median": 23.5,
+    "count": 45,
+    "numbers": 27,
+    "mean": 71489121.7315,
+    "median": 26,
     "min": {
      "v": 2,
      "t": "2",
@@ -3132,17 +3132,17 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/aanslag-schoten-ballaarstraat-antwerpen-2-verdachten/"
     },
     "max": {
-     "v": 200000,
-     "t": "200.000",
-     "title": "Steeds meer mensen naar spoed: Antwerpse ZAS-ziekenhuizen tellen voor het eerst meer dan 200.000 patiënten",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/stijgend-aantal-mensen-naar-spoeddiensten-in-antwerpen/"
+     "v": 1910000000,
+     "t": "1,91 miljard",
+     "title": "Te verslavend en schadelijk voor welzijn: TikTok krijgt Europese recordboete van 1,91 miljard euro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/te-verslavend-en-schadelijk-voor-welzijn-tiktok-krijgt-europese/"
     }
    },
    "articles": {
-    "count": 18,
-    "numbers": 269,
-    "mean": 746117.2041,
-    "median": 42.6,
+    "count": 68,
+    "numbers": 688,
+    "mean": 11947420.8322,
+    "median": 27.5,
     "min": {
      "v": 0,
      "t": "0",
@@ -3150,18 +3150,24 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/durf-te-vragen-jeugdhulp-dww/"
     },
     "max": {
-     "v": 55200000,
-     "t": "55,2 miljoen",
-     "title": "Verschillende Limburgse gemeenten verhogen belastingen niet na Vlaamse besparing: investeringen grotendeels behouden",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/pelt-peer-as-geen-belastingverhoging-ondanks-besparingen/"
+     "v": 1910000000,
+     "t": "1,91 miljard",
+     "title": "Te verslavend en schadelijk voor welzijn: TikTok krijgt Europese recordboete van 1,91 miljard euro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/te-verslavend-en-schadelijk-voor-welzijn-tiktok-krijgt-europese/"
     }
    },
    "money": {
-    "count": 0,
-    "lost": 0,
+    "count": 3,
+    "lost": 1930001100,
+    "biggest_lost": {
+     "eur": 1910000000,
+     "t": "1,91 miljard euro",
+     "title": "Te verslavend en schadelijk voor welzijn: TikTok krijgt Europese recordboete van 1,91 miljard euro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/te-verslavend-en-schadelijk-voor-welzijn-tiktok-krijgt-europese/"
+    },
     "gained": 0,
     "neutral": 0,
-    "net": 0
+    "net": -1930001100
    }
   }
  ]
