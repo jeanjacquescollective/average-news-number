@@ -3644,6 +3644,59 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/vreest-vooruit-nieuwe-verkiezingen-partij-is-ervan-overtuigd-d~1796023339820/",
+   "title": "LIVE Vreest Vooruit nieuwe verkiezingen? \"Partij is ervan overtuigd dat haar verhaal nu sterker staat\"",
+   "published": "2026-11-30T08:41:21+01:00",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1900000000,
+     "t": "1,9 miljard"
+    },
+    {
+     "v": 1000000000,
+     "t": "1 miljard"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1900000000,
+     "t": "1,9 miljard euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "article",
+     "ctx": "Door een begrotingsinspanning van 1,9 miljard euro knoopt de Vlaamse regering opnieuw aan met het beoogde begrotingsevenwicht."
+    },
+    {
+     "eur": 1000000000,
+     "t": "1 miljard euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "tekort",
+     "how": "sentence",
+     "ctx": "Reken je die wel mee, dan is er nog een tekort van bijna 1 miljard euro."
+    }
+   ]
+  },
+  {
    "id": "p.M9mnGjO0d",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/wapenbeurs-op-de-heizel-komt-dubbel-zo-groot-terug-in-april-2027/",
    "title": "Wapenbeurs op de Heizel in Brussel komt dubbel zo groot terug in april 2027",

@@ -605,6 +605,48 @@
     }
    ],
    "money": []
+  },
+  {
+   "title": "Vreest Vooruit nieuwe verkiezingen? \"Partij is ervan overtuigd dat haar verhaal nu sterker staat\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/vreest-vooruit-nieuwe-verkiezingen-partij-is-ervan-overtuigd-d~1796023339820/",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Congres maakt veto van Trump over Epstein-wet ongedaan: documenten moeten worden vrijgegeven",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/trump-veto-epstein-wet/",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Spoiler alert: dit is de winnaar van bewogen jaargang 'De slimste mens ter wereld'",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/dit-is-de-winnaar-van-de-slimste-mens-2026/",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Marc Coucke bouwt nieuw avonturenpark op site van oude Chalet Suisse in Knokke-Heist",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/avonturenpark-knokke-heist-marc-coucke/",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Zelensky en Israëlische premier Eisenkot plannen ontmoeting na \"goed eerste gesprek\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/zelensky-en-israelische-premier-eisenkot-plannen-ontmoeting-na-~1793644191149/",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Frankrijk neemt afscheid van Auschwitz-overlevende Ginette Kolinka met politiek beladen ceremonie",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/macron-huldigt-holocaust-overlever-ginette-kolinka-in-politiek-b/",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
  "articles": [
@@ -5495,6 +5537,248 @@
      "ctx": "Tijdens die huiszoekingen werden 45.000 euro cash geld en een kleine hoeveelheid drugs aangetroffen en meegenomen."
     }
    ]
+  },
+  {
+   "id": "p.93peJNkoM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/avonturenpark-knokke-heist-marc-coucke/",
+   "title": "Marc Coucke bouwt nieuw avonturenpark op site van oude Chalet Suisse in Knokke-Heist",
+   "published": "2026-12-17T20:30:37+01:00",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqO6mdW9a",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-suiker-rombouts-koffie-limited-edition-suikerklontjes-jub/",
+   "title": "Tiense Suiker en Rombouts Koffie brengen samen unieke doos suikerklontjes uit",
+   "published": "2026-12-17T20:38:17+01:00",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [
+    {
+     "v": 190,
+     "t": "190"
+    },
+    {
+     "v": 130,
+     "t": "130"
+    },
+    {
+     "v": 320,
+     "t": "320"
+    },
+    {
+     "v": 650000,
+     "t": "650.000"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1836,
+     "t": "1836"
+    },
+    {
+     "v": 600,
+     "t": "600"
+    },
+    {
+     "v": 1896,
+     "t": "1896"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.OvkEWA8Po",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/lab-testen-zintuigen-geur-licht-beweging-howest/",
+   "title": "Licht, geluid, geur en mist: in Kortrijk testen bedrijven en organisaties voortaan wat een belevenis écht teweegbrengt bij bezoekers",
+   "published": "2026-12-17T20:55:49+01:00",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [
+    {
+     "v": 290000,
+     "t": "290.000"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": [
+    {
+     "eur": 290000,
+     "t": "290.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "subsidie",
+     "how": "sentence",
+     "ctx": "De hogeschool krijgt voor het lab een Vlaamse subsidie van 290.000 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.RaJlkpO36",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/fietsbatterijen-dieven-opgepakt/",
+   "title": "Koppel opgepakt na diefstallen van fietsbatterijen in Nazareth-De Pinte, Sint-Martens-Latem en Gavere",
+   "published": "2026-12-17T20:58:58+01:00",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [
+    {
+     "v": 34,
+     "t": "34"
+    },
+    {
+     "v": 38,
+     "t": "38"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqO6pnkZO",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/macron-huldigt-holocaust-overlever-ginette-kolinka-in-politiek-b/",
+   "title": "Frankrijk neemt afscheid van Auschwitz-overlevende Ginette Kolinka met politiek beladen ceremonie",
+   "published": "2026-12-17T21:04:15+01:00",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [
+    {
+     "v": 101,
+     "t": "101"
+    },
+    {
+     "v": 101,
+     "t": "101"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1925,
+     "t": "1925"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 1944,
+     "t": "1944"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 101,
+     "t": "101"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.XEVemYy7V",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/dit-is-de-winnaar-van-de-slimste-mens-2026/",
+   "title": "Spoiler alert: dit is de winnaar van bewogen jaargang 'De slimste mens ter wereld'",
+   "published": "2026-12-17T22:45:02+01:00",
+   "first_seen": "2026-12-17T23:59:03+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 579,
+     "t": "579"
+    },
+    {
+     "v": 331,
+     "t": "331"
+    },
+    {
+     "v": 81,
+     "t": "81"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 1000000,
+     "t": "miljoen"
+    }
+   ],
+   "money": []
   }
  ]
 }
