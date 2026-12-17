@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-17T02:21:22+01:00",
+ "updated_at": "2026-12-17T08:36:35+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2989,10 +2989,10 @@
     }
    },
    "articles": {
-    "count": 92,
-    "numbers": 889,
-    "mean": 171581892.3296,
-    "median": 22,
+    "count": 93,
+    "numbers": 898,
+    "mean": 169862252.5,
+    "median": 22.5,
     "min": {
      "v": 0,
      "t": "5.00",
@@ -3121,26 +3121,40 @@
   {
    "date": "2026-12-17",
    "headlines": {
-    "count": 8,
-    "numbers": 2,
-    "mean": 44.5,
-    "median": 44.5,
+    "count": 23,
+    "numbers": 12,
+    "mean": 16692.5833,
+    "median": 23.5,
     "min": {
-     "v": 3,
-     "t": "3",
-     "title": "Europese gasprijs zakt naar laagste peil in 3 maanden",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/europese-gasprijs-zakt-naar-laagste-peil-in-3-maanden~1774343778229/"
+     "v": 2,
+     "t": "2",
+     "title": "Aanslag op huis in Antwerpen, politie rijdt 2 verdachten klem op Antwerpse ring",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/aanslag-schoten-ballaarstraat-antwerpen-2-verdachten/"
     },
     "max": {
-     "v": 86,
-     "t": "86",
-     "title": "Tenor Zeger Vandersteene (86) uit Gent is overleden",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/zeger-vandersteene-tenor-overleden/"
+     "v": 200000,
+     "t": "200.000",
+     "title": "Steeds meer mensen naar spoed: Antwerpse ZAS-ziekenhuizen tellen voor het eerst meer dan 200.000 patiënten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/stijgend-aantal-mensen-naar-spoeddiensten-in-antwerpen/"
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 18,
+    "numbers": 269,
+    "mean": 746117.2041,
+    "median": 42.6,
+    "min": {
+     "v": 0,
+     "t": "0",
+     "title": "\"Ze zijn mijn eerste reddende engelen geweest\": hoe Hilal (21) en Bjorn (26) hun weg vonden in de jeugdhulp",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/durf-te-vragen-jeugdhulp-dww/"
+    },
+    "max": {
+     "v": 55200000,
+     "t": "55,2 miljoen",
+     "title": "Verschillende Limburgse gemeenten verhogen belastingen niet na Vlaamse besparing: investeringen grotendeels behouden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/pelt-peer-as-geen-belastingverhoging-ondanks-besparingen/"
+    }
    },
    "money": {
     "count": 0,
