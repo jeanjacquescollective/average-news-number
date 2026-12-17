@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-16T20:54:29+01:00",
+ "updated_at": "2026-12-17T02:21:22+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3087,10 +3087,10 @@
     }
    },
    "articles": {
-    "count": 107,
-    "numbers": 1048,
-    "mean": 670737939.0832,
-    "median": 27.5,
+    "count": 114,
+    "numbers": 1099,
+    "mean": 639611829.4506,
+    "median": 29,
     "min": {
      "v": 0,
      "t": "0",
@@ -3116,6 +3116,38 @@
     },
     "neutral": 0,
     "net": 3286100
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "headlines": {
+    "count": 8,
+    "numbers": 2,
+    "mean": 44.5,
+    "median": 44.5,
+    "min": {
+     "v": 3,
+     "t": "3",
+     "title": "Europese gasprijs zakt naar laagste peil in 3 maanden",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/europese-gasprijs-zakt-naar-laagste-peil-in-3-maanden~1774343778229/"
+    },
+    "max": {
+     "v": 86,
+     "t": "86",
+     "title": "Tenor Zeger Vandersteene (86) uit Gent is overleden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/zeger-vandersteene-tenor-overleden/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]

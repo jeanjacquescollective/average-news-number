@@ -6454,6 +6454,289 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.LNW5JJopk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/burgemeester-van-corleone-op-sicilie-wil-komaf-maken-met-macabe/",
+   "title": "Burgemeester van Corleone op Sicilië wil komaf maken met \"macaber maffia-toerisme\"",
+   "published": "2026-12-16T21:18:04+01:00",
+   "first_seen": "2026-12-17T02:21:22+01:00",
+   "numbers": [
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 1948,
+     "t": "1948"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 1992,
+     "t": "1992"
+    }
+   ],
+   "money": [
+    {
+     "eur": 500,
+     "t": "500 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boetes",
+     "how": "sentence",
+     "ctx": "Om daar paal en perk aan te stellen, zal de gemeente boetes tot 500 euro opleggen."
+    }
+   ]
+  },
+  {
+   "id": "p.XEVeOwwB3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/banksy-onthult-dat-hij-schilderij-op-telefoonwinkel-in-wales-hee/",
+   "title": "Banksy bevestigt dat hij muurschildering op telefoonwinkel in Wales heeft gemaakt",
+   "published": "2026-12-16T21:34:22+01:00",
+   "first_seen": "2026-12-17T02:21:22+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew4vnwK6q",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/topvrouw-ann-schoubs-van-de-lijn-vecht-haar-negatieve-evaluatie/",
+   "title": "Topvrouw Ann Schoubs van De Lijn vecht negatieve evaluatie aan: \"Procedure niet correct verlopen\"",
+   "published": "2026-12-16T21:35:43+01:00",
+   "first_seen": "2026-12-17T02:21:22+01:00",
+   "numbers": [
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 3000,
+     "t": "3.000"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.6Kp1ddBYK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/marine-le-pen-wacht-op-belangrijke-uitspraak-is-haar-rechtszaak/",
+   "title": "Cassatie verwerpt bezwaren Le Pen, rechtszaak tegen radicaal-rechtse politica krijgt uitkomst nog vóór presidentsverkiezingen",
+   "published": "2026-12-16T21:42:28+01:00",
+   "first_seen": "2026-12-17T02:21:22+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 5,
+     "t": "vijf"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 3,
+     "t": "drie"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLq6xpxwq",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/sportgala-sportvrouw-sportman/",
+   "title": "Roos Vanotterdijk is sportvrouw van het jaar, Remco Evenepoel is sportman van het jaar",
+   "published": "2026-12-16T21:50:14+01:00",
+   "first_seen": "2026-12-17T02:21:22+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.lObKLAbGB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/zeger-vandersteene-tenor-overleden/",
+   "title": "Tenor Zeger Vandersteene (86) uit Gent is overleden",
+   "published": "2026-12-16T21:57:49+01:00",
+   "first_seen": "2026-12-17T02:21:22+01:00",
+   "numbers": [
+    {
+     "v": 86,
+     "t": "86"
+    },
+    {
+     "v": 86,
+     "t": "86"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2010,
+     "t": "2010"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 1992,
+     "t": "1992"
+    },
+    {
+     "v": 2012,
+     "t": "2012"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 1992,
+     "t": "1992"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew4vAW14M",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/burgemeester-van-peer-steven-mathei-wordt-algemeen-directeur-van/",
+   "title": "Burgemeester van Peer Steven Matheï wordt algemeen directeur van CM Vlaanderen",
+   "published": "2026-12-16T22:00:29+01:00",
+   "first_seen": "2026-12-17T02:21:22+01:00",
+   "numbers": [
+    {
+     "v": 49,
+     "t": "49"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    }
+   ],
+   "money": []
   }
  ]
 }
