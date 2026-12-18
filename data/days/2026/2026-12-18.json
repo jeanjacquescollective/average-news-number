@@ -1937,6 +1937,224 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/editors-zet-warmste-week-in-vuur-en-vlam-met-hits-en-kerstcover~1797415299572/",
+   "title": "LIVE Editors zet Warmste Week in vuur en vlam, met hits én kerstcover",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 3200,
+     "t": "3.200"
+    },
+    {
+     "v": 3200,
+     "t": "3.200"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 539,
+     "t": "539"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 931.8,
+     "t": "931,80"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 3200,
+     "t": "3.200 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "article",
+     "ctx": "De buren op bezoek: Kangoeroes Basket Mechelen zamelt al meer dan 3.200 euro in"
+    },
+    {
+     "eur": 539,
+     "t": "539 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "opgehaald",
+     "how": "sentence",
+     "ctx": "\"Het was een superleuk feestje, waarmee we 539 euro hebben opgehaald."
+    },
+    {
+     "eur": 931.8,
+     "t": "931,80 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "article",
+     "ctx": "Dat leverde 931,80 euro op."
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",
@@ -6186,6 +6404,208 @@
     {
      "v": 2026,
      "t": "2026"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ZWK0dDX1x",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/mpox-duitsland/",
+   "title": "Vijf gevallen van mpox vastgesteld in Duitsland, \"waarschijnlijk via heteroseksueel contact\"",
+   "published": "2026-12-18T21:30:33+01:00",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "Vijf"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.WkjpQ4XGK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/luigi-mangione-strafmaat/",
+   "title": "425 maanden of ruim 35 jaar cel: Luigi Mangione kent zijn (eerste) straf voor moord op CEO UnitedHealthcare",
+   "published": "2026-12-18T22:26:55+01:00",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [
+    {
+     "v": 425,
+     "t": "425"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 425,
+     "t": "425"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvxBPA8Z",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/frankrijk-begroting-goedgekeurd/",
+   "title": "Parlement in Frankrijk keurt begroting goed, regering overleeft 14 vertrouwensstemmingen",
+   "published": "2026-12-18T22:35:31+01:00",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 49.3,
+     "t": "49.3"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 49.3,
+     "t": "49.3"
+    },
+    {
+     "v": 7,
+     "t": "zeven"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
     }
    ],
    "money": []

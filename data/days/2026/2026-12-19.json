@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-19",
+ "headlines": [
+  {
+   "title": "425 maanden of ruim 35 jaar cel: Luigi Mangione kent zijn (eerste) straf voor moord op CEO UnitedHealthcare",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/luigi-mangione-strafmaat/",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [
+    {
+     "v": 425,
+     "t": "425"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Arizona is niet meer haalbaar\": Carl Devos ziet politieke kaarten grondig herschud na nieuwe peiling",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/arizona-is-niet-meer-haalbaar-carl-devos-ziet-politieke-kaart~1796023339820/",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Editors zet Warmste Week in vuur en vlam, met hits én kerstcover",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/editors-zet-warmste-week-in-vuur-en-vlam-met-hits-en-kerstcover~1797415299572/",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Vijf gevallen van mpox vastgesteld in Duitsland, \"waarschijnlijk via heteroseksueel contact\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/mpox-duitsland/",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "Vijf"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/trump-kim-jong-un-nieuwe-ontmoeting/",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "p.43pBXQlQo",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/trump-kim-jong-un-nieuwe-ontmoeting/",
+   "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
+   "published": "2026-12-19T00:00:42+01:00",
+   "first_seen": "2026-12-19T00:32:58+01:00",
+   "numbers": [
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    }
+   ],
+   "money": []
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-18T20:56:51+01:00",
+ "updated_at": "2026-12-19T00:32:58+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 121,
-    "numbers": 1365,
-    "mean": 186118066.9528,
-    "median": 15,
+    "count": 122,
+    "numbers": 1370,
+    "mean": 185438805.4589,
+    "median": 15.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 96,
-    "numbers": 1040,
-    "mean": 110857111.8166,
-    "median": 27.5,
+    "count": 100,
+    "numbers": 1128,
+    "mean": 102208705.7551,
+    "median": 24.5,
     "min": {
      "v": 0,
      "t": "12.00",
@@ -3226,6 +3226,52 @@
     },
     "neutral": 0,
     "net": 400000000
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "headlines": {
+    "count": 5,
+    "numbers": 4,
+    "mean": 623.0,
+    "median": 230.0,
+    "min": {
+     "v": 5,
+     "t": "Vijf",
+     "title": "Vijf gevallen van mpox vastgesteld in Duitsland, \"waarschijnlijk via heteroseksueel contact\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/mpox-duitsland/"
+    },
+    "max": {
+     "v": 2027,
+     "t": "2027",
+     "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/trump-kim-jong-un-nieuwe-ontmoeting/"
+    }
+   },
+   "articles": {
+    "count": 1,
+    "numbers": 5,
+    "mean": 1620.0,
+    "median": 2025,
+    "min": {
+     "v": 2,
+     "t": "twee",
+     "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/trump-kim-jong-un-nieuwe-ontmoeting/"
+    },
+    "max": {
+     "v": 2027,
+     "t": "2027",
+     "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/trump-kim-jong-un-nieuwe-ontmoeting/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
