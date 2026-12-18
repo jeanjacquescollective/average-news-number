@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-17T23:59:03+01:00",
+ "updated_at": "2026-12-18T09:27:42+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 119,
-    "numbers": 1350,
-    "mean": 186037891.2323,
+    "count": 120,
+    "numbers": 1360,
+    "mean": 186802323.0166,
     "median": 15.0,
     "min": {
      "v": -6,
@@ -3174,6 +3174,52 @@
     },
     "neutral": 0,
     "net": -1930000000
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "headlines": {
+    "count": 16,
+    "numbers": 4,
+    "mean": 513.25,
+    "median": 10.5,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "\"Kortsluiting in zoutsauna veroorzaakte vuur\": Antwerps luxehotel Botanic Sanctuary heropent wellness 2 maanden na brand",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/antwerpen-botanic-hotel-heropening-wellness-brand-sauna/"
+    },
+    "max": {
+     "v": 2030,
+     "t": "2030",
+     "title": "Slechts 9 nieuwe windturbines op land in Vlaanderen: \"Versnelling nodig om doelstelling in 2030 te halen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wind/"
+    }
+   },
+   "articles": {
+    "count": 25,
+    "numbers": 310,
+    "mean": 1507236.1929,
+    "median": 29.5,
+    "min": {
+     "v": 1,
+     "t": "één",
+     "title": "Slechts 9 nieuwe\nwindturbines op land in Vlaanderen: \"Versnelling nodig om doelstelling in 2030 te\nhalen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wind/"
+    },
+    "max": {
+     "v": 299000000,
+     "t": "299 miljoen",
+     "title": "Minister van Justitie Verlinden 12 uur lang verhoord over haar rol in i-Police-dossier",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/verlinden/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]

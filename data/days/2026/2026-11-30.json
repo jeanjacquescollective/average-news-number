@@ -3697,6 +3697,75 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/even-de-grondwet-herzien-en-dan-verkiezingen-dit-worden-moeili~1796023339820/",
+   "title": "LIVE Even de Grondwet herzien en dan verkiezingen? \"Dit worden moeilijkere onderhandelingen dan over begroting\"",
+   "published": "2026-11-30T08:41:21+01:00",
+   "first_seen": "2026-12-18T09:27:42+01:00",
+   "numbers": [
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1900000000,
+     "t": "1,9 miljard"
+    },
+    {
+     "v": 1000000000,
+     "t": "1 miljard"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1900000000,
+     "t": "1,9 miljard euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "article",
+     "ctx": "Door een begrotingsinspanning van 1,9 miljard euro knoopt de Vlaamse regering opnieuw aan met het beoogde begrotingsevenwicht."
+    },
+    {
+     "eur": 1000000000,
+     "t": "1 miljard euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "tekort",
+     "how": "sentence",
+     "ctx": "Reken je die wel mee, dan is er nog een tekort van bijna 1 miljard euro."
+    }
+   ]
+  },
+  {
    "id": "p.M9mnGjO0d",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/wapenbeurs-op-de-heizel-komt-dubbel-zo-groot-terug-in-april-2027/",
    "title": "Wapenbeurs op de Heizel in Brussel komt dubbel zo groot terug in april 2027",
