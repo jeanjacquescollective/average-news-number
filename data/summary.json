@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-18T09:27:42+01:00",
+ "updated_at": "2026-12-18T16:18:05+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3179,47 +3179,53 @@
   {
    "date": "2026-12-18",
    "headlines": {
-    "count": 16,
-    "numbers": 4,
-    "mean": 513.25,
-    "median": 10.5,
+    "count": 37,
+    "numbers": 19,
+    "mean": 10531766.0,
+    "median": 38,
     "min": {
-     "v": 2,
-     "t": "2",
-     "title": "\"Kortsluiting in zoutsauna veroorzaakte vuur\": Antwerps luxehotel Botanic Sanctuary heropent wellness 2 maanden na brand",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/antwerpen-botanic-hotel-heropening-wellness-brand-sauna/"
+     "v": 1,
+     "t": "1",
+     "title": "Gentse topchef veroordeeld voor grensoverschrijdend gedrag: 1 jaar cel met uitstel",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/gentse-topchef-veroordeeld-voor-grensoverschrijdend-gedrag-1-ja/"
     },
     "max": {
-     "v": 2030,
-     "t": "2030",
-     "title": "Slechts 9 nieuwe windturbines op land in Vlaanderen: \"Versnelling nodig om doelstelling in 2030 te halen\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wind/"
+     "v": 200000000,
+     "t": "200 miljoen",
+     "title": "Elk uur 90.000 blikjes: Red Bull investeert 200 miljoen euro in oude Ford-terreinen in Genk",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/red-bull-investeert-200-miljoen-euro-in-oude-ford-terreinen-in-g/"
     }
    },
    "articles": {
-    "count": 25,
-    "numbers": 310,
-    "mean": 1507236.1929,
-    "median": 29.5,
+    "count": 76,
+    "numbers": 843,
+    "mean": 105206677.7253,
+    "median": 28,
     "min": {
-     "v": 1,
-     "t": "één",
-     "title": "Slechts 9 nieuwe\nwindturbines op land in Vlaanderen: \"Versnelling nodig om doelstelling in 2030 te\nhalen\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wind/"
+     "v": 0,
+     "t": "12.00",
+     "title": "Slaapkamerbrand in Lokeren: matras vat vuur, huis onbewoonbaar verklaard",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/brand-lokeren-huis-onbewoonbaar/"
     },
     "max": {
-     "v": 299000000,
-     "t": "299 miljoen",
-     "title": "Minister van Justitie Verlinden 12 uur lang verhoord over haar rol in i-Police-dossier",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/verlinden/"
+     "v": 47000000000,
+     "t": "47 miljard",
+     "title": "Gouverneur Nationale Bank waarschuwt bevolking nu al voor valse verkiezingsbeloften: \"Het geld is op\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/nationale-bank-pierre-wunsch-begroting-verkiezingen/"
     }
    },
    "money": {
-    "count": 0,
+    "count": 1,
     "lost": 0,
-    "gained": 0,
+    "gained": 200000000,
+    "biggest_gained": {
+     "eur": 200000000,
+     "t": "200 miljoen euro",
+     "title": "Elk uur 90.000 blikjes: Red Bull investeert 200 miljoen euro in oude Ford-terreinen in Genk",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/red-bull-investeert-200-miljoen-euro-in-oude-ford-terreinen-in-g/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 200000000
    }
   }
  ]
