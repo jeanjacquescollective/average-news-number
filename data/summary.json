@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-18T16:18:05+01:00",
+ "updated_at": "2026-12-18T20:56:51+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 120,
-    "numbers": 1360,
-    "mean": 186802323.0166,
-    "median": 15.0,
+    "count": 121,
+    "numbers": 1365,
+    "mean": 186118066.9528,
+    "median": 15,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3179,10 +3179,10 @@
   {
    "date": "2026-12-18",
    "headlines": {
-    "count": 37,
-    "numbers": 19,
-    "mean": 10531766.0,
-    "median": 38,
+    "count": 54,
+    "numbers": 30,
+    "mean": 13356796.8,
+    "median": 32.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 76,
-    "numbers": 843,
-    "mean": 105206677.7253,
-    "median": 28,
+    "count": 96,
+    "numbers": 1040,
+    "mean": 110857111.8166,
+    "median": 27.5,
     "min": {
      "v": 0,
      "t": "12.00",
@@ -3215,9 +3215,9 @@
     }
    },
    "money": {
-    "count": 1,
+    "count": 2,
     "lost": 0,
-    "gained": 200000000,
+    "gained": 400000000,
     "biggest_gained": {
      "eur": 200000000,
      "t": "200 miljoen euro",
@@ -3225,7 +3225,7 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/red-bull-investeert-200-miljoen-euro-in-oude-ford-terreinen-in-g/"
     },
     "neutral": 0,
-    "net": 200000000
+    "net": 400000000
    }
   }
  ]
