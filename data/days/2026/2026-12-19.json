@@ -329,6 +329,110 @@
     }
    ],
    "money": []
+  },
+  {
+   "title": "\"Niemand is voorbereid op tsunami aan cyberaanvallen\": hoe AI de spelregels heeft veranderd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/niemand-is-voorbereid-op-de-tsunami-aan-cyberaanvallen/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Amerikaanse inlichtingendiensten wijzen Rusland aan als verantwoordelijke voor ramp in Servië, schrijft NYT",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/vs-verenigde-staten-servie-ontploffing-fabriek-prva-iskra-ruslan/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Daar heb ik geleerd om een bikini te dragen\": Marjolijn (19) vond na ernstige brandwonden steun bij project van Warmste Week",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/warmste-week-brandwonden-getuigenis-vzw-pinocchio/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Verlinden laat ontsnapping in Bergen onderzoeken: \"Procedures mogelijk niet correct toegepast\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/verlinden-reactie-bergen-ontsnapping/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Vrouw verliest vinger op attractie van Winterfeesten in Gent",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/vrouw-vinger-winterfeesten-attractie-ongeval-gesloten-keuring-ge/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Bpost ontdekte gisteren al cyberbeveiligingsincident: verschillende postpunten en webshops kunnen geen nieuwe verzendingen aanmaken",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/bpost-cyberbeveiligingsincident-technisch-incident-pakjes/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Al 370 arrestaties bij nieuw protestweekend in Frankrijk, minder betogers dan verwacht",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/al-370-arrestaties-bij-nieuw-protestweekend-in-frankrijk-minder~1780566651393/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 370,
+     "t": "370"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Dressed Like Boys staat op het dak van het Warmste Huis: \"Mijn mama vocht als een leeuwin voor haar kinderen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/dressed-like-boys-staat-op-het-dak-van-het-warmste-huis-mijn-m~1797415299572/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "De Warmste Week midden in de weeën: koppel uit Sint-Niklaas vraagt plaat aan tijdens de bevalling",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/anna-livia-bevallen-tijdens-plaat-de-warmste-week/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Stad Brussel legt 4 mensen preventief huisarrest op tijdens oudejaarsnacht",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/brussel-preventief-huisarrest-oudjaar/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Ex-opperbevelhebber neemt ontslag als VK-ambassadeur om gooi te doen naar Oekraïens presidentschap",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/exopperbevelhebber-neemt-ontslag-als-vkambassadeur-om-gooi-te-~1793644191149/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Striptekenaar François Walthéry (80) overleden, geestelijke vader van Natasja",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/striptekenaar-francois-walthery-overleden/",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 80,
+     "t": "80"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -3022,6 +3126,540 @@
    "published": "2026-12-19T15:22:26+01:00",
    "first_seen": "2026-12-19T15:43:40+01:00",
    "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.Yb5l5K1nD",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/kortrijks-bedrijf-unigift-gehackt/",
+   "title": "Kortrijkse uitgever van verschillende stadsbonnen gehackt: klantengegevens mogelijk gestolen",
+   "published": "2026-12-19T15:48:54+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.3BwK6Qy95",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/vernieuwde-bibliotheek-in-kinrooi-weer-open/",
+   "title": "Vernieuwde bibliotheek in Kinrooi weer open: zelfscan en aparte hoeken voor peuters en jeugd",
+   "published": "2026-12-19T16:03:51+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15.00"
+    },
+    {
+     "v": 0,
+     "t": "15.00"
+    },
+    {
+     "v": 10,
+     "t": "10.00"
+    },
+    {
+     "v": 0,
+     "t": "10.00"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dWpK0an",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/leo-verelst-burgemeester-nijlen-huwelijk/",
+   "title": "Burgemeester Nijlen trouwt in eigen gemeentehuis: verschillende gasten verkleed als burgemeester",
+   "published": "2026-12-19T16:06:25+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 62,
+     "t": "62"
+    },
+    {
+     "v": 53,
+     "t": "53"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2009,
+     "t": "2009"
+    },
+    {
+     "v": 2009,
+     "t": "2009"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYyYLPje",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/anna-livia-bevallen-tijdens-plaat-de-warmste-week/",
+   "title": "De Warmste Week midden in de weeën: koppel uit Sint-Niklaas vraagt plaat aan tijdens de bevalling",
+   "published": "2026-12-19T16:07:15+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.vLl6lxvnl",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/glabbeek-trouw-burgemeester-dedecker-middelkerke/",
+   "title": "Burgemeester van Glabbeek trouwt: schepenen én Jean-Marie Dedecker voltrekken ceremonie",
+   "published": "2026-12-19T16:28:58+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.ZWK0Gx1Aa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/geel-vintage-kersttram-1e-keer-rondrit-centrum/",
+   "title": "Vintage kersttram rijdt voor het eerst door het centrum van Geel: \"Heel leuke beleving\"",
+   "published": "2026-12-19T16:30:48+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJ5pm81e",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/afval-glas-feestdagen-glasbollen-overlast-verko/",
+   "title": "Afvalophaler Verko voorziet 18 extra glasbollen om feestperiode op te vangen",
+   "published": "2026-12-19T16:39:42+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLR8wow84",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/vanavond-en-morgen-wordt-alden-biesen-omgetoverd-tot-winterkast/",
+   "title": "Hele landcommanderij Alden Biesen is weekend lang decor voor 'Het Winterkasteel'",
+   "published": "2026-12-19T17:02:17+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.w70pXjJXK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/verlinden-reactie-bergen-ontsnapping/",
+   "title": "Minister Verlinden laat ontsnapping in Bergen onderzoeken: \"Procedures mogelijk niet correct toegepast, dat is onaanvaardbaar\"",
+   "published": "2026-12-19T17:18:00+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 217,
+     "t": "217"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.y31Djxj1p",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/vrouw-vinger-winterfeesten-attractie-ongeval-gesloten-keuring-ge/",
+   "title": "Vrouw verliest vinger op attractie van Winterfeesten in Gent: onderzoek naar oorzaak loopt",
+   "published": "2026-12-19T17:22:16+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 12,
+     "t": "12.30"
+    },
+    {
+     "v": 30,
+     "t": "12.30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.jGkbLlK8Y",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/achterbouw-uitgebrand-na-ontplofte-gasfles-in-sint-pieters-leeuw/",
+   "title": "Achterbouw uitgebrand na ontplofte gasfles in Sint-Pieters-Leeuw: \"Gelukkig geen gewonden\"",
+   "published": "2026-12-19T17:27:39+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 13,
+     "t": "13"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Yb5lqXZEa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/warmste-week-brandwonden-getuigenis-vzw-pinocchio/",
+   "title": "\"Daar heb ik geleerd om een bikini te dragen\":\nMarjolijn (19) vond na ernstige brandwonden steun bij project van Warmste Week",
+   "published": "2026-12-19T18:01:52+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 216,
+     "t": "216"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 3000,
+     "t": "3.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2000,
+     "t": "2.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "article",
+     "ctx": "De verkoop leverde voorlopig al 2.000 euro op."
+    },
+    {
+     "eur": 3000,
+     "t": "3.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "article",
+     "ctx": "Maar De Warmste Week is nog niet voorbij, dus Peter hoopt de kaap van 3.000 euro nog te halen."
+    }
+   ]
+  },
+  {
+   "id": "p.aDeLlWm5a",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/striptekenaar-francois-walthery-overleden/",
+   "title": "Striptekenaar François Walthéry (80) overleden, geestelijke vader van Natasja",
+   "published": "2026-12-19T18:18:07+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 1970,
+     "t": "1970"
+    },
+    {
+     "v": 2012,
+     "t": "2012"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.bDoR0XZem",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/betoging-zuidstation-brussel/",
+   "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
+   "published": "2026-12-19T18:42:29+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 51,
+     "t": "51"
+    },
+    {
+     "v": 82,
+     "t": "82"
+    },
+    {
+     "v": 37,
+     "t": "37"
+    },
+    {
+     "v": 48,
+     "t": "48"
+    },
+    {
+     "v": 49,
+     "t": "49"
+    },
+    {
+     "v": 96,
+     "t": "96"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.JN4boQbJQ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/vs-verenigde-staten-servie-ontploffing-fabriek-prva-iskra-ruslan/",
+   "title": "\"Amerikaanse inlichtingendiensten wijzen Rusland aan als verantwoordelijke voor ramp in Servië\", schrijft NYT",
+   "published": "2026-12-19T18:54:48+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 1700,
+     "t": "1.700"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    },
+    {
+     "v": 2011,
+     "t": "2011"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJ5kQOnA",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/niemand-is-voorbereid-op-de-tsunami-aan-cyberaanvallen/",
+   "title": "\"Niemand is voorbereid op tsunami aan cyberaanvallen\": hoe AI de spelregels heeft veranderd",
+   "published": "2026-12-19T18:58:50+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 142,
+     "t": "142"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 600000,
+     "t": "600.000"
+    },
+    {
+     "v": 27000,
+     "t": "27.000"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.vLl6nNjkx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/brussel-preventief-huisarrest-oudjaar/",
+   "title": "Stad Brussel legt 4 mensen preventief huisarrest op tijdens oudejaarsnacht",
+   "published": "2026-12-19T19:28:29+01:00",
+   "first_seen": "2026-12-19T19:55:06+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
    "money": []
   }
  ]
