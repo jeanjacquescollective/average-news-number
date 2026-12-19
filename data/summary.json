@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-19T00:32:58+01:00",
+ "updated_at": "2026-12-19T03:38:05+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2989,15 +2989,15 @@
     }
    },
    "articles": {
-    "count": 93,
-    "numbers": 898,
-    "mean": 169862252.5,
-    "median": 22.5,
+    "count": 100,
+    "numbers": 959,
+    "mean": 159069296.3293,
+    "median": 23,
     "min": {
-     "v": 0,
-     "t": "5.00",
-     "title": "Zeker 61 doden bij aardbeving met kracht van 5.8 in noordwesten van China",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/china-aardbeving-ganzu/"
+     "v": -4,
+     "t": "-4",
+     "title": "Brandend werfvoertuig veroorzaakt zware rookontwikkeling in hoogbouw in Brussel-Stad",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/brandend-werfvoertuig-veroorzaakt-zware-rookontwikkeling-in-hoog/"
     },
     "max": {
      "v": 61000000000,
@@ -3035,10 +3035,10 @@
     }
    },
    "articles": {
-    "count": 81,
-    "numbers": 950,
-    "mean": 1133632818.6992,
-    "median": 24.0,
+    "count": 108,
+    "numbers": 1241,
+    "mean": 868773976.2387,
+    "median": 30,
     "min": {
      "v": 0.03,
      "t": "0,03",
@@ -3087,10 +3087,10 @@
     }
    },
    "articles": {
-    "count": 114,
-    "numbers": 1099,
-    "mean": 639611829.4506,
-    "median": 29,
+    "count": 117,
+    "numbers": 1111,
+    "mean": 632703368.893,
+    "median": 28,
     "min": {
      "v": 0,
      "t": "0",
@@ -3139,10 +3139,10 @@
     }
    },
    "articles": {
-    "count": 97,
-    "numbers": 887,
-    "mean": 16063997.6207,
-    "median": 27,
+    "count": 98,
+    "numbers": 892,
+    "mean": 15973966.2046,
+    "median": 28.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 100,
-    "numbers": 1128,
-    "mean": 102208705.7551,
-    "median": 24.5,
+    "count": 103,
+    "numbers": 1150,
+    "mean": 100255736.1184,
+    "median": 25.0,
     "min": {
      "v": 0,
      "t": "12.00",

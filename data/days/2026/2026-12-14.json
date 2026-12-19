@@ -2026,6 +2026,85 @@
    "money": []
   },
   {
+   "id": "p.LNWolokDB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/stad-brussel-verdrievoudigt-taks-voor-nieuwe-nachtwinkels-tot-20/",
+   "title": "Stad Brussel verdrievoudigt taks voor nieuwe nachtwinkels tot 20.000 euro",
+   "published": "2026-12-14T12:33:48+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 7000,
+     "t": "7.000"
+    },
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 4500,
+     "t": "4.500"
+    },
+    {
+     "v": 7000,
+     "t": "7.000"
+    },
+    {
+     "v": 30000,
+     "t": "30.000"
+    },
+    {
+     "v": 11000000,
+     "t": "11 miljoen"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    }
+   ],
+   "money": [
+    {
+     "eur": 20000,
+     "t": "20.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "taks",
+     "how": "sentence",
+     "ctx": "Stad Brussel verdrievoudigt taks voor nieuwe nachtwinkels tot 20.000 euro"
+    },
+    {
+     "eur": 7000,
+     "t": "7.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "taks",
+     "how": "sentence",
+     "ctx": "Ook de jaarlijkse taks maakt een sprong van 4.500 naar 7.000 euro."
+    },
+    {
+     "eur": 30000,
+     "t": "30.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "taks",
+     "how": "title",
+     "ctx": "In Ganshoren tel je bijvoorbeeld 30.000 euro neer voor een nieuwe nachtwinkel."
+    },
+    {
+     "eur": 11000000,
+     "t": "11 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "taks",
+     "how": "title",
+     "ctx": "Eerder bleek onder meer dat de Stad Brussel voor 11 miljoen euro aan huizen verkocht in het kader van de begrotingsoefening."
+    }
+   ]
+  },
+  {
    "id": "p.E1dlAyKRn",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vrouw-levenslang-rijverbod-drugs-glabbeek/",
    "title": "Levenslang rijverbod en onder invloed van drugs: politie betrapt vrouw tijdens controle in Bunsbeek",
@@ -2163,6 +2242,56 @@
     {
      "v": 3,
      "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.QAbWYx4J5",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/camping-couleur-cafe-midden-december-al-uitverkocht-gaat-elk-ja/",
+   "title": "Camping Couleur Café midden december al uitverkocht: \"Gaat elk jaar sneller\"",
+   "published": "2026-12-14T12:58:14+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 5000,
+     "t": "5.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5000,
+     "t": "5.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
     }
    ],
    "money": []
@@ -2423,6 +2552,40 @@
     {
      "v": 60,
      "t": "60"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dl7pkYB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/tiener-uit-sint-gillis-vermist-sinds-zaterdagavond/",
+   "title": "Tiener uit Sint-Gillis vermist sinds zaterdagavond",
+   "published": "2026-12-14T13:31:54+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 1.85,
+     "t": "1,85"
+    },
+    {
+     "v": 800,
+     "t": "0800"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 0,
+     "t": "0"
     }
    ],
    "money": []
@@ -3918,6 +4081,99 @@
    ]
   },
   {
+   "id": "p.DYM0dJORN",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/aalst-stadspersoneel-akkoord-vakbonden-arbeidsreglement/",
+   "title": "Aalst bereikt akkoord met vakbonden over nieuw arbeidsreglement van stadspersoneel",
+   "published": "2026-12-14T17:06:34+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2031,
+     "t": "2031"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2,
+     "t": "2 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "\"De maaltijdcheques stijgen met 2 euro, zoals het sectoraal akkoord voorziet."
+    },
+    {
+     "eur": 1,
+     "t": "1 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Ze gaan 1 euro omhoog vanaf januari 2027 en nog eens 1 euro vanaf januari 2029."
+    }
+   ]
+  },
+  {
    "id": "p.VLNvxWRA6",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/investering-van-6-4-miljoen-euro-in-flageygebouw-vzw-flagey-bli/",
    "title": "Investering van 6,4 miljoen euro in Flageygebouw Brussel, vzw Flagey blijft tot 2042",
@@ -4496,6 +4752,58 @@
    "money": []
   },
   {
+   "id": "p.bDo0e7VVK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/astropolis-oostende-wetenschapscentrum-tijdelijk-open-kerstvakan/",
+   "title": "Wetenschapscentrum Astropolis in Oostende toch 2 weken open tijdens kerstvakantie: \"Geen definitieve heropening\"",
+   "published": "2026-12-14T18:26:17+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 35000,
+     "t": "35.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": [
+    {
+     "eur": 35000,
+     "t": "35.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "kreeg",
+     "how": "sentence",
+     "ctx": "Elk jaar kreeg het wetenschapscentrum 35.000 euro van de stad."
+    }
+   ]
+  },
+  {
    "id": "p.43pD1JkWO",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bekijk-dit-zijn-de-nieuwe-euro-bankbiljetten/",
    "title": "Bekijk: dit zijn de nieuwe eurobankbiljetten",
@@ -4949,6 +5257,66 @@
    "money": []
   },
   {
+   "id": "p.Ovk41xpeB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/van-politiegesprek-tot-fifa-toernooi-jongeren-zetten-zich-in-vo/",
+   "title": "Van politiegesprek tot FIFA-toernooi: jongeren zetten zich in voor een verbindend oudjaar",
+   "published": "2026-12-14T19:30:00+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 3000,
+     "t": "3.000"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    }
+   ],
+   "money": [
+    {
+     "eur": 3000,
+     "t": "3.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "subsidie",
+     "how": "sentence",
+     "ctx": "Jongeren tussen 12 en 26 jaar konden bij de VGC een subsidie van maximaal 3.000 euro aanvragen om zelf activiteiten te organiseren."
+    }
+   ]
+  },
+  {
    "id": "p.5waDMOyKN",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bestuurder-rijdt-in-voortuin-in-wemmel-en-vlucht-te-voet-weg/",
    "title": "Bestuurder rijdt in voortuin in Wemmel en vlucht te voet weg: politie zoekt hem",
@@ -5061,6 +5429,28 @@
      "ctx": "De stad wil de komende jaren in totaal bijna 564 miljoen euro besparen omdat er minder geld van Vlaanderen komt en door hogere kosten voor onder meer personeel en energie."
     }
    ]
+  },
+  {
+   "id": "p.7nXDnekJ3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/brandend-werfvoertuig-veroorzaakt-zware-rookontwikkeling-in-hoog/",
+   "title": "Brandend werfvoertuig veroorzaakt zware rookontwikkeling in hoogbouw in Brussel-Stad",
+   "published": "2026-12-14T20:10:33+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": -4,
+     "t": "-4"
+    },
+    {
+     "v": 18,
+     "t": "18.45"
+    },
+    {
+     "v": 45,
+     "t": "18.45"
+    }
+   ],
+   "money": []
   },
   {
    "id": "p.mRJWDO44e",

@@ -3411,6 +3411,42 @@
    "money": []
   },
   {
+   "id": "p.11p9W3XmW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/provinciebestuur-en-bedrijven-willen-waterkwaliteit-van-mandel-v/",
+   "title": "Voedingsbedrijf uit Westrozebeke leert andere bedrijven hoe ze hun afvalwater zuiveren",
+   "published": "2026-12-18T11:36:46+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 660000,
+     "t": "660.000"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    }
+   ],
+   "money": [
+    {
+     "eur": 660000,
+     "t": "660.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "sentence",
+     "ctx": "Het provinciebestuur van West-Vlaanderen investeert 660.000 euro in een project om de waterkwaliteit in de Mandelvallei te verbeteren."
+    }
+   ]
+  },
+  {
    "id": "p.oLqNBMLnx",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/parket-luik-onderzoek-kunstvervalsingen/",
    "title": "Tot 6.500 kunstwerken in beslag genomen in België: speurders onderzoeken grootschalige kunstfraude",
@@ -4683,6 +4719,60 @@
    ]
   },
   {
+   "id": "p.0YpjXomZL",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/chris-de-wispelaere-lievegem-stopt/",
+   "title": "Na 56 jaar politiek stopt Chris De Wispelaere, oud-burgemeester van Lovendegem en schepen in Lievegem",
+   "published": "2026-12-18T14:48:50+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 1947,
+     "t": "1947"
+    },
+    {
+     "v": 1971,
+     "t": "1971"
+    },
+    {
+     "v": 1995,
+     "t": "1995"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.DYM8vyJmN",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/lichaam-loods-wommelgem-brit-38/",
    "title": "Lichaam in loods in Wommelgem is van 38-jarige Brit: maakte wellicht ongelukkige val tijdens inbraakpoging",
@@ -5764,6 +5854,63 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.QAbVAq1R4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cc-belgica-dendermonde-renovatie-theaterzaal/",
+   "title": "Dendermonde renoveert toneeltoren en theaterzaal van cultuurcentrum Belgica",
+   "published": "2026-12-18T17:05:48+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 500000,
+     "t": "een half miljoen"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 7.5,
+     "t": "7,5"
+    },
+    {
+     "v": 1995,
+     "t": "1995"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 500000,
+     "t": "500.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 500000,
+     "t": "een half miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "subsidie",
+     "how": "sentence",
+     "ctx": "De stad krijgt voor de werken een half miljoen euro subsidie."
+    },
+    {
+     "eur": 1000000,
+     "t": "1 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "De werken die in aanmerking komen voor de subsidie van de Vlaamse overheid kosten samen ruim 1 miljoen euro."
+    }
+   ]
   },
   {
    "id": "p.11pV17p8a",

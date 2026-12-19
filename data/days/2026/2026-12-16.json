@@ -3350,6 +3350,24 @@
    "money": []
   },
   {
+   "id": "p.KK8La8VkG",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/sint-niklaas-extra-uitrit-parking-grote-markt/",
+   "title": "Extra uitrit voor parking Grote Markt in Sint-Niklaas moet centrum beter bereikbaar maken",
+   "published": "2026-12-16T11:44:13+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 42000,
+     "t": "42.000"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.mRJWpvEKE",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/stiefvader-veroordeelds-seksueel-misbruik-doofpot/",
    "title": "Man uit Dessel krijgt 7 jaar cel voor verkrachting van stiefdochters, moeder 2 jaar voor verzwijgen van misbruik",
@@ -4362,6 +4380,40 @@
    "money": []
   },
   {
+   "id": "p.mRJW9pRwQ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/roeselare-gratis-slaapzakken-daklozen-thuislozen-hygiene-matje/",
+   "title": "Organisatie in Roeselare deelt slaapzakken en thermisch ondergoed uit aan dak- en thuislozen: \"Te weinig opvangplekken\"",
+   "published": "2026-12-16T14:28:03+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 42,
+     "t": "42"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.lObKpjmZZ",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/eerlijke-vinder-portefeuille-meer-dan-1-100-euro-eigenaar-terugg/",
    "title": "Eerlijke vinder brengt portefeuille met 1.100 euro binnen bij Hasseltse politie, die eigenaar terugvindt",
@@ -5332,6 +5384,32 @@
      "ctx": "“We zoeken 20.000 euro voor het beeld van Todor Angelov en 15.000 euro voor dat van Raymond Foucart."
     }
    ]
+  },
+  {
+   "id": "p.8epdoDM7p",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/ramkraak-bij-juwelier-nys-in-winkelstraat-in-kortrijk-mislukt/",
+   "title": "Ramkraak op juwelier in Kortrijk mislukt: daders raken niet binnen",
+   "published": "2026-12-16T16:58:15+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    }
+   ],
+   "money": []
   },
   {
    "id": "p.ew4vBMJ8N",

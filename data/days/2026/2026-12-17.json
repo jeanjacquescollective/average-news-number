@@ -2797,6 +2797,46 @@
    "money": []
   },
   {
+   "id": "p.lObKJMeDk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/gas-boete-openbaar-dronkenschap-menen-gas/",
+   "title": "Te veel gedronken in Menen? Dan riskeer je GAS-boete tot 500 euro",
+   "published": "2026-12-17T11:46:21+01:00",
+   "first_seen": "2026-12-19T03:38:05+01:00",
+   "numbers": [
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 8930,
+     "t": "8930"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    }
+   ],
+   "money": [
+    {
+     "eur": 500,
+     "t": "500 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "boete",
+     "how": "sentence",
+     "ctx": "Dan riskeer je GAS-boete tot 500 euro"
+    }
+   ]
+  },
+  {
    "id": "p.kQO5bbm0B",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wortelverbranding-op-einde-van-ninoofs-carnaval-voortaan-door-de/",
    "title": "Wortelverbranding op einde van Ninoofs carnaval voortaan door de stad georganiseerd",
