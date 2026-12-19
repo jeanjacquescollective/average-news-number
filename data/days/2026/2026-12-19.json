@@ -433,6 +433,78 @@
     }
    ],
    "money": []
+  },
+  {
+   "title": "De ene cyberaanval na de andere: AI heeft in sneltempo de spelregels veranderd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/niemand-is-voorbereid-op-de-tsunami-aan-cyberaanvallen/",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nog één keer Bazart met haar dochter: terminaal zieke Heidi (57) beleeft bijzondere wens dankzij wensambulance",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/warmste-week-wensambulance-laatste-wens-bazart-optreden/",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Man (36) overleden na steekpartij in Antwerpse Seefhoek",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/steekincident-antwerpen-seefhoek/",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [
+    {
+     "v": 36,
+     "t": "36"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Lukas Dhont ontmoet punkicoon Patti Smith, die vol lof is voor 'Coward': \"Ik was eventjes helemaal flabbergasted\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/lovend-woorden-van-patti-smith-voor-coward-van-lukas-dhont/",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Bazart maakt Mechelen een paar graden warmer met optreden vol meezingers: \"Die jongens zijn eigenlijk een beetje familie\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/bazart-maakt-mechelen-een-paar-graden-warmer-met-optreden-vol-me~1797415299572/",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Ruim 660 arrestaties bij nieuw protest in Frankrijk, 73.000 betogers geteld",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/ruim-660-arrestaties-bij-nieuw-protest-in-frankrijk-73000-beto~1780566651393/",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [
+    {
+     "v": 660,
+     "t": "660"
+    },
+    {
+     "v": 73000,
+     "t": "73.000"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Vrouw gevonden in vuilniswagen in Sanary-sur-Mer is vermiste Belgische uit Charleroi: DNA bevestigt identiteit",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/levenloos-lichaam-in-vuilniswagen-vermiste-vrouw-charleroi/",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
  "articles": [
@@ -3658,6 +3730,126 @@
     {
      "v": 1,
      "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.kQOJ3b839",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/lovend-woorden-van-patti-smith-voor-coward-van-lukas-dhont/",
+   "title": "Lukas Dhont ontmoet punkicoon Patti Smith, die vol lof is voor 'Coward': \"Ik was eventjes helemaal flabbergasted\"",
+   "published": "2026-12-19T20:00:54+01:00",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1600000,
+     "t": "1,6 miljoen"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.OvkNNBddp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/steekincident-antwerpen-seefhoek/",
+   "title": "Man (36) overleden na steekpartij in Antwerpse Seefhoek",
+   "published": "2026-12-19T20:44:02+01:00",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 18,
+     "t": "18.30"
+    },
+    {
+     "v": 30,
+     "t": "18.30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.93pllqX6N",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/levenloos-lichaam-in-vuilniswagen-vermiste-vrouw-charleroi/",
+   "title": "Vrouw gevonden in vuilniswagen in Sanary-sur-Mer is vermiste Belgische uit Charleroi: DNA bevestigt identiteit",
+   "published": "2026-12-19T21:15:40+01:00",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 39,
+     "t": "39"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.aDeL835Ma",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/warmste-week-wensambulance-laatste-wens-bazart-optreden/",
+   "title": "Nog één keer Bazart met haar dochter: terminaal zieke Heidi (57) beleeft bijzondere wens dankzij wensambulance",
+   "published": "2026-12-19T22:55:52+01:00",
+   "first_seen": "2026-12-19T22:58:28+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 57,
+     "t": "57"
     }
    ],
    "money": []
