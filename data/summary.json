@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-19T09:41:14+01:00",
+ "updated_at": "2026-12-19T15:43:40+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 104,
-    "numbers": 1212,
-    "mean": 95127160.5982,
-    "median": 23.5,
+    "count": 105,
+    "numbers": 1218,
+    "mean": 94658555.9409,
+    "median": 24.0,
     "min": {
      "v": 0,
      "t": "12.00",
@@ -3231,10 +3231,10 @@
   {
    "date": "2026-12-19",
    "headlines": {
-    "count": 17,
-    "numbers": 11,
-    "mean": 32061.7273,
-    "median": 35,
+    "count": 31,
+    "numbers": 21,
+    "mean": 16914.619,
+    "median": 20,
     "min": {
      "v": 1,
      "t": "1",
@@ -3249,10 +3249,10 @@
     }
    },
    "articles": {
-    "count": 12,
-    "numbers": 369,
-    "mean": 469720.6558,
-    "median": 24,
+    "count": 37,
+    "numbers": 525,
+    "mean": 991962.259,
+    "median": 23,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3260,10 +3260,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/huisarresten-oudjaar-antwerpen-veel-meer-dan-vorig-jaar/"
     },
     "max": {
-     "v": 120000000,
-     "t": "120 miljoen",
-     "title": "Verkiezingen in het voorjaar? Onverwachte extra kosten voor lokale besturen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/verkiezingen-lokale-besturen-meerkost-budget-gent-organisatie-st/"
+     "v": 139400000,
+     "t": "139,4 miljoen",
+     "title": "Van Haren tot Bergen: 2 ontsnappingen in één maand zijn \"symptomatisch voor de staat van onze gevangenissen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/3-ontsnappingen-uit-gevangenissen-op-een-maand-tijd/"
     }
    },
    "money": {
