@@ -54,6 +54,135 @@
     }
    ],
    "money": []
+  },
+  {
+   "title": "\"Kans op een doorstart van regering wordt kleiner met de dag\", zegt kabinetschef van MR-voorzitter Bouchez",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/kans-op-een-doorstart-van-regering-wordt-kleiner-met-de-dag-z~1796023339820/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Verkiezingen in het voorjaar? Onverwachte extra kosten voor lokale besturen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/verkiezingen-lokale-besturen-meerkost-budget-gent-organisatie-st/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Na topless feestje in Atomium, liet Hannelien haar borsten preventief verwijderen door kankerrisico: \"Blijf mijn lichaam dankbaar\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/droomfabriek-genetisch-verhoogde-kans-op-borstkanker/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Peter Van de Veire en Tomas De Soete eren overleden collega Christophe Lambrecht 20 jaar na eerste glazen huis",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/peter-van-de-veire-en-tomas-de-soete-eren-overleden-collega-chri~1797415299572/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Maatregelen gaan te ver\": advocaat Liga voor Mensenrechten reageert op huisarresten in Antwerpen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/huisarresten-antwerpen-oudjaar-van-doesburg-advocaat-liga-mensen/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "75 Antwerpse jongeren krijgen huisarrest tijdens oudejaarsnacht: \"Grootste deel heeft zich vorig jaar echt misdragen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/huisarresten-oudjaar-antwerpen-veel-meer-dan-vorig-jaar/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 75,
+     "t": "75"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Terugkeren zie ik nu niet zitten, mijn schoonvader wel\": hoe brand op Linkeroever Walter Callebaut en Bob Cools uit elkaar trok",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/bewoners-bob-cools-walter-callebaut-half-jaar-na-brand-linkeroev/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nederland wil achterstallig onderhoud F-16's overnemen van België",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/nederland-wil-achterstallig-onderhoud-f-16-s-overnemen-van-belgi/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Elitesoldaat schuldig aan fraude: bijna 350.000 euro verdiend met voorkennis over arrestatie Maduro",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/amerikaanse-militair-schuldig-aan-fraude-na-gokken-met-voorkenni/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 350000,
+     "t": "350.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 350000,
+     "t": "350.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "verdiend",
+     "how": "sentence",
+     "ctx": "Elitesoldaat schuldig aan fraude: bijna 350.000 euro verdiend met voorkennis over arrestatie Maduro"
+    }
+   ]
+  },
+  {
+   "title": "Ruim 35 jaar cel: Luigi Mangione kent zijn (eerste) straf voor moord op CEO UnitedHealthcare",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/luigi-mangione-strafmaat/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 35,
+     "t": "35"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Van Kanal tot Chagall, dit zijn 40 expo's om te bezoeken deze kerstvakantie",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/kerstvakantie-waarnaartoe-expotips-expo-tentoonstelling/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 40,
+     "t": "40"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Sinds 1 oktober hebben dienstencheques een beperkte geldigheid: wat als je nog cheques over hebt?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/nieuwe-regels-rond-dienstencheques-wat-verandert-er-precies-g/",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -83,6 +212,1648 @@
     {
      "v": 2019,
      "t": "2019"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqOja1GPG",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/droomfabriek-genetisch-verhoogde-kans-op-borstkanker/",
+   "title": "Na topless feestje in Atomium, liet Hannelien haar borsten preventief verwijderen door kankerrisico: \"Blijf mijn lichaam dankbaar\"",
+   "published": "2026-12-19T05:53:00+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 19,
+     "t": "19.55"
+    },
+    {
+     "v": 55,
+     "t": "19.55"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.mRJBn6oVk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/huisarresten-oudjaar-antwerpen-veel-meer-dan-vorig-jaar/",
+   "title": "75 Antwerpse jongeren krijgen huisarrest tijdens oudejaarsnacht: \"Grootste deel heeft zich vorig jaar echt misdragen\"",
+   "published": "2026-12-19T05:54:00+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 18,
+     "t": "18.00"
+    },
+    {
+     "v": 0,
+     "t": "18.00"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 8,
+     "t": "08.00"
+    },
+    {
+     "v": 0,
+     "t": "08.00"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 51,
+     "t": "51"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 62,
+     "t": "62"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Yb5GAqvDx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/kerstvakantie-waarnaartoe-expotips-expo-tentoonstelling/",
+   "title": "Van Kanal tot Chagall, dit zijn 40 expo's om te bezoeken deze kerstvakantie",
+   "published": "2026-12-19T05:57:00+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 40000,
+     "t": "40.000"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 350,
+     "t": "350"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 450,
+     "t": "450"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 1946,
+     "t": "1946"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 49000000,
+     "t": "49 miljoen"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1892,
+     "t": "1892"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 260,
+     "t": "260"
+    },
+    {
+     "v": 30000,
+     "t": "30.000"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 1548,
+     "t": "1548"
+    },
+    {
+     "v": 33,
+     "t": "33"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1933,
+     "t": "1933"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 1998,
+     "t": "1998"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 43,
+     "t": "43"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 1965,
+     "t": "1965"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 450,
+     "t": "450"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 1883,
+     "t": "1883"
+    },
+    {
+     "v": 1953,
+     "t": "1953"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1995,
+     "t": "1995"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 29,
+     "t": "29"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 6,
+     "t": "Zes"
+    },
+    {
+     "v": 1986,
+     "t": "1986"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 1898,
+     "t": "1898"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 4.5,
+     "t": "4,5"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 1963,
+     "t": "1963"
+    },
+    {
+     "v": 1968,
+     "t": "1968"
+    },
+    {
+     "v": 600,
+     "t": "600"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 78,
+     "t": "78"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2008,
+     "t": "2008"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    }
+   ],
+   "money": [
+    {
+     "eur": 49000000,
+     "t": "49 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "budget",
+     "how": "sentence",
+     "ctx": "Na 15 jaar en met een budget van 49 miljoen euro is de restauratie van Abdij van Park in Leuven eindelijk afgerond."
+    }
+   ]
+  },
+  {
+   "id": "p.vLlnoVRyB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/nieuwe-regels-rond-dienstencheques-wat-verandert-er-precies-g/",
+   "title": "Sinds 1 oktober hebben dienstencheques een beperkte geldigheid: wat als je nog cheques over hebt?",
+   "published": "2026-12-19T06:00:00+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 175,
+     "t": "175"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 125,
+     "t": "125"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1700,
+     "t": "1700"
+    }
+   ],
+   "money": [
+    {
+     "eur": 12,
+     "t": "12 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "terugbetaald",
+     "how": "article",
+     "ctx": "\"Vanaf 1 januari 2027 zal je 12 euro betalen voor de eerste 175 dienstencheques die je koopt en 13 euro voor de volgende 125 dienstencheques\", zegt Van Beveren."
+    },
+    {
+     "eur": 30,
+     "t": "30 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "terugbetaald",
+     "how": "article",
+     "ctx": "\"Het zal ook mogelijk zijn om over de limiet van 300 dienstencheques te gaan, maar dan zal je als consument een marktconforme prijs betalen en die zou wel eens richting 30 euro per dienstencheque kunnen gaan."
+    }
+   ]
+  },
+  {
+   "id": "p.LNWd13D9M",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/bewoners-bob-cools-walter-callebaut-half-jaar-na-brand-linkeroev/",
+   "title": "\"Terugkeren zie ik nu niet zitten, mijn schoonvader wel\": hoe brand op Linkeroever Walter Callebaut en Bob Cools uit elkaar trok",
+   "published": "2026-12-19T06:04:00+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 92,
+     "t": "92"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 4000,
+     "t": "4.000"
+    },
+    {
+     "v": 38,
+     "t": "38"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 92,
+     "t": "92"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 760,
+     "t": "760"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 92,
+     "t": "92"
+    },
+    {
+     "v": 4000,
+     "t": "4.000"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 1.5,
+     "t": "anderhalf"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 760,
+     "t": "760"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 92,
+     "t": "92"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLR8D3o3e",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/amerikaanse-militair-schuldig-aan-fraude-na-gokken-met-voorkenni/",
+   "title": "Elitesoldaat schuldig aan fraude: bijna 350.000 euro verdiend met voorkennis over arrestatie Maduro",
+   "published": "2026-12-19T07:38:15+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 350000,
+     "t": "350.000"
+    },
+    {
+     "v": 350000,
+     "t": "350.000"
+    },
+    {
+     "v": 38,
+     "t": "38"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 31000,
+     "t": "31.000"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    }
+   ],
+   "money": [
+    {
+     "eur": 350000,
+     "t": "350.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "verdiend",
+     "how": "sentence",
+     "ctx": "Elitesoldaat schuldig aan fraude: bijna 350.000 euro verdiend met voorkennis over arrestatie Maduro"
+    },
+    {
+     "eur": 31000,
+     "t": "31.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "fraude",
+     "how": "title",
+     "ctx": "Van Dyke had ongeveer 31.000 euro ingezet."
+    }
+   ]
+  },
+  {
+   "id": "p.OvkNPWj5B",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/verkiezingen-lokale-besturen-meerkost-budget-gent-organisatie-st/",
+   "title": "Verkiezingen in het voorjaar? Onverwachte extra kosten voor lokale besturen",
+   "published": "2026-12-19T08:00:00+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 12000,
+     "t": "12.000"
+    },
+    {
+     "v": 120000000,
+     "t": "120 miljoen"
+    },
+    {
+     "v": 270000,
+     "t": "270.000"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 7000,
+     "t": "7.000"
+    },
+    {
+     "v": 12000,
+     "t": "12.000"
+    },
+    {
+     "v": 40000,
+     "t": "40.000"
+    },
+    {
+     "v": 27000,
+     "t": "27.000"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1000000,
+     "t": "1 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "Voor een grote stad als Gent komt het neer op ongeveer 1 miljoen euro onverwachte kosten, voor een kleine gemeente als Lierde op 12.000 euro."
+    },
+    {
+     "eur": 12000,
+     "t": "12.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "Voor een grote stad als Gent komt het neer op ongeveer 1 miljoen euro onverwachte kosten, voor een kleine gemeente als Lierde op 12.000 euro."
+    },
+    {
+     "eur": 40000,
+     "t": "40.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "In Kluisbergen, Lierde en Sint-Laureins met telkens ongeveer 7.000 inwoners, schommelen de kosten tussen de 12.000 en de 40.000 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.LNWvdWYa4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/nederland-wil-achterstallig-onderhoud-f-16-s-overnemen-van-belgi/",
+   "title": "Nederland wil achterstallig onderhoud F-16's overnemen van België",
+   "published": "2026-12-19T08:34:35+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 43,
+     "t": "43"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pBM9KlD",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/halle-smoutebollen-politie-zennevallei-kermiskraam-traktatie/",
+   "title": "Bijzondere traktatie in Halle: politie krijgt 200 smoutebollen",
+   "published": "2026-12-19T09:15:41+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.JN4b5QXoa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/huisarresten-antwerpen-oudjaar-van-doesburg-advocaat-liga-mensen/",
+   "title": "\"Maatregelen gaan te ver\": advocaat Liga voor Mensenrechten reageert op huisarresten in Antwerpen",
+   "published": "2026-12-19T09:28:24+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 16,
+     "t": "16.30"
+    },
+    {
+     "v": 30,
+     "t": "16.30"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.11pV0nwJe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/n31-tussen-zeebrugge-en-lissewege-wordt-vernieuwd-vijftal-huize/",
+   "title": "Huis van André moet weg voor vernieuwde N31 tussen Zeebrugge en Lissewege: \"Het is een schande\"",
+   "published": "2026-12-19T09:35:51+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2,
+     "t": "2"
     }
    ],
    "money": []

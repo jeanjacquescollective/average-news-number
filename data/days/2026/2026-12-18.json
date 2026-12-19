@@ -2155,6 +2155,310 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/peter-van-de-veire-en-tomas-de-soete-eren-overleden-collega-chri~1797415299572/",
+   "title": "LIVE Peter Van de Veire en Tomas De Soete eren overleden collega Christophe Lambrecht 20 jaar na eerste glazen huis",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-19T09:41:14+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2800,
+     "t": "2.800"
+    },
+    {
+     "v": 2800,
+     "t": "2.800"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2006,
+     "t": "2006"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 3200,
+     "t": "3.200"
+    },
+    {
+     "v": 3200,
+     "t": "3.200"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 539,
+     "t": "539"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 931.8,
+     "t": "931,80"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2800,
+     "t": "2.800 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "verdient",
+     "how": "article",
+     "ctx": "Kalender (in outfit) van brandweerzone Rivierenland levert 2.800 euro op"
+    },
+    {
+     "eur": 200,
+     "t": "200 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "verdient",
+     "how": "article",
+     "ctx": "Vincent is dan ook trots dat hij 200 euro mag overhandigen."
+    },
+    {
+     "eur": 3200,
+     "t": "3.200 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "verdient",
+     "how": "article",
+     "ctx": "De buren op bezoek: Kangoeroes Basket Mechelen zamelt al meer dan 3.200 euro in"
+    },
+    {
+     "eur": 539,
+     "t": "539 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "opgehaald",
+     "how": "sentence",
+     "ctx": "\"Het was een superleuk feestje, waarmee we 539 euro hebben opgehaald."
+    },
+    {
+     "eur": 931.8,
+     "t": "931,80 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "verdient",
+     "how": "article",
+     "ctx": "Dat leverde 931,80 euro op."
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",

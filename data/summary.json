@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-19T03:38:05+01:00",
+ "updated_at": "2026-12-19T09:41:14+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 122,
-    "numbers": 1370,
-    "mean": 185438805.4589,
+    "count": 123,
+    "numbers": 1378,
+    "mean": 184362242.1058,
     "median": 15.0,
     "min": {
      "v": -6,
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 103,
-    "numbers": 1150,
-    "mean": 100255736.1184,
-    "median": 25.0,
+    "count": 104,
+    "numbers": 1212,
+    "mean": 95127160.5982,
+    "median": 23.5,
     "min": {
      "v": 0,
      "t": "12.00",
@@ -3231,47 +3231,53 @@
   {
    "date": "2026-12-19",
    "headlines": {
-    "count": 5,
-    "numbers": 4,
-    "mean": 623.0,
-    "median": 230.0,
+    "count": 17,
+    "numbers": 11,
+    "mean": 32061.7273,
+    "median": 35,
     "min": {
-     "v": 5,
-     "t": "Vijf",
-     "title": "Vijf gevallen van mpox vastgesteld in Duitsland, \"waarschijnlijk via heteroseksueel contact\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/mpox-duitsland/"
+     "v": 1,
+     "t": "1",
+     "title": "Sinds 1 oktober hebben dienstencheques een beperkte geldigheid: wat als je nog cheques over hebt?",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/nieuwe-regels-rond-dienstencheques-wat-verandert-er-precies-g/"
     },
     "max": {
-     "v": 2027,
-     "t": "2027",
-     "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/trump-kim-jong-un-nieuwe-ontmoeting/"
+     "v": 350000,
+     "t": "350.000",
+     "title": "Elitesoldaat schuldig aan fraude: bijna 350.000 euro verdiend met voorkennis over arrestatie Maduro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/amerikaanse-militair-schuldig-aan-fraude-na-gokken-met-voorkenni/"
     }
    },
    "articles": {
-    "count": 1,
-    "numbers": 5,
-    "mean": 1620.0,
-    "median": 2025,
+    "count": 12,
+    "numbers": 369,
+    "mean": 469720.6558,
+    "median": 24,
     "min": {
-     "v": 2,
-     "t": "twee",
-     "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/trump-kim-jong-un-nieuwe-ontmoeting/"
+     "v": 0,
+     "t": "18.00",
+     "title": "75 Antwerpse jongeren krijgen huisarrest tijdens oudejaarsnacht: \"Grootste deel heeft zich vorig jaar echt misdragen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/huisarresten-oudjaar-antwerpen-veel-meer-dan-vorig-jaar/"
     },
     "max": {
-     "v": 2027,
-     "t": "2027",
-     "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/trump-kim-jong-un-nieuwe-ontmoeting/"
+     "v": 120000000,
+     "t": "120 miljoen",
+     "title": "Verkiezingen in het voorjaar? Onverwachte extra kosten voor lokale besturen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/verkiezingen-lokale-besturen-meerkost-budget-gent-organisatie-st/"
     }
    },
    "money": {
-    "count": 0,
+    "count": 1,
     "lost": 0,
-    "gained": 0,
+    "gained": 350000,
+    "biggest_gained": {
+     "eur": 350000,
+     "t": "350.000 euro",
+     "title": "Elitesoldaat schuldig aan fraude: bijna 350.000 euro verdiend met voorkennis over arrestatie Maduro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/amerikaanse-militair-schuldig-aan-fraude-na-gokken-met-voorkenni/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 350000
    }
   }
  ]
