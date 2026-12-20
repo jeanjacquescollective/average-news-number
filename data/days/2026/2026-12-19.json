@@ -3853,6 +3853,52 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.OvkNR77Le",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/betoging-israel-eisenkot-netanyahu/",
+   "title": "Duizenden Israëli's betogen tegen nieuwe regering-Eisenkot, Netanyahu roept op tot meer protest",
+   "published": "2026-12-19T23:26:27+01:00",
+   "first_seen": "2026-12-20T01:52:54+01:00",
+   "numbers": [
+    {
+     "v": 7000,
+     "t": "7.000"
+    },
+    {
+     "v": 8000,
+     "t": "8.000"
+    },
+    {
+     "v": 6,
+     "t": "Zes"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 54,
+     "t": "54"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
   }
  ]
 }

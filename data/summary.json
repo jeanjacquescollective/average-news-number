@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-19T22:58:28+01:00",
+ "updated_at": "2026-12-20T01:52:54+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3249,10 +3249,10 @@
     }
    },
    "articles": {
-    "count": 58,
-    "numbers": 632,
-    "mean": 829182.4383,
-    "median": 23.0,
+    "count": 59,
+    "numbers": 641,
+    "mean": 817564.0515,
+    "median": 23,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3278,6 +3278,38 @@
     },
     "neutral": 0,
     "net": 350000
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "headlines": {
+    "count": 3,
+    "numbers": 2,
+    "mean": 29.0,
+    "median": 29.0,
+    "min": {
+     "v": 1,
+     "t": "één",
+     "title": "Nog één keer Bazart met haar dochter: terminaal zieke Heidi (57) beleeft bijzondere wens",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/warmste-week-wensambulance-laatste-wens-bazart-optreden/"
+    },
+    "max": {
+     "v": 57,
+     "t": "57",
+     "title": "Nog één keer Bazart met haar dochter: terminaal zieke Heidi (57) beleeft bijzondere wens",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/warmste-week-wensambulance-laatste-wens-bazart-optreden/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
