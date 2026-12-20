@@ -351,6 +351,84 @@
    "first_seen": "2026-12-20T18:10:27+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Ook cyberaanval bij Carrefour: mogelijk persoonsgegevens van klanten gestolen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/cyberaanval-carrefour/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Belle Perez staat jaar na overlijden echtgenoot opnieuw op podium: \"Meer dan ooit beseft dat ik muziek nodig heb\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/belle-perez-staat-jaar-na-overlijden-echtgenoot-opnieuw-op-podiu~1797415299572/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Minister Prévot vraagt onderzoek naar filmpje van pro-Palestijnse activisten op Brusselse kerstmarkt: \"Kunnen we niet tolereren\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/maxime-prevot-onderzoek-oproepen-intifada-brussel-kerstmarkt/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "'Avengers: Doomsday' breekt bioscooprecords, ondanks slechte recensies",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/avengers-bioscooprecord-noord-amerika/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Na het circus, nu de ijsbaan: Camille kondigt 'Camille on ice' aan in AFAS Dome",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/camille-on-ice-afas-dome/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Bpost-woordvoerder: \"Ondanks cyberaanval wordt 75 procent van pakjes normaal verwerkt\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/bpostwoordvoerder-ondanks-cyberaanval-wordt-75-procent-van-pa~1797748508936/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 75,
+     "t": "75"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Vijf doden bij Russische aanvallen op Zaporizja",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/vijf-doden-bij-russische-aanvallen-op-zaporizja~1793644191149/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "Vijf"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Cyberaanval bij Eurostar: namen, e-mailadressen en reisdata van passagiers mogelijk buitgemaakt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/cybaraanval-eurostar-persoonsgegevens-mogelijk-gestolen/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Twee doden en verschillende gewonden na schietpartij bij grote betoging van Hezbollah-aanhangers in Beiroet",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/75-000-hezbollah-leden-betogen-beiroet/",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -755,6 +833,44 @@
    "published": "2026-12-20T08:31:23+01:00",
    "first_seen": "2026-12-20T18:10:27+01:00",
    "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/bpostwoordvoerder-ondanks-cyberaanval-wordt-75-procent-van-pa~1797748508936/",
+   "title": "LIVE Bpost-woordvoerder: \"Ondanks cyberaanval wordt 75 procent van pakjes normaal verwerkt\"",
+   "published": "2026-12-20T08:31:23+01:00",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 500000,
+     "t": "een half miljoen"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
     {
      "v": 20,
      "t": "20"
@@ -2204,6 +2320,389 @@
      "t": "17"
     }
    ],
+   "money": []
+  },
+  {
+   "id": "p.Wkj0ERymW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/dulle-griet-suske-en-wiske-vandersteenplein-antwerpen-mayer-van/",
+   "title": "Jonge tekenaars brengen eerbetoon aan 'De Dulle Griet' van Suske en Wiske voor 60-jarig jubileum",
+   "published": "2026-12-20T18:28:26+01:00",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2060,
+     "t": "2060"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.qENBoX3vK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/achterstand-betaling-parkeerrettributies-sint-truiden-bijna-inge/",
+   "title": "Achterstand parkeerretributies Sint-Truiden bijna ingehaald: \"6.000 oude retributies betaald\"",
+   "published": "2026-12-20T19:12:07+01:00",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 1.5,
+     "t": "anderhalf"
+    },
+    {
+     "v": 1.5,
+     "t": "Anderhalf"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 3221,
+     "t": "3.221"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 7068,
+     "t": "7.068"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 1.5,
+     "t": "anderhalf"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 18326,
+     "t": "18.326"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8ep14Pm7G",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/camille-on-ice-afas-dome/",
+   "title": "Na het circus, nu de ijsbaan: Camille kondigt 'Camille on ice' aan in AFAS Dome",
+   "published": "2026-12-20T19:34:56+01:00",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 43,
+     "t": "43"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 62500,
+     "t": "62.500"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 56600,
+     "t": "56.600"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 16,
+     "t": "16.30"
+    },
+    {
+     "v": 30,
+     "t": "16.30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.DYMk7YG3w",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/avengers-bioscooprecord-noord-amerika/",
+   "title": "'Avengers: Doomsday' breekt bioscooprecords, ondanks slechte recensies",
+   "published": "2026-12-20T19:39:11+01:00",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 365000000,
+     "t": "365 miljoen"
+    },
+    {
+     "v": 3,
+     "t": "Three"
+    },
+    {
+     "v": 360000000,
+     "t": "360 miljoen"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 357000000,
+     "t": "357 miljoen"
+    },
+    {
+     "v": 975000000,
+     "t": "975 miljoen"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 400000000,
+     "t": "400 miljoen"
+    },
+    {
+     "v": 3,
+     "t": "Three"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 78000000,
+     "t": "78 miljoen"
+    },
+    {
+     "v": 181000000,
+     "t": "181 miljoen"
+    },
+    {
+     "v": 3,
+     "t": "Three"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 3,
+     "t": "Three"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 465000000,
+     "t": "465 miljoen"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2019,
+     "t": "2019"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    }
+   ],
+   "money": [
+    {
+     "eur": 313900000,
+     "t": "365 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "opbrengst",
+     "how": "article",
+     "ctx": "De nieuwe Marvel-film bracht er 365 miljoen dollar op, ondanks slechte recensies."
+    },
+    {
+     "eur": 838500000,
+     "t": "975 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "opbrengst",
+     "how": "sentence",
+     "ctx": "Wereldwijd ligt de opbrengst van 'Doomsday' tijdens het eerste weekend op 975 miljoen dollar."
+    },
+    {
+     "eur": 344000000,
+     "t": "400 miljoen dollar",
+     "cur": "USD",
+     "dir": "lost",
+     "kw": "kostte",
+     "how": "sentence",
+     "ctx": "De productie kostte minstens 400 miljoen dollar."
+    },
+    {
+     "eur": 67080000,
+     "t": "78 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "opbrengst",
+     "how": "article",
+     "ctx": "De 3e en laatste film in de sciencefictionreeks van regisseur Denis Villeneuve bracht in de Verenigde Staten en Canada 78 miljoen dollar op."
+    },
+    {
+     "eur": 155660000,
+     "t": "181 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "opbrengst",
+     "how": "article",
+     "ctx": "Wereldwijd staat de teller op 181 miljoen dollar."
+    },
+    {
+     "eur": 399900000,
+     "t": "465 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "opbrengst",
+     "how": "article",
+     "ctx": "In de Verenigde Staten en Canada werden voor ongeveer 465 miljoen dollar aan tickets verkocht, een absoluut record."
+    },
+    {
+     "eur": 8600000000,
+     "t": "10 miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "opbrengst",
+     "how": "article",
+     "ctx": "De Amerikaanse bioscoopinkomsten liggen dit jaar ongeveer 20 procent hoger dan vorig jaar en zullen voor het eerst sinds 2019 de grens van 10 miljard dollar overschrijden."
+    }
+   ]
+  },
+  {
+   "id": "p.bDoWJBeLW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/maxime-prevot-onderzoek-oproepen-intifada-brussel-kerstmarkt/",
+   "title": "Minister Prévot vraagt onderzoek naar filmpje van pro-Palestijnse activisten op Brusselse kerstmarkt: \"Kunnen we niet tolereren\"",
+   "published": "2026-12-20T20:29:21+01:00",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.OvkK9k0JZ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/cyberaanval-carrefour/",
+   "title": "Ook cyberaanval bij Carrefour: mogelijk persoonsgegevens van klanten gestolen",
+   "published": "2026-12-20T20:54:38+01:00",
+   "first_seen": "2026-12-20T21:36:08+01:00",
+   "numbers": [],
    "money": []
   }
  ]

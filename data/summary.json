@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-20T18:10:27+01:00",
+ "updated_at": "2026-12-20T21:36:08+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 109,
-    "numbers": 1339,
-    "mean": 86104701.6821,
-    "median": 21,
+    "count": 110,
+    "numbers": 1358,
+    "mean": 84900239.0592,
+    "median": 21.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3283,10 +3283,10 @@
   {
    "date": "2026-12-20",
    "headlines": {
-    "count": 38,
-    "numbers": 18,
-    "mean": 4584.3889,
-    "median": 15.5,
+    "count": 47,
+    "numbers": 21,
+    "mean": 3933.381,
+    "median": 14,
     "min": {
      "v": 1,
      "t": "één",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 41,
-    "numbers": 342,
-    "mean": 11133546.5746,
-    "median": 15.5,
+    "count": 48,
+    "numbers": 414,
+    "mean": 41037101.3551,
+    "median": 18.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -3312,10 +3312,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/sint-laureins-droomfabriek-ballenbad-ballen-august-opruimen-verr/"
     },
     "max": {
-     "v": 3790000000,
-     "t": "3,79 miljard",
-     "title": "Iran verbiedt GTA VI vanwege geweld en naakt",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/iran-verbiedt-gta-vi-vanwege-geweld-en-naakt/"
+     "v": 10000000000,
+     "t": "10 miljard",
+     "title": "'Avengers: Doomsday' breekt bioscooprecords, ondanks slechte recensies",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/avengers-bioscooprecord-noord-amerika/"
     }
    },
    "money": {
