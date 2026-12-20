@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-20T01:52:54+01:00",
+ "updated_at": "2026-12-20T06:56:26+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3301,8 +3301,22 @@
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 5,
+    "numbers": 62,
+    "mean": 5344.9758,
+    "median": 12.5,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "'De Droomfabriek' veranderde huis van August (6) in enorm ballenbad: \"Van de living tot in de badkuip\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/sint-laureins-droomfabriek-ballenbad-ballen-august-opruimen-verr/"
+    },
+    "max": {
+     "v": 80000,
+     "t": "80.000",
+     "title": "'De Droomfabriek' veranderde huis van August (6) in enorm ballenbad: \"Van de living tot in de badkuip\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/sint-laureins-droomfabriek-ballenbad-ballen-august-opruimen-verr/"
+    }
    },
    "money": {
     "count": 0,
