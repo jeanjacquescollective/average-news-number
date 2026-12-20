@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-20T21:36:08+01:00",
+ "updated_at": "2026-12-21T00:51:25+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 110,
-    "numbers": 1358,
-    "mean": 84900239.0592,
-    "median": 21.0,
+    "count": 111,
+    "numbers": 1385,
+    "mean": 83245170.4392,
+    "median": 21,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 48,
-    "numbers": 414,
-    "mean": 41037101.3551,
-    "median": 18.0,
+    "count": 50,
+    "numbers": 421,
+    "mean": 40354774.5083,
+    "median": 18,
     "min": {
      "v": 1,
      "t": "1",
@@ -3317,6 +3317,38 @@
      "title": "'Avengers: Doomsday' breekt bioscooprecords, ondanks slechte recensies",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/avengers-bioscooprecord-noord-amerika/"
     }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "headlines": {
+    "count": 6,
+    "numbers": 1,
+    "mean": 2.0,
+    "median": 2,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "Verzamelkaarten van \"Belgische iconen\" en gesigneerde helmen: Average Rob organiseert 2 bijzondere acties",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/verzamelkaarten-van-belgische-iconen-en-gesigneerde-helmen-av~1797415299572/"
+    },
+    "max": {
+     "v": 2,
+     "t": "2",
+     "title": "Verzamelkaarten van \"Belgische iconen\" en gesigneerde helmen: Average Rob organiseert 2 bijzondere acties",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/verzamelkaarten-van-belgische-iconen-en-gesigneerde-helmen-av~1797415299572/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
    },
    "money": {
     "count": 0,

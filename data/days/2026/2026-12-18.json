@@ -3206,6 +3206,143 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/verzamelkaarten-van-belgische-iconen-en-gesigneerde-helmen-av~1797415299572/",
+   "title": "LIVE Verzamelkaarten van \"Belgische iconen\" en gesigneerde helmen: Average Rob organiseert 2 bijzondere acties",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-21T00:51:25+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 5000,
+     "t": "5.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 181,
+     "t": "181"
+    },
+    {
+     "v": 7000,
+     "t": "7.000"
+    },
+    {
+     "v": 112,
+     "t": "112"
+    },
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5000,
+     "t": "5.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "article",
+     "ctx": "Het duo heeft ook social runs georganiseerd en al hun acties samen hebben meer dan 5.000 euro opgeleverd voor De Warmste Week."
+    },
+    {
+     "eur": 20000,
+     "t": "20.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "article",
+     "ctx": "Maar de actie leverde ook veel geld op: 20.000 euro."
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",
