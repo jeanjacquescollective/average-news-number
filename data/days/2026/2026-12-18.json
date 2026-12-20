@@ -2763,6 +2763,302 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/leerkracht-katrijn-groeide-op-met-huiselijk-geweld-en-armoede-~1797415299572/",
+   "title": "LIVE Leerkracht Katrijn groeide op met huiselijk geweld en armoede: \"De warmte die ik miste, geef ik nu door\"",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-20T12:56:45+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 600,
+     "t": "600"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 1500,
+     "t": "1.500"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 8796.83,
+     "t": "8.796,83"
+    },
+    {
+     "v": 215,
+     "t": "215"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 140,
+     "t": "140"
+    },
+    {
+     "v": 215,
+     "t": "215"
+    },
+    {
+     "v": 10000,
+     "t": "10.000"
+    },
+    {
+     "v": 18,
+     "t": "18.00"
+    },
+    {
+     "v": 0,
+     "t": "18.00"
+    },
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 10000,
+     "t": "10.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 18,
+     "t": "18.00"
+    },
+    {
+     "v": 0,
+     "t": "18.00"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 2800,
+     "t": "2.800"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    }
+   ],
+   "money": [
+    {
+     "eur": 8796.83,
+     "t": "8.796,83 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waard",
+     "how": "article",
+     "ctx": "Dat leverde 8.796,83 euro op."
+    },
+    {
+     "eur": 215,
+     "t": "215 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waard",
+     "how": "article",
+     "ctx": "Klusjes bij de buren leveren 215 euro op"
+    },
+    {
+     "eur": 140,
+     "t": "140 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waard",
+     "how": "article",
+     "ctx": "Dat leverde al 140 euro op\", gaat Stef verder."
+    },
+    {
+     "eur": 2500,
+     "t": "2.500 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waard",
+     "how": "article",
+     "ctx": "\"Tel daar nog vrije giften en andere inkomsten bij en we zitten nu al aan 2.500 euro."
+    },
+    {
+     "eur": 2800,
+     "t": "2.800 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "waard",
+     "how": "article",
+     "ctx": "De torenestafette bracht uiteindelijk 2.800 euro op: een bedrag dat overeenkomt met de postcode van Mechelen."
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",
