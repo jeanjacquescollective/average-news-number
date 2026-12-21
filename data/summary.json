@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-21T12:58:51+01:00",
+ "updated_at": "2026-12-21T22:01:01+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 125,
-    "numbers": 1397,
-    "mean": 181854813.1709,
+    "count": 126,
+    "numbers": 1415,
+    "mean": 179541467.4111,
     "median": 15,
     "min": {
      "v": -6,
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 112,
-    "numbers": 1454,
-    "mean": 79294782.6,
-    "median": 20.0,
+    "count": 113,
+    "numbers": 1487,
+    "mean": 77535084.4562,
+    "median": 20,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3301,9 +3301,9 @@
     }
    },
    "articles": {
-    "count": 51,
-    "numbers": 432,
-    "mean": 39331852.6991,
+    "count": 52,
+    "numbers": 452,
+    "mean": 37602141.4336,
     "median": 18.0,
     "min": {
      "v": 1,
@@ -3329,10 +3329,10 @@
   {
    "date": "2026-12-21",
    "headlines": {
-    "count": 31,
-    "numbers": 14,
-    "mean": 173.4286,
-    "median": 15.0,
+    "count": 52,
+    "numbers": 25,
+    "mean": 794.08,
+    "median": 19,
     "min": {
      "v": 2,
      "t": "2",
@@ -3340,17 +3340,17 @@
      "url": "https://www.vrt.be/vrtnws/nl/liveblog/verzamelkaarten-van-belgische-iconen-en-gesigneerde-helmen-av~1797415299572/"
     },
     "max": {
-     "v": 2026,
-     "t": "2026",
-     "title": "Van mensen achter de maan tot een Belgische Nobelprijswinnaar: dit was het wetenschapsnieuws van 2026",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/dit-was-het-wetenschapsnieuws-van-2026/"
+     "v": 17000,
+     "t": "17.000",
+     "title": "17.000 mensen zakken af naar Mechelen voor Bart Peeters: \"Dit is het begin van een feestjaar\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/17000-mensen-zakken-af-naar-mechelen-voor-bart-peeters-dit-is~1797415299572/"
     }
    },
    "articles": {
-    "count": 36,
-    "numbers": 367,
-    "mean": 98286.2371,
-    "median": 19,
+    "count": 85,
+    "numbers": 892,
+    "mean": 63419930.5874,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -3358,10 +3358,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/frankie-valli-zanger-van-the-four-seasons-overleden/"
     },
     "max": {
-     "v": 30000000,
-     "t": "30 miljoen",
-     "title": "Hoe een klein festival toch een wereldster binnenhaalt: Dimitri Vegas komt naar Moen Feest in Moen bij Zwevegem",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/moen-feest-dimitri-vegas/"
+     "v": 45000000000,
+     "t": "45 miljard",
+     "title": "Senaat keurt 'Match Act' unaniem goed: VS wil meer zeggenschap over export van chipmachines",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/vs-nieuwe-exportregels-chipmachines-goedgekeurd-door-senaat/"
     }
    },
    "money": {

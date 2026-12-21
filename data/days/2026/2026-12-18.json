@@ -3684,6 +3684,158 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/17000-mensen-zakken-af-naar-mechelen-voor-bart-peeters-dit-is~1797415299572/",
+   "title": "LIVE 17.000 mensen zakken af naar Mechelen voor Bart Peeters: \"Dit is het begin van een feestjaar\"",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-21T22:01:01+01:00",
+   "numbers": [
+    {
+     "v": 17000,
+     "t": "17.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 17000,
+     "t": "17.000"
+    },
+    {
+     "v": 17000,
+     "t": "17.000"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 77,
+     "t": "77"
+    },
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 77,
+     "t": "77"
+    },
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 64,
+     "t": "64"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1000,
+     "t": "1.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "article",
+     "ctx": "Die actie leverde 1.000 euro op."
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",
