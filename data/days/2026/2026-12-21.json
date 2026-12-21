@@ -47,7 +47,190 @@
    "first_seen": "2026-12-21T00:51:25+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Taxisector wil weer bovengrondse locatie aan Gent-Sint-Pieters: \"Ratten vinden ons sneller dan toeristen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/gent-taxi-sint-pietersstation-standplaats-straattaxi-erkende-tax/",
+   "first_seen": "2026-12-21T05:12:24+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Van mensen achter de maan tot een Belgische Nobelprijswinnaar: dit was het wetenschapsnieuws van 2026",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/dit-was-het-wetenschapsnieuws-van-2026/",
+   "first_seen": "2026-12-21T05:12:24+01:00",
+   "numbers": [
+    {
+     "v": 2026,
+     "t": "2026"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Fan van romantische kerstfilms? Dan is 'Vitrine' echt iets voor jou",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vitrine-brengt-theater-naar-de-boekenwinkel/",
+   "first_seen": "2026-12-21T05:12:24+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
- "articles": []
+ "articles": [
+  {
+   "id": "p.DYM0xmeBX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/gent-taxi-sint-pietersstation-standplaats-straattaxi-erkende-tax/",
+   "title": "Taxisector wil weer bovengrondse locatie aan Gent-Sint-Pieters: \"Ratten vinden ons sneller dan toeristen\"",
+   "published": "2026-12-21T04:00:00+01:00",
+   "first_seen": "2026-12-21T05:12:24+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 3000000,
+     "t": "3 miljoen"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 77,
+     "t": "77"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2020,
+     "t": "2020"
+    }
+   ],
+   "money": [
+    {
+     "eur": 10,
+     "t": "10 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Intussen staan we hier uren te wachten voor een ritje van 10 euro, terwijl zij hogere prijzen vragen."
+    }
+   ]
+  },
+  {
+   "id": "p.ZWKQb50N3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/dit-was-het-wetenschapsnieuws-van-2026/",
+   "title": "Van mensen achter de maan tot een Belgische Nobelprijswinnaar: dit was het wetenschapsnieuws van 2026",
+   "published": "2026-12-21T04:59:23+01:00",
+   "first_seen": "2026-12-21T05:12:24+01:00",
+   "numbers": [
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.BlYDp5Xek",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vitrine-brengt-theater-naar-de-boekenwinkel/",
+   "title": "Fan van romantische kerstfilms? Dan is 'Vitrine' echt iets voor jou",
+   "published": "2026-12-21T05:05:31+01:00",
+   "first_seen": "2026-12-21T05:12:24+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": []
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-21T00:51:25+01:00",
+ "updated_at": "2026-12-21T05:12:24+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3329,10 +3329,10 @@
   {
    "date": "2026-12-21",
    "headlines": {
-    "count": 6,
-    "numbers": 1,
-    "mean": 2.0,
-    "median": 2,
+    "count": 9,
+    "numbers": 2,
+    "mean": 1014.0,
+    "median": 1014.0,
     "min": {
      "v": 2,
      "t": "2",
@@ -3340,15 +3340,29 @@
      "url": "https://www.vrt.be/vrtnws/nl/liveblog/verzamelkaarten-van-belgische-iconen-en-gesigneerde-helmen-av~1797415299572/"
     },
     "max": {
-     "v": 2,
-     "t": "2",
-     "title": "Verzamelkaarten van \"Belgische iconen\" en gesigneerde helmen: Average Rob organiseert 2 bijzondere acties",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/verzamelkaarten-van-belgische-iconen-en-gesigneerde-helmen-av~1797415299572/"
+     "v": 2026,
+     "t": "2026",
+     "title": "Van mensen achter de maan tot een Belgische Nobelprijswinnaar: dit was het wetenschapsnieuws van 2026",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/dit-was-het-wetenschapsnieuws-van-2026/"
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 3,
+    "numbers": 29,
+    "mean": 103947.5172,
+    "median": 10,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Van mensen achter de maan tot een Belgische Nobelprijswinnaar: dit was het wetenschapsnieuws van 2026",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/dit-was-het-wetenschapsnieuws-van-2026/"
+    },
+    "max": {
+     "v": 3000000,
+     "t": "3 miljoen",
+     "title": "Taxisector wil weer bovengrondse locatie aan Gent-Sint-Pieters: \"Ratten vinden ons sneller dan toeristen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/gent-taxi-sint-pietersstation-standplaats-straattaxi-erkende-tax/"
+    }
    },
    "money": {
     "count": 0,
