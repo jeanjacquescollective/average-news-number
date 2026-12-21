@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-21T05:12:24+01:00",
+ "updated_at": "2026-12-21T12:58:51+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 124,
-    "numbers": 1382,
-    "mean": 183828633.6424,
-    "median": 15.0,
+    "count": 125,
+    "numbers": 1397,
+    "mean": 181854813.1709,
+    "median": 15,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 111,
-    "numbers": 1385,
-    "mean": 83245170.4392,
-    "median": 21,
+    "count": 112,
+    "numbers": 1454,
+    "mean": 79294782.6,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 50,
-    "numbers": 421,
-    "mean": 40354774.5083,
-    "median": 18,
+    "count": 51,
+    "numbers": 432,
+    "mean": 39331852.6991,
+    "median": 18.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -3329,10 +3329,10 @@
   {
    "date": "2026-12-21",
    "headlines": {
-    "count": 9,
-    "numbers": 2,
-    "mean": 1014.0,
-    "median": 1014.0,
+    "count": 31,
+    "numbers": 14,
+    "mean": 173.4286,
+    "median": 15.0,
     "min": {
      "v": 2,
      "t": "2",
@@ -3347,21 +3347,21 @@
     }
    },
    "articles": {
-    "count": 3,
-    "numbers": 29,
-    "mean": 103947.5172,
-    "median": 10,
+    "count": 36,
+    "numbers": 367,
+    "mean": 98286.2371,
+    "median": 19,
     "min": {
-     "v": 1,
-     "t": "1",
-     "title": "Van mensen achter de maan tot een Belgische Nobelprijswinnaar: dit was het wetenschapsnieuws van 2026",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/dit-was-het-wetenschapsnieuws-van-2026/"
+     "v": 0,
+     "t": "0",
+     "title": "Van 'Big girls don't cry' tot 'Can't take my eyes off you': Frankie Valli, zanger van The Four Seasons, overleden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/frankie-valli-zanger-van-the-four-seasons-overleden/"
     },
     "max": {
-     "v": 3000000,
-     "t": "3 miljoen",
-     "title": "Taxisector wil weer bovengrondse locatie aan Gent-Sint-Pieters: \"Ratten vinden ons sneller dan toeristen\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/gent-taxi-sint-pietersstation-standplaats-straattaxi-erkende-tax/"
+     "v": 30000000,
+     "t": "30 miljoen",
+     "title": "Hoe een klein festival toch een wereldster binnenhaalt: Dimitri Vegas komt naar Moen Feest in Moen bij Zwevegem",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/moen-feest-dimitri-vegas/"
     }
    },
    "money": {

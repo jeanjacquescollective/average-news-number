@@ -883,6 +883,60 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/bpost-ziet-vooruitgang-na-cyberaanval-postkantoren-postpunten-~1797748508936/",
+   "title": "LIVE Bpost ziet vooruitgang na cyberaanval: postkantoren, postpunten en pakjespunten kunnen weer labels printen",
+   "published": "2026-12-20T08:31:23+01:00",
+   "first_seen": "2026-12-21T12:58:51+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 9,
+     "t": "9.10"
+    },
+    {
+     "v": 10,
+     "t": "9.10"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 30,
+     "t": "Dertig"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 500000,
+     "t": "500.000"
+    },
+    {
+     "v": 700000,
+     "t": "700.000"
+    },
+    {
+     "v": 800000,
+     "t": "800.000"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.ZWKMkXG3V",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/iran-verbiedt-gta-vi-vanwege-geweld-en-naakt/",
    "title": "Iran verbiedt GTA VI vanwege geweld en naakt",
