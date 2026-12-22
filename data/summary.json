@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-22T10:36:44+01:00",
+ "updated_at": "2026-12-22T18:15:17+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 126,
-    "numbers": 1415,
-    "mean": 179541467.4111,
+    "count": 127,
+    "numbers": 1437,
+    "mean": 176792752.139,
     "median": 15,
     "min": {
      "v": -6,
@@ -3197,9 +3197,9 @@
     }
    },
    "articles": {
-    "count": 114,
-    "numbers": 1549,
-    "mean": 74431744.7607,
+    "count": 115,
+    "numbers": 1587,
+    "mean": 72649607.8414,
     "median": 20,
     "min": {
      "v": 0,
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 52,
-    "numbers": 452,
-    "mean": 37602141.4336,
-    "median": 18.0,
+    "count": 53,
+    "numbers": 473,
+    "mean": 35938265.9979,
+    "median": 20,
     "min": {
      "v": 1,
      "t": "1",
@@ -3375,10 +3375,10 @@
   {
    "date": "2026-12-22",
    "headlines": {
-    "count": 17,
-    "numbers": 8,
-    "mean": 262.875,
-    "median": 14.0,
+    "count": 42,
+    "numbers": 18,
+    "mean": 44444700.8889,
+    "median": 16.5,
     "min": {
      "v": 1,
      "t": "1",
@@ -3386,17 +3386,17 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/vanaf-1-januari-geeft-apotheker-enkel-nog-voorgeschreven-aantal/"
     },
     "max": {
-     "v": 2026,
-     "t": "2026",
-     "title": "Voetbal tussen het puin, een walvis en een bijzondere ontmoeting: 2026 in 12 beelden",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/2026-in-12-beelden/"
+     "v": 800000000,
+     "t": "800 miljoen",
+     "title": "Uitzinnige taferelen in Aranda de Duero: stadje in Spanje wint meer dan 800 miljoen euro met El Gordo",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/aranda-de-duero-winnaar-el-gordo/"
     }
    },
    "articles": {
-    "count": 31,
-    "numbers": 302,
-    "mean": 68458.2179,
-    "median": 16.5,
+    "count": 82,
+    "numbers": 823,
+    "mean": 23593679.7161,
+    "median": 17,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3404,18 +3404,24 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/mechelen-huisarrest-oudejaarsnacht-jongeren-somers/"
     },
     "max": {
-     "v": 20000000,
-     "t": "20 miljoen",
-     "title": "Voetbal tussen het puin, een walvis en een bijzondere ontmoeting: 2026 in 12 beelden",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/2026-in-12-beelden/"
+     "v": 7000000000,
+     "t": "7 miljard",
+     "title": "Nieuwe Israëlische premier Eisenkot straks voor het eerst op bezoek bij Trump: Iran staat bovenaan de agenda",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/nieuwe-israelische-premier-gadi-eisenkot-brengt-bezoek-aan-trump/"
     }
    },
    "money": {
-    "count": 0,
+    "count": 1,
     "lost": 0,
-    "gained": 0,
+    "gained": 800000000,
+    "biggest_gained": {
+     "eur": 800000000,
+     "t": "800 miljoen euro",
+     "title": "Uitzinnige taferelen in Aranda de Duero: stadje in Spanje wint meer dan 800 miljoen euro met El Gordo",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/aranda-de-duero-winnaar-el-gordo/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 800000000
    }
   }
  ]

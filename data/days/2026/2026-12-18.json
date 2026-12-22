@@ -4131,6 +4131,232 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/lander-bouwt-aan-een-warme-thuis-in-een-gesloten-instelling-oo~1797415299572/",
+   "title": "LIVE Lander bouwt aan een warme thuis in een gesloten instelling: \"Ook al heb je iets misdaan, je kan nog veel bereiken\"",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-22T18:15:17+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 216,
+     "t": "216"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 541,
+     "t": "541"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1600,
+     "t": "1.600"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 216,
+     "t": "216"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 15525,
+     "t": "15.525"
+    },
+    {
+     "v": 15525,
+     "t": "15.525"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 45000,
+     "t": "45.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4200,
+     "t": "4.200"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 35000,
+     "t": "35.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 35000,
+     "t": "35.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 541,
+     "t": "541 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "Dat leverde 541 euro op."
+    },
+    {
+     "eur": 1600,
+     "t": "1.600 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "Samen goed voor 1.600 euro."
+    },
+    {
+     "eur": 15525,
+     "t": "15.525 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "KV Mechelen zamelt 15.525 euro in voor De Warmste Week: \"We zijn een heel warme ploeg\""
+    },
+    {
+     "eur": 45000,
+     "t": "45.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "Samen zamelden de medewerkers van Moore maar liefst 45.000 euro in voor De Warmste Week."
+    },
+    {
+     "eur": 4200,
+     "t": "4.200 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "Die actie leverde maar liefst 4.200 euro op."
+    },
+    {
+     "eur": 35000,
+     "t": "35.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "Boektopia zamelt 35.000 euro in voor De Warmste Week"
+    },
+    {
+     "eur": 10,
+     "t": "10 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "ingezameld",
+     "how": "article",
+     "ctx": "\"We hadden tafels vol boeken waaruit bezoekers voor 10 euro een exemplaar konden kiezen."
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",
