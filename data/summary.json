@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-22T18:15:17+01:00",
+ "updated_at": "2026-12-22T23:12:21+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 127,
-    "numbers": 1437,
-    "mean": 176792752.139,
-    "median": 15,
+    "count": 128,
+    "numbers": 1459,
+    "mean": 174126931.6386,
+    "median": 16,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 115,
-    "numbers": 1587,
-    "mean": 72649607.8414,
-    "median": 20,
+    "count": 116,
+    "numbers": 1611,
+    "mean": 71567308.9324,
+    "median": 19,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 53,
-    "numbers": 473,
-    "mean": 35938265.9979,
-    "median": 20,
+    "count": 54,
+    "numbers": 495,
+    "mean": 34347704.2586,
+    "median": 22,
     "min": {
      "v": 1,
      "t": "1",
@@ -3375,9 +3375,9 @@
   {
    "date": "2026-12-22",
    "headlines": {
-    "count": 42,
-    "numbers": 18,
-    "mean": 44444700.8889,
+    "count": 61,
+    "numbers": 24,
+    "mean": 33345819.3333,
     "median": 16.5,
     "min": {
      "v": 1,
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 82,
-    "numbers": 823,
-    "mean": 23593679.7161,
-    "median": 17,
+    "count": 101,
+    "numbers": 986,
+    "mean": 19693586.2233,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "18.00",
