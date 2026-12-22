@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-22T03:39:08+01:00",
+ "updated_at": "2026-12-22T10:36:44+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,9 +3197,9 @@
     }
    },
    "articles": {
-    "count": 113,
-    "numbers": 1487,
-    "mean": 77535084.4562,
+    "count": 114,
+    "numbers": 1549,
+    "mean": 74431744.7607,
     "median": 20,
     "min": {
      "v": 0,
@@ -3375,12 +3375,40 @@
   {
    "date": "2026-12-22",
    "headlines": {
-    "count": 1,
-    "numbers": 0
+    "count": 17,
+    "numbers": 8,
+    "mean": 262.875,
+    "median": 14.0,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Vanaf 1 januari krijg je alleen nog exact aantal pillen antibiotica mee: apothekers bang voor rompslomp",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/vanaf-1-januari-geeft-apotheker-enkel-nog-voorgeschreven-aantal/"
+    },
+    "max": {
+     "v": 2026,
+     "t": "2026",
+     "title": "Voetbal tussen het puin, een walvis en een bijzondere ontmoeting: 2026 in 12 beelden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/2026-in-12-beelden/"
+    }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 31,
+    "numbers": 302,
+    "mean": 68458.2179,
+    "median": 16.5,
+    "min": {
+     "v": 0,
+     "t": "18.00",
+     "title": "Acht Mechelse jongeren krijgen huisarrest op oudejaarsnacht: \"We houden de aanstokers van straat\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/mechelen-huisarrest-oudejaarsnacht-jongeren-somers/"
+    },
+    "max": {
+     "v": 20000000,
+     "t": "20 miljoen",
+     "title": "Voetbal tussen het puin, een walvis en een bijzondere ontmoeting: 2026 in 12 beelden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/2026-in-12-beelden/"
+    }
    },
    "money": {
     "count": 0,
