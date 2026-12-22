@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-21T22:01:01+01:00",
+ "updated_at": "2026-12-22T03:39:08+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3347,9 +3347,9 @@
     }
    },
    "articles": {
-    "count": 85,
-    "numbers": 892,
-    "mean": 63419930.5874,
+    "count": 86,
+    "numbers": 906,
+    "mean": 62439936.5033,
     "median": 20.0,
     "min": {
      "v": 0,
@@ -3363,6 +3363,24 @@
      "title": "Senaat keurt 'Match Act' unaniem goed: VS wil meer zeggenschap over export van chipmachines",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/vs-nieuwe-exportregels-chipmachines-goedgekeurd-door-senaat/"
     }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "headlines": {
+    "count": 1,
+    "numbers": 0
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
    },
    "money": {
     "count": 0,
