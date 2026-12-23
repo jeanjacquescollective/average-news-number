@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-22T23:12:21+01:00",
+ "updated_at": "2026-12-23T03:34:18+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 116,
-    "numbers": 1611,
-    "mean": 71567308.9324,
-    "median": 19,
+    "count": 117,
+    "numbers": 1646,
+    "mean": 70045549.5667,
+    "median": 19.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3422,6 +3422,38 @@
     },
     "neutral": 0,
     "net": 800000000
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "headlines": {
+    "count": 4,
+    "numbers": 0
+   },
+   "articles": {
+    "count": 2,
+    "numbers": 71,
+    "mean": 15514.693,
+    "median": 1972,
+    "min": {
+     "v": 2,
+     "t": "twee",
+     "title": "\"Ik heb gehoord dat hij best stoer is\": Trump ontmoet nieuwe Israëlische premier Eisenkot voor het eerst",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/ontmoeting-eisenkot-trump/"
+    },
+    "max": {
+     "v": 1000000,
+     "t": "Million",
+     "title": "Hollywood-icoon Clint Eastwood overleden",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/clint-eastwood/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
