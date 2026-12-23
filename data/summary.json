@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-23T17:35:50+01:00",
+ "updated_at": "2026-12-23T22:35:34+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,9 +3197,9 @@
     }
    },
    "articles": {
-    "count": 119,
-    "numbers": 1726,
-    "mean": 66799037.1773,
+    "count": 120,
+    "numbers": 1734,
+    "mean": 5295403205.9486,
     "median": 19.0,
     "min": {
      "v": 0,
@@ -3208,10 +3208,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/liveblog/leerkracht-katrijn-groeide-op-met-huiselijk-geweld-en-armoede-~1797415299572/"
     },
     "max": {
-     "v": 47000000000,
-     "t": "47 miljard",
-     "title": "Gouverneur Nationale Bank waarschuwt bevolking nu al voor valse verkiezingsbeloften: \"Het geld is op\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/nationale-bank-pierre-wunsch-begroting-verkiezingen/"
+     "v": 9066925000000,
+     "t": "9.066.925 miljoen",
+     "title": "LIVE Lost Frequencies mag feest afsluiten op laatste concertavond Warmste Week, volg het hier live",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/lost-frequencies-mag-feest-afsluiten-op-laatste-concertavond-war~1797415299572/"
     }
    },
    "money": {
@@ -3427,15 +3427,15 @@
   {
    "date": "2026-12-23",
    "headlines": {
-    "count": 45,
-    "numbers": 18,
-    "mean": 505557246.7778,
-    "median": 82.5,
+    "count": 62,
+    "numbers": 30,
+    "mean": 303634355.4,
+    "median": 32.0,
     "min": {
-     "v": 2,
-     "t": "2",
-     "title": "Spilindex overschreden: lonen overheidspersoneel en uitkeringen stijgen in maart met 2 procent",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/inflatie-in-december-nog-steeds-boven-de-5-procent-energie-blij/"
+     "v": 1,
+     "t": "1",
+     "title": "Nog maar 1 wolf over in Limburg: \"Ze heeft territorium duidelijk opgeëist\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/nog-maar-1-wolf-over-in-limburg-ze-heeft-het-territorium-duide/"
     },
     "max": {
      "v": 9100000000,
@@ -3445,10 +3445,10 @@
     }
    },
    "articles": {
-    "count": 75,
-    "numbers": 782,
-    "mean": 785626734.7246,
-    "median": 34.33,
+    "count": 97,
+    "numbers": 969,
+    "mean": 9991373698.0352,
+    "median": 30,
     "min": {
      "v": 0,
      "t": "0",
@@ -3456,14 +3456,14 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/anneleen-van-bossuyt-werkt-wachtlijst-voor-asielzoekers-weg/"
     },
     "max": {
-     "v": 573000000000,
-     "t": "573 miljard",
-     "title": "Hongarije ontvangt op valreep 'kerstgeschenk': miljarden euro's uit coronafonds die geblokkeerd waren zolang Orbán premier was",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/kerstcadeau-sleept-op-valreep-geld-uit-europees-coronaherstelfon/"
+     "v": 9066925000000,
+     "t": "9.066.925 miljoen",
+     "title": "Recordbedrag van ruim 9 miljoen euro voor Viva for Life, solidariteitsactie van RTBF",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/viva-for-life-recordbedrag/"
     }
    },
    "money": {
-    "count": 3,
+    "count": 4,
     "lost": 150,
     "biggest_lost": {
      "eur": 150,
@@ -3471,7 +3471,7 @@
      "title": "Man in Oostenrijk moet 150 euro boete betalen omdat wekker te luid staat",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/oostenrijker-moet-150-euro-boete-betalen-omdat-wekker-te-luid-st/"
     },
-    "gained": 9100022000,
+    "gained": 9109022000,
     "biggest_gained": {
      "eur": 9100000000,
      "t": "9,1 miljard euro",
@@ -3479,7 +3479,7 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/kerstcadeau-sleept-op-valreep-geld-uit-europees-coronaherstelfon/"
     },
     "neutral": 0,
-    "net": 9100021850
+    "net": 9109021850
    }
   }
  ]

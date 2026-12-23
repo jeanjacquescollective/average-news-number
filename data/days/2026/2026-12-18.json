@@ -5065,6 +5065,67 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/lost-frequencies-mag-feest-afsluiten-op-laatste-concertavond-war~1797415299572/",
+   "title": "LIVE Lost Frequencies mag feest afsluiten op laatste concertavond Warmste Week, volg het hier live",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-23T22:35:34+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 17000,
+     "t": "17.000"
+    },
+    {
+     "v": 9000000,
+     "t": "9 miljoen"
+    },
+    {
+     "v": 9066925000000,
+     "t": "9.066.925 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 9000000,
+     "t": "9 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "Lost",
+     "how": "title",
+     "ctx": "Recordbedrag van ruim 9 miljoen euro voor Viva for Life, solidariteitsactie van RTBF"
+    },
+    {
+     "eur": 9066925000000,
+     "t": "9.066.925 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "Lost",
+     "how": "title",
+     "ctx": "De jaarlijkse solidariteitsactie van de RTBF, Viva for Life, heeft dit jaar 9.066.925 miljoen euro opgeleverd, een nieuw record."
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",
