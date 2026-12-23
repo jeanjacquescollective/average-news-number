@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-23T03:34:18+01:00",
+ "updated_at": "2026-12-23T10:05:57+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 128,
-    "numbers": 1459,
-    "mean": 174126931.6386,
+    "count": 129,
+    "numbers": 1481,
+    "mean": 171540311.7473,
     "median": 16,
     "min": {
      "v": -6,
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 117,
-    "numbers": 1646,
-    "mean": 70045549.5667,
-    "median": 19.0,
+    "count": 118,
+    "numbers": 1699,
+    "mean": 67860516.5624,
+    "median": 19,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3427,25 +3427,39 @@
   {
    "date": "2026-12-23",
    "headlines": {
-    "count": 4,
-    "numbers": 0
-   },
-   "articles": {
-    "count": 2,
-    "numbers": 71,
-    "mean": 15514.693,
-    "median": 1972,
+    "count": 23,
+    "numbers": 9,
+    "mean": 891.7778,
+    "median": 96,
     "min": {
-     "v": 2,
-     "t": "twee",
-     "title": "\"Ik heb gehoord dat hij best stoer is\": Trump ontmoet nieuwe Israëlische premier Eisenkot voor het eerst",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/ontmoeting-eisenkot-trump/"
+     "v": 5,
+     "t": "5",
+     "title": "Ministerraad keurt 5 extra dagen geboorteverlof goed, op te nemen vanaf april 2027",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/ministerraad-keurt-5-extra-dagen-geboorteverlof-goed-op-te-neme/"
     },
     "max": {
-     "v": 1000000,
-     "t": "Million",
-     "title": "Hollywood-icoon Clint Eastwood overleden",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/clint-eastwood/"
+     "v": 3000,
+     "t": "3.000",
+     "title": "Slaapboom van 3.000 halsbandparkieten in Antwerpen is al te vinden op Google Maps",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/halsbandparkieten-in-antwerpen/"
+    }
+   },
+   "articles": {
+    "count": 19,
+    "numbers": 286,
+    "mean": 1845222.5437,
+    "median": 96.0,
+    "min": {
+     "v": 0,
+     "t": "0",
+     "title": "Anneleen Van Bossuyt werkt wachtlijst voor asielopvang weg, maar kritiek blijft: \"Mensen slapen nog altijd op straat\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/anneleen-van-bossuyt-werkt-wachtlijst-voor-asielzoekers-weg/"
+    },
+    "max": {
+     "v": 400000000,
+     "t": "400 miljoen",
+     "title": "PVDA en Groen niet te spreken over Chinese drones bij Antwerpse politie: \"Enorm gebrek aan transparantie\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/dronenetwerk-politie-antwerpen-oppositie/"
     }
    },
    "money": {
