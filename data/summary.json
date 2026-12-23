@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-23T10:05:57+01:00",
+ "updated_at": "2026-12-23T17:35:50+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 129,
-    "numbers": 1481,
-    "mean": 171540311.7473,
+    "count": 130,
+    "numbers": 1507,
+    "mean": 168580763.2719,
     "median": 16,
     "min": {
      "v": -6,
@@ -3197,10 +3197,10 @@
     }
    },
    "articles": {
-    "count": 118,
-    "numbers": 1699,
-    "mean": 67860516.5624,
-    "median": 19,
+    "count": 119,
+    "numbers": 1726,
+    "mean": 66799037.1773,
+    "median": 19.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3393,9 +3393,9 @@
     }
    },
    "articles": {
-    "count": 101,
-    "numbers": 986,
-    "mean": 19693586.2233,
+    "count": 102,
+    "numbers": 990,
+    "mean": 19614020.2799,
     "median": 20.0,
     "min": {
      "v": 0,
@@ -3427,28 +3427,28 @@
   {
    "date": "2026-12-23",
    "headlines": {
-    "count": 23,
-    "numbers": 9,
-    "mean": 891.7778,
-    "median": 96,
+    "count": 45,
+    "numbers": 18,
+    "mean": 505557246.7778,
+    "median": 82.5,
     "min": {
-     "v": 5,
-     "t": "5",
-     "title": "Ministerraad keurt 5 extra dagen geboorteverlof goed, op te nemen vanaf april 2027",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/ministerraad-keurt-5-extra-dagen-geboorteverlof-goed-op-te-neme/"
+     "v": 2,
+     "t": "2",
+     "title": "Spilindex overschreden: lonen overheidspersoneel en uitkeringen stijgen in maart met 2 procent",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/inflatie-in-december-nog-steeds-boven-de-5-procent-energie-blij/"
     },
     "max": {
-     "v": 3000,
-     "t": "3.000",
-     "title": "Slaapboom van 3.000 halsbandparkieten in Antwerpen is al te vinden op Google Maps",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/halsbandparkieten-in-antwerpen/"
+     "v": 9100000000,
+     "t": "9,1 miljard",
+     "title": "'Kerstgeschenk' voor Hongarije: 9,1 miljard euro coronageld dat geblokkeerd was onder Orbán",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/kerstcadeau-sleept-op-valreep-geld-uit-europees-coronaherstelfon/"
     }
    },
    "articles": {
-    "count": 19,
-    "numbers": 286,
-    "mean": 1845222.5437,
-    "median": 96.0,
+    "count": 75,
+    "numbers": 782,
+    "mean": 785626734.7246,
+    "median": 34.33,
     "min": {
      "v": 0,
      "t": "0",
@@ -3456,18 +3456,30 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/anneleen-van-bossuyt-werkt-wachtlijst-voor-asielzoekers-weg/"
     },
     "max": {
-     "v": 400000000,
-     "t": "400 miljoen",
-     "title": "PVDA en Groen niet te spreken over Chinese drones bij Antwerpse politie: \"Enorm gebrek aan transparantie\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/dronenetwerk-politie-antwerpen-oppositie/"
+     "v": 573000000000,
+     "t": "573 miljard",
+     "title": "Hongarije ontvangt op valreep 'kerstgeschenk': miljarden euro's uit coronafonds die geblokkeerd waren zolang Orbán premier was",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/kerstcadeau-sleept-op-valreep-geld-uit-europees-coronaherstelfon/"
     }
    },
    "money": {
-    "count": 0,
-    "lost": 0,
-    "gained": 0,
+    "count": 3,
+    "lost": 150,
+    "biggest_lost": {
+     "eur": 150,
+     "t": "150 euro",
+     "title": "Man in Oostenrijk moet 150 euro boete betalen omdat wekker te luid staat",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/oostenrijker-moet-150-euro-boete-betalen-omdat-wekker-te-luid-st/"
+    },
+    "gained": 9100022000,
+    "biggest_gained": {
+     "eur": 9100000000,
+     "t": "9,1 miljard euro",
+     "title": "'Kerstgeschenk' voor Hongarije: 9,1 miljard euro coronageld dat geblokkeerd was onder Orbán",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/kerstcadeau-sleept-op-valreep-geld-uit-europees-coronaherstelfon/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 9100021850
    }
   }
  ]
