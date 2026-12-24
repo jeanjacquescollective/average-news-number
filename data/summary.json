@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-23T22:35:34+01:00",
+ "updated_at": "2026-12-24T02:55:02+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,9 +3197,9 @@
     }
    },
    "articles": {
-    "count": 120,
-    "numbers": 1734,
-    "mean": 5295403205.9486,
+    "count": 121,
+    "numbers": 1746,
+    "mean": 5259008703.9977,
     "median": 19.0,
     "min": {
      "v": 0,
@@ -3480,6 +3480,38 @@
     },
     "neutral": 0,
     "net": 9109021850
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "headlines": {
+    "count": 2,
+    "numbers": 2,
+    "mean": 8503.0,
+    "median": 8503.0,
+    "min": {
+     "v": 6,
+     "t": "6",
+     "title": "Verenigde Staten en China verlengen 'staakt-het-vuren' in handelsoorlog met 6 maanden",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/verenigde-staten-en-china-verlengen-staakthetvuren-in-handel~1784863676942/"
+    },
+    "max": {
+     "v": 17000,
+     "t": "17.000",
+     "title": "Clouseau doet terrein Warmste Week opnieuw helemaal vollopen, 17.000 mensen zakken af naar Mechelen",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/clouseau-doet-terrein-warmste-week-opnieuw-helemaal-vollopen-17~1797415299572/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
