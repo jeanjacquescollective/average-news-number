@@ -5184,6 +5184,115 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/nicht-26-van-fien-en-kaat-krijgt-palliatieve-verzorging-stra~1797415299572/",
+   "title": "LIVE Nicht (26) van Fien en Kaat krijgt palliatieve verzorging: \"Straks kerstavond nog samen vieren\"",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-24T09:38:31+01:00",
+   "numbers": [
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1250,
+     "t": "1.250"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 1800,
+     "t": "1.800"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 17000,
+     "t": "17.000"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 57,
+     "t": "57"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": [
+    {
+     "eur": 1250,
+     "t": "1.250 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "title",
+     "ctx": "Alles samen bracht de actie 1.250 euro op."
+    },
+    {
+     "eur": 1800,
+     "t": "1.800 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "title",
+     "ctx": "De modeshow leverde meer dan 1.800 euro op."
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",

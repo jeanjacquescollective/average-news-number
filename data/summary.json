@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-24T02:55:02+01:00",
+ "updated_at": "2026-12-24T09:38:31+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,9 +3197,9 @@
     }
    },
    "articles": {
-    "count": 121,
-    "numbers": 1746,
-    "mean": 5259008703.9977,
+    "count": 122,
+    "numbers": 1766,
+    "mean": 5199450295.2208,
     "median": 19.0,
     "min": {
      "v": 0,
@@ -3249,10 +3249,10 @@
     }
    },
    "articles": {
-    "count": 59,
-    "numbers": 641,
-    "mean": 817564.0515,
-    "median": 23,
+    "count": 60,
+    "numbers": 652,
+    "mean": 803783.2485,
+    "median": 22.5,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 54,
-    "numbers": 495,
-    "mean": 34347704.2586,
-    "median": 22,
+    "count": 57,
+    "numbers": 510,
+    "mean": 33337478.8196,
+    "median": 22.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -3485,15 +3485,15 @@
   {
    "date": "2026-12-24",
    "headlines": {
-    "count": 2,
-    "numbers": 2,
-    "mean": 8503.0,
-    "median": 8503.0,
+    "count": 20,
+    "numbers": 14,
+    "mean": 1587.5714,
+    "median": 21.5,
     "min": {
-     "v": 6,
-     "t": "6",
-     "title": "Verenigde Staten en China verlengen 'staakt-het-vuren' in handelsoorlog met 6 maanden",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/verenigde-staten-en-china-verlengen-staakthetvuren-in-handel~1784863676942/"
+     "v": 1,
+     "t": "1",
+     "title": "Wim Lybaert heeft nog 1 grote wens: \"Enige wat ik nog wil in mijn leven? Kleinkinderen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wim-lybaert-kleinkinderen/"
     },
     "max": {
      "v": 17000,
@@ -3503,8 +3503,22 @@
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 24,
+    "numbers": 293,
+    "mean": 455591.0102,
+    "median": 14,
+    "min": {
+     "v": 1,
+     "t": "één",
+     "title": "\"Kerstbestand is een illusie\": VRT NWS sprak met Belgische soldaat in Zaporizja, waar zelfs de kerstboom niet veilig is",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/zaporizja-dreigt-in-tweeen-te-breken-door-russische-aanvallen/"
+    },
+    "max": {
+     "v": 65000000,
+     "t": "65 miljoen",
+     "title": "Nieuwe tramlijn in Brussel heeft vergunning beet: \"Vlotte verbinding tussen centrum en Noordstation\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/vergunning-binnen-voor-aanleg-tram-15-vlotte-verbinding-tussen/"
+    }
    },
    "money": {
     "count": 0,

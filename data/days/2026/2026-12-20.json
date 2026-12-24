@@ -2129,6 +2129,40 @@
    "money": []
   },
   {
+   "id": "p.qENBEp8Zb",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/ongeluk/",
+   "title": "Bestuurder (36) rijdt met wagen tegen gevel van nieuwe trainingsstudio in Izegem",
+   "published": "2026-12-20T14:24:13+01:00",
+   "first_seen": "2026-12-24T09:38:31+01:00",
+   "numbers": [
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.5walwwNed",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/75-000-hezbollah-leden-betogen-beiroet/",
    "title": "Eén dode en 4 gewonden na schietpartij bij grote betoging van Hezbollah-aanhangers in Beiroet",
@@ -2318,6 +2352,40 @@
     {
      "v": 1000000,
      "t": "een miljoen"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvVlGnWJ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/120-hondelen-wandelen-voor-dierenasiel-roeslare/",
+   "title": "Steunwandeling met 120 honden voor Dierenasiel Roeselare",
+   "published": "2026-12-20T15:31:50+01:00",
+   "first_seen": "2026-12-24T09:38:31+01:00",
+   "numbers": [
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 4,
+     "t": "4"
     }
    ],
    "money": []
@@ -2617,6 +2685,28 @@
     {
      "v": 50,
      "t": "50"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8ep1QQwoo",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/nieuw-vrijetijdscentrum-de-vliete-opent-in-bavikhove/",
+   "title": "Nieuw vrijetijdscentrum De Vliete opent in Bavikhove",
+   "published": "2026-12-20T17:27:29+01:00",
+   "first_seen": "2026-12-24T09:38:31+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 10,
+     "t": "10"
     }
    ],
    "money": []
