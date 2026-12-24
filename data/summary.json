@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-24T16:57:34+01:00",
+ "updated_at": "2026-12-24T22:15:21+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,9 +3197,9 @@
     }
    },
    "articles": {
-    "count": 123,
-    "numbers": 1772,
-    "mean": 5181844934.136,
+    "count": 124,
+    "numbers": 1790,
+    "mean": 5129746970.5547,
     "median": 19.0,
     "min": {
      "v": 0,
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 57,
-    "numbers": 510,
-    "mean": 33337478.8196,
-    "median": 22.0,
+    "count": 58,
+    "numbers": 533,
+    "mean": 31904571.6698,
+    "median": 24,
     "min": {
      "v": 1,
      "t": "1",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 104,
-    "numbers": 1001,
-    "mean": 19399184.9832,
-    "median": 20,
+    "count": 105,
+    "numbers": 1014,
+    "mean": 19150771.082,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3485,10 +3485,10 @@
   {
    "date": "2026-12-24",
    "headlines": {
-    "count": 46,
-    "numbers": 20,
-    "mean": 1158.3,
-    "median": 13.0,
+    "count": 66,
+    "numbers": 28,
+    "mean": 23921735.0,
+    "median": 21.5,
     "min": {
      "v": 1,
      "t": "1",
@@ -3496,17 +3496,17 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wim-lybaert-kleinkinderen/"
     },
     "max": {
-     "v": 17000,
-     "t": "17.000",
-     "title": "Clouseau doet terrein Warmste Week opnieuw helemaal vollopen, 17.000 mensen zakken af naar Mechelen",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/clouseau-doet-terrein-warmste-week-opnieuw-helemaal-vollopen-17~1797415299572/"
+     "v": 661000000,
+     "t": "661 miljoen",
+     "title": "\"Echtscheiding van de eeuw\" in Zuid-Korea: bedrijfsleider moet ex-vrouw ruim 661 miljoen euro betalen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/chey-tae-won-ex-vrouw-schadevergoeding/"
     }
    },
    "articles": {
-    "count": 74,
-    "numbers": 692,
-    "mean": 144862356.3923,
-    "median": 15.0,
+    "count": 88,
+    "numbers": 825,
+    "mean": 1307755872.9388,
+    "median": 16,
     "min": {
      "v": 0.01,
      "t": "0,01",
@@ -3514,18 +3514,24 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/honderden-eurostar-reizigers-krijgen-valse-e-mail-over-geschrapt/"
     },
     "max": {
-     "v": 90000000000,
-     "t": "90 miljard",
-     "title": "Kerstbestand tussen Rusland en Oekraïne: \"Mensen weten niet hoe lang het nog zo kan doorgaan\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/hoe-verloopt-eerste-dag-kerstbestand-rusland-en-oekraine/"
+     "v": 944000000000,
+     "t": "944 miljard",
+     "title": "\"Echtscheiding van de eeuw\" in Zuid-Korea: bedrijfsleider moet ex-vrouw ruim 661 miljoen euro betalen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/chey-tae-won-ex-vrouw-schadevergoeding/"
     }
    },
    "money": {
-    "count": 0,
+    "count": 2,
     "lost": 0,
-    "gained": 0,
+    "gained": 669743360,
+    "biggest_gained": {
+     "eur": 661000000,
+     "t": "661 miljoen euro",
+     "title": "\"Echtscheiding van de eeuw\" in Zuid-Korea: bedrijfsleider moet ex-vrouw ruim 661 miljoen euro betalen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/chey-tae-won-ex-vrouw-schadevergoeding/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 669743360
    }
   }
  ]

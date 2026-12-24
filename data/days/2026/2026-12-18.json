@@ -5327,6 +5327,116 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/de-warmste-week-maakt-ons-wat-opener-ik-hoop-dat-het-blijft-pl~1797415299572/",
+   "title": "LIVE \"De Warmste Week maakt ons wat opener, ik hoop dat het blijft plakken\": presentatoren zijn moe, maar voldaan",
+   "published": "2026-12-18T06:47:05+01:00",
+   "first_seen": "2026-12-24T22:15:21+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1712,
+     "t": "1712"
+    },
+    {
+     "v": 106,
+     "t": "106"
+    },
+    {
+     "v": 102,
+     "t": "102"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 8743360,
+     "t": "8.743.360"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 9000000,
+     "t": "9 miljoen"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 600,
+     "t": "600"
+    },
+    {
+     "v": 100000,
+     "t": "100.000"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    }
+   ],
+   "money": [
+    {
+     "eur": 8743360,
+     "t": "8.743.360 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "article",
+     "ctx": "8.743.360 euro: zoveel bracht De Warmste Week 2026 op"
+    },
+    {
+     "eur": 600,
+     "t": "600 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "article",
+     "ctx": "Allerlaatste actie aan de microfoon van het Warmste Huis: gospelavond levert 600 euro op"
+    },
+    {
+     "eur": 100000,
+     "t": "100.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steun",
+     "how": "article",
+     "ctx": "KBC vlamt met duizenden collega's en haalt met Katecoin-actie 100.000 euro op"
+    }
+   ]
+  },
+  {
    "id": "p.PqO6nAY8y",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/tienen-fietsen-groen-parking-wegcode-voetpad/",
    "title": "\"Fietsgebruik niet afraden\": Groen Tienen vraagt nieuwe\nfietsenstallingen voordat strengere wegcode ingaat",
