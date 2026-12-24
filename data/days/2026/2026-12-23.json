@@ -2810,6 +2810,84 @@
    "money": []
   },
   {
+   "id": "p.JN4e4RGG7",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/ambulanciers-lichtervelde-kazerne-brandweer-overnachten/",
+   "title": "Ambulanciers blijven vanaf 1 januari overnachten in kazerne Lichtervelde: \"Vertrektijd na oproep wordt korter\"",
+   "published": "2026-12-23T11:44:17+01:00",
+   "first_seen": "2026-12-24T16:57:34+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1000,
+     "t": "1.000"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.0Yp3pW3GM",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/asielcentrum-in-ieper-sluit-de-deuren/",
    "title": "Opvangcentrum Ieper opnieuw in handen van Defensie: kazerne wordt opslagplaats voor materiaal en bevoorrading",
@@ -3032,6 +3110,122 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.dLR7wd18L",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/clubs-serveren-eindejaarsdiners-voor-thuislozen-quiche-valt-ni/",
+   "title": "Brusselse clubs serveren eindejaarsdiners voor thuislozen: \"Quiche valt niet in de smaak\"",
+   "published": "2026-12-23T12:19:55+01:00",
+   "first_seen": "2026-12-24T16:57:34+01:00",
+   "numbers": [
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 250,
+     "t": "250"
+    },
+    {
+     "v": 1,
+     "t": "1.00"
+    },
+    {
+     "v": 0,
+     "t": "1.00"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 340,
+     "t": "340"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 33230,
+     "t": "33.230"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    }
+   ],
+   "money": [
+    {
+     "eur": 10,
+     "t": "10 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "financieren",
+     "how": "article",
+     "ctx": "\"Per ticket houden we zo’n 10 euro over."
+    },
+    {
+     "eur": 5,
+     "t": "5 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "Daarvan gaat 5 euro naar de foodcost en de rest naar praktische kosten zoals verwarming\", zegt Willem-Alexander Langlet van Hexagon."
+    },
+    {
+     "eur": 340,
+     "t": "340 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "financieren",
+     "how": "article",
+     "ctx": "Dat leverde tot nu toe 340 euro op."
+    },
+    {
+     "eur": 5,
+     "t": "5 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "steunen",
+     "how": "sentence",
+     "ctx": "Wie de actie wil steunen, kan voor 5 euro een maaltijd schenken aan een thuisloze persoon."
+    },
+    {
+     "eur": 33230,
+     "t": "33.230 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "financieren",
+     "how": "article",
+     "ctx": "De editie van 2025 leverde zo 33.230 euro op."
+    }
+   ]
   },
   {
    "id": "p.w70b0O5LJ",
@@ -4445,6 +4639,56 @@
    "published": "2026-12-23T16:36:40+01:00",
    "first_seen": "2026-12-23T17:35:50+01:00",
    "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.mRJoBVDBe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/az-delta-tielt-roeselare-sint-andriesziekenhuis-intentieverklari/",
+   "title": "AZ Delta Roeselare en Sint-Andriesziekenhuis Tielt ondertekenen intentieverklaring voor fusie in 2032",
+   "published": "2026-12-23T16:45:27+01:00",
+   "first_seen": "2026-12-24T16:57:34+01:00",
+   "numbers": [
+    {
+     "v": 2032,
+     "t": "2032"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2032,
+     "t": "2032"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2032,
+     "t": "2032"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
    "money": []
   },
   {

@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-24T09:38:31+01:00",
+ "updated_at": "2026-12-24T16:57:34+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3197,9 +3197,9 @@
     }
    },
    "articles": {
-    "count": 122,
-    "numbers": 1766,
-    "mean": 5199450295.2208,
+    "count": 123,
+    "numbers": 1772,
+    "mean": 5181844934.136,
     "median": 19.0,
     "min": {
      "v": 0,
@@ -3347,10 +3347,10 @@
     }
    },
    "articles": {
-    "count": 86,
-    "numbers": 906,
-    "mean": 62439936.5033,
-    "median": 20.0,
+    "count": 89,
+    "numbers": 937,
+    "mean": 60383367.7033,
+    "median": 20,
     "min": {
      "v": 0,
      "t": "0",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 102,
-    "numbers": 990,
-    "mean": 19614020.2799,
-    "median": 20.0,
+    "count": 104,
+    "numbers": 1001,
+    "mean": 19399184.9832,
+    "median": 20,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3445,10 +3445,10 @@
     }
    },
    "articles": {
-    "count": 97,
-    "numbers": 969,
-    "mean": 9991373698.0352,
-    "median": 30,
+    "count": 100,
+    "numbers": 1011,
+    "mean": 9576301844.7984,
+    "median": 29,
     "min": {
      "v": 0,
      "t": "0",
@@ -3485,10 +3485,10 @@
   {
    "date": "2026-12-24",
    "headlines": {
-    "count": 20,
-    "numbers": 14,
-    "mean": 1587.5714,
-    "median": 21.5,
+    "count": 46,
+    "numbers": 20,
+    "mean": 1158.3,
+    "median": 13.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -3503,21 +3503,21 @@
     }
    },
    "articles": {
-    "count": 24,
-    "numbers": 293,
-    "mean": 455591.0102,
-    "median": 14,
+    "count": 74,
+    "numbers": 692,
+    "mean": 144862356.3923,
+    "median": 15.0,
     "min": {
-     "v": 1,
-     "t": "één",
-     "title": "\"Kerstbestand is een illusie\": VRT NWS sprak met Belgische soldaat in Zaporizja, waar zelfs de kerstboom niet veilig is",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/zaporizja-dreigt-in-tweeen-te-breken-door-russische-aanvallen/"
+     "v": 0.01,
+     "t": "0,01",
+     "title": "Honderden Eurostar-reizigers krijgen valse e-mail over geschrapte boeking",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/honderden-eurostar-reizigers-krijgen-valse-e-mail-over-geschrapt/"
     },
     "max": {
-     "v": 65000000,
-     "t": "65 miljoen",
-     "title": "Nieuwe tramlijn in Brussel heeft vergunning beet: \"Vlotte verbinding tussen centrum en Noordstation\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/vergunning-binnen-voor-aanleg-tram-15-vlotte-verbinding-tussen/"
+     "v": 90000000000,
+     "t": "90 miljard",
+     "title": "Kerstbestand tussen Rusland en Oekraïne: \"Mensen weten niet hoe lang het nog zo kan doorgaan\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/hoe-verloopt-eerste-dag-kerstbestand-rusland-en-oekraine/"
     }
    },
    "money": {

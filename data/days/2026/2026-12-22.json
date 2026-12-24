@@ -2260,6 +2260,36 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/assenede-hoopt-op-kerstmirakel-na-diefstal-kindje-jezus-uit-kers~1797932475745/",
+   "title": "LIVE Assenede hoopt op kerstmirakel na diefstal kindje Jezus uit kerststal, Australië droomt van eerste witte kerst in 20 jaar",
+   "published": "2026-12-22T10:57:17+01:00",
+   "first_seen": "2026-12-24T16:57:34+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1.5,
+     "t": "1,5"
+    },
+    {
+     "v": 1.5,
+     "t": "1,5"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.Yb5x3eNMn",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/barman-zeezicht-vonnis/",
    "title": "Voormalige barman (23) van café ZeeZicht in Antwerpen vrijgesproken voor verkrachtingen",
@@ -4277,6 +4307,50 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.7nXxWZV5p",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/kasseien-leiekaai-wervik-vernieuwing-werken-groener-verbinding-k/",
+   "title": "Vernieuwing aan Leiekaai in Wervik: kasseien blijven, maar stuk jaagpad wordt veiliger en groener",
+   "published": "2026-12-22T16:02:38+01:00",
+   "first_seen": "2026-12-24T16:57:34+01:00",
+   "numbers": [
+    {
+     "v": 350000,
+     "t": "350.000"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 350000,
+     "t": "350.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 350000,
+     "t": "350.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "Het project kost ongeveer 350.000 euro."
+    }
+   ]
   },
   {
    "id": "p.VLNJ3xV9A",
