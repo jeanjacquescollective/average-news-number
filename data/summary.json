@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-25T09:04:11+01:00",
+ "updated_at": "2026-12-25T16:40:30+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 58,
-    "numbers": 533,
-    "mean": 31904571.6698,
-    "median": 24,
+    "count": 59,
+    "numbers": 559,
+    "mean": 30426045.0948,
+    "median": 25,
     "min": {
      "v": 1,
      "t": "1",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 106,
-    "numbers": 1035,
-    "mean": 18762498.3093,
-    "median": 21,
+    "count": 107,
+    "numbers": 1040,
+    "mean": 18672303.6953,
+    "median": 21.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3537,28 +3537,28 @@
   {
    "date": "2026-12-25",
    "headlines": {
-    "count": 9,
-    "numbers": 4,
-    "mean": 35.25,
-    "median": 33.0,
+    "count": 32,
+    "numbers": 15,
+    "mean": 98.5333,
+    "median": 15,
     "min": {
-     "v": 5,
-     "t": "5",
-     "title": "5 jaar James Webb-telescoop: dit zijn de belangrijkste ontdekkingen en mooiste foto's",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/james-webb-ruimtetelescoop-5-jaar/"
+     "v": 2,
+     "t": "2",
+     "title": "Hackers versturen bericht vanaf officieel e-mailadres MR: \"De volgende keer zul je wel 2 keer nadenken voordat je op de MR stemt\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/hackers-versturen-bericht-vanaf-officieel-emailadres-mr-de-vo~1797748508936/"
     },
     "max": {
-     "v": 70,
-     "t": "70",
-     "title": "Al bijna 70 jaar probeert VS regime in Cuba op de knieën te krijgen: doet Trump wat zijn voorgangers niet lukte?",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/waarom-cuba-al-bijna-70-jaar-lang-een-doorn-in-het-oog-van-de-vs/"
+     "v": 800,
+     "t": "800",
+     "title": "Prins Clément vierde kerst met 800 alleenstaanden in Oostende: \"Veel liefde en warmte gekregen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/prins-clement-kerstfeest-800-alleenstaanden-oostende/"
     }
    },
    "articles": {
-    "count": 4,
-    "numbers": 99,
-    "mean": 629290158.2677,
-    "median": 90,
+    "count": 40,
+    "numbers": 391,
+    "mean": 261668742.1811,
+    "median": 20,
     "min": {
      "v": 1,
      "t": "1",
@@ -3566,10 +3566,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/herroepingsrecht-webwinkel/"
     },
     "max": {
-     "v": 13000000000,
-     "t": "13 miljard",
-     "title": "5 jaar James Webb-telescoop: dit zijn de belangrijkste ontdekkingen en mooiste foto's",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/james-webb-ruimtetelescoop-5-jaar/"
+     "v": 40000000000,
+     "t": "40 miljard",
+     "title": "Straks Amerikaanse feta en gorgonzola in de winkels? Europese industrie vindt nieuwe Amerikaanse wet onaanvaardbaar",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/amerikaanse-feta-en-parmezaanse-kaas/"
     }
    },
    "money": {
