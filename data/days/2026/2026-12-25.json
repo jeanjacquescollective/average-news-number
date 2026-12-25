@@ -298,6 +298,69 @@
     }
    ],
    "money": []
+  },
+  {
+   "title": "Dode bij aanrijding tussen trein en auto in Destelbergen: geen treinverkeer meer tussen Gent-Dampoort en Lokeren",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/destelbergen-aanrijding-trein-ongeval/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Finse grenswacht toont foto van \"Russische kruisraket met explosieven\", Russische ambassadeur op het matje geroepen",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/finse-grenswacht-toont-foto-van-russische-kruisraket-met-explos~1793644191149/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "'Klimaatcatastrofe' in Paraguay: dodentol loopt op, tienduizenden naar noodopvang",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/peil-van-de-rivier-de-paraguay-bereikt-een-nieuwe-recordhoogte-d/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "AI-kerstfoto's worden massaal gedeeld, professionele fotografen zijn niet bang voor hun job",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/speciale-kerstfoto-s-worden-massaal-gedeeld/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "AI-agents van OpenAI trouwen met elkaar in zelfgebouwde virtuele wereld, maar medewerker blijkt belangrijke rol te spelen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/openai-huwelijk-ai-agents/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Hackers versturen bericht vanaf officieel e-mailadres MR, voorzitter Bouchez verzekert dat daders vervolgd zullen worden",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/hackers-versturen-bericht-vanaf-officieel-emailadres-mr-voorzi~1797748508936/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Situatie In Bangladesh is erg gespannen door omstreden (mogelijke) terugkeer van veroordeelde ex-premier Hasina",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/ex-premier-bangladesh-keert-terug-uit-ballingschap-zegt-haar-pa/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Israëlische premier Eisenkot wil breken met praktijk van Netanyahu en \"vergaderingen met oppositie herstellen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/israelische-premier-eisenkot-wil-breken-met-praktijk-van-netanya~1793076564841/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Britse koning Charles waarschuwt tijdens kerstboodschap voor AI: \"Technologie kan voor goede, maar ook voor kwade dienen\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/britse-koning-charles-waarschuwt-tijdens-kerstboodschap-voor-ai~1797932475745/",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
  "articles": [
@@ -2357,6 +2420,348 @@
     {
      "v": 1000,
      "t": "1.000"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJW3EblM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/langste-kersttafel-in-gent/",
+   "title": "240 mensen aan Langste Kersttafel in Gent: \"Burgers organiseren diner voor andere burgers\"",
+   "published": "2026-12-25T17:00:35+01:00",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [
+    {
+     "v": 240,
+     "t": "240"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 240,
+     "t": "240"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 240,
+     "t": "240"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWeLB7kk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/2-500e-baby-in-uz-leuven-wordt-geboren-op-kerstmis/",
+   "title": "Drukte op Leuvense kraamafdelingen tijdens kerst: ziekenhuizen zien meer geboortes dan vorig jaar",
+   "published": "2026-12-25T17:13:37+01:00",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 1210,
+     "t": "1.210"
+    },
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 9,
+     "t": "9.19"
+    },
+    {
+     "v": 19,
+     "t": "9.19"
+    },
+    {
+     "v": 9,
+     "t": "9.30"
+    },
+    {
+     "v": 30,
+     "t": "9.30"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 10,
+     "t": "10.31"
+    },
+    {
+     "v": 31,
+     "t": "10.31"
+    },
+    {
+     "v": 3.995,
+     "t": "3,995"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqe5ykna",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/70-vrijwilligers-geven-kansarmen-warme-kerst-in-fabriekspand-i/",
+   "title": "70 vrijwilligers geven kansarmen en eenzamen\"warme kerst\" in Fabriekspand in Roeselare",
+   "published": "2026-12-25T17:18:50+01:00",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 400,
+     "t": "400"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": [
+    {
+     "eur": 10,
+     "t": "10 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "kreeg",
+     "how": "article",
+     "ctx": "Voor 10 euro kunnen zij een volledig feest bijwonen."
+    }
+   ]
+  },
+  {
+   "id": "p.jGk0ZPavE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/ex-premier-bangladesh-keert-terug-uit-ballingschap-zegt-haar-pa/",
+   "title": "Situatie In Bangladesh is erg gespannen door omstreden (mogelijke) terugkeer van veroordeelde ex-premier Hasina",
+   "published": "2026-12-25T18:12:12+01:00",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [
+    {
+     "v": 79,
+     "t": "79"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 1400,
+     "t": "1.400"
+    },
+    {
+     "v": 2009,
+     "t": "2009"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.vLlmmYaLl",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/openai-huwelijk-ai-agents/",
+   "title": "AI-agents van OpenAI trouwen met elkaar in zelfgebouwde virtuele wereld, maar medewerker blijkt belangrijke rol te spelen",
+   "published": "2026-12-25T18:20:41+01:00",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYkx6x5A",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/destelbergen-aanrijding-trein-ongeval/",
+   "title": "Dode bij aanrijding tussen trein en auto in Destelbergen: geen treinverkeer meer tussen Gent-Dampoort en Lokeren",
+   "published": "2026-12-25T20:16:13+01:00",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.QAb8Ma544",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/peil-van-de-rivier-de-paraguay-bereikt-een-nieuwe-recordhoogte-d/",
+   "title": "'Klimaatcatastrofe' in Paraguay: dodentol loopt op, tienduizenden naar noodopvang",
+   "published": "2026-12-25T20:23:06+01:00",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 9.02,
+     "t": "9,02"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    },
+    {
+     "v": 230,
+     "t": "230"
+    },
+    {
+     "v": 56000,
+     "t": "56.000"
+    },
+    {
+     "v": 120,
+     "t": "120"
+    },
+    {
+     "v": 9.02,
+     "t": "9,02"
+    },
+    {
+     "v": 1983,
+     "t": "1983"
+    },
+    {
+     "v": 54,
+     "t": "54"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 1,
+     "t": "Eén"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYkkmM4l",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/speciale-kerstfoto-s-worden-massaal-gedeeld/",
+   "title": "AI-kerstfoto's worden massaal gedeeld, professionele fotografen zijn niet bang voor hun job",
+   "published": "2026-12-25T21:07:44+01:00",
+   "first_seen": "2026-12-25T21:55:42+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
     }
    ],
    "money": []
