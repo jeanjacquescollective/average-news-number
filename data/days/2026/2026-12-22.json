@@ -2352,6 +2352,100 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/paus-ziet-gelijkenissen-tussen-huidige-geopolitieke-spanningen-e~1797932475745/",
+   "title": "LIVE Paus ziet gelijkenissen tussen huidige geopolitieke spanningen en Koude Oorlog in jaren 60: \"Tijd niet minder complex dan die van ons\"",
+   "published": "2026-12-22T10:57:17+01:00",
+   "first_seen": "2026-12-25T02:28:11+01:00",
+   "numbers": [
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 1964,
+     "t": "1964"
+    },
+    {
+     "v": 1993,
+     "t": "1993"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 1993,
+     "t": "1993"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 115,
+     "t": "115"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 226000,
+     "t": "226.000"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    },
+    {
+     "v": 1600,
+     "t": "1.600"
+    },
+    {
+     "v": 350,
+     "t": "350"
+    },
+    {
+     "v": 11000,
+     "t": "11.000"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.Yb5x3eNMn",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/barman-zeezicht-vonnis/",
    "title": "Voormalige barman (23) van café ZeeZicht in Antwerpen vrijgesproken voor verkrachtingen",

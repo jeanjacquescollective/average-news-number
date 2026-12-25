@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-24T22:15:21+01:00",
+ "updated_at": "2026-12-25T02:28:11+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 105,
-    "numbers": 1014,
-    "mean": 19150771.082,
-    "median": 20.0,
+    "count": 106,
+    "numbers": 1035,
+    "mean": 18762498.3093,
+    "median": 21,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3532,6 +3532,38 @@
     },
     "neutral": 0,
     "net": 669743360
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "headlines": {
+    "count": 4,
+    "numbers": 2,
+    "mean": 33.0,
+    "median": 33.0,
+    "min": {
+     "v": 6,
+     "t": "6",
+     "title": "Eerste ruimtewandeling om koelsysteem ISS te vervangen duurt ruim 6 uur, klem gooit roet in het eten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/ruimtewandeling-voor-reparatie-iss/"
+    },
+    "max": {
+     "v": 60,
+     "t": "60",
+     "title": "Paus ziet gelijkenissen tussen huidige geopolitieke spanningen en Koude Oorlog in jaren 60: \"Tijd niet minder complex dan die van ons\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/paus-ziet-gelijkenissen-tussen-huidige-geopolitieke-spanningen-e~1797932475745/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
