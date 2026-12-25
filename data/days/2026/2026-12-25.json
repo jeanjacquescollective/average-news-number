@@ -38,7 +38,509 @@
    "first_seen": "2026-12-25T02:28:11+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Al bijna 70 jaar probeert VS regime in Cuba op de knieën te krijgen: doet Trump wat zijn voorgangers niet lukte?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/waarom-cuba-al-bijna-70-jaar-lang-een-doorn-in-het-oog-van-de-vs/",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [
+    {
+     "v": 70,
+     "t": "70"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Canadese banken kampen met tekort aan bankbiljetten na advies om cash in huis te halen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/canada-cash-banken/",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "5 jaar James Webb-telescoop: dit zijn de belangrijkste ontdekkingen en mooiste foto's",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/james-webb-ruimtetelescoop-5-jaar/",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Kerstcadeau online gekocht en spijt? Dit moet je weten over het herroepingsrecht",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/herroepingsrecht-webwinkel/",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Maand na grote Oekraïense aanval opnieuw wegverkeer mogelijk over Krimbrug",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/maand-na-grote-oekraiense-aanval-opnieuw-wegverkeer-mogelijk-ove~1793644191149/",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
- "articles": []
+ "articles": [
+  {
+   "id": "p.Nv3QK31p8",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/james-webb-ruimtetelescoop-5-jaar/",
+   "title": "5 jaar James Webb-telescoop: dit zijn de belangrijkste ontdekkingen en mooiste foto's",
+   "published": "2026-12-25T06:15:00+01:00",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 100000000,
+     "t": "honderd miljoen"
+    },
+    {
+     "v": 6.5,
+     "t": "6,5"
+    },
+    {
+     "v": 13000000000,
+     "t": "13 miljard"
+    },
+    {
+     "v": 100000000,
+     "t": "honderd miljoen"
+    },
+    {
+     "v": 280000000,
+     "t": "280 miljoen"
+    },
+    {
+     "v": 13000000000,
+     "t": "13 miljard"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1500000,
+     "t": "1,5 miljoen"
+    },
+    {
+     "v": 10000000000,
+     "t": "10 miljard"
+    },
+    {
+     "v": 8800000000,
+     "t": "8,8 miljard"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 4500000000,
+     "t": "4,5 miljard"
+    },
+    {
+     "v": 600000000,
+     "t": "600 miljoen"
+    },
+    {
+     "v": 1500000000,
+     "t": "1,5 miljard"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 4600000000,
+     "t": "4,6 miljard"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 211,
+     "t": "211"
+    },
+    {
+     "v": 161000,
+     "t": "161.000"
+    },
+    {
+     "v": 500000000,
+     "t": "500 miljoen"
+    },
+    {
+     "v": 2500,
+     "t": "2.500"
+    },
+    {
+     "v": 5000000000,
+     "t": "5 miljard"
+    },
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 5,
+     "t": "vijf"
+    },
+    {
+     "v": 4,
+     "t": "vier"
+    },
+    {
+     "v": 7319,
+     "t": "7319"
+    },
+    {
+     "v": 24000000,
+     "t": "24 miljoen"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 290000000,
+     "t": "290 miljoen"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    }
+   ],
+   "money": [
+    {
+     "eur": 8600000000,
+     "t": "10 miljard dollar",
+     "cur": "USD",
+     "dir": "lost",
+     "kw": "kostte",
+     "how": "sentence",
+     "ctx": "Het hele project kostte ongeveer 10 miljard dollar (toen zo'n 8,8 miljard euro)."
+    }
+   ]
+  },
+  {
+   "id": "p.PqOBpDw7V",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/herroepingsrecht-webwinkel/",
+   "title": "Kerstcadeau online gekocht en spijt? Dit moet je weten over het herroepingsrecht",
+   "published": "2026-12-25T07:00:00+01:00",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.nwvLV5vPp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/waarom-cuba-al-bijna-70-jaar-lang-een-doorn-in-het-oog-van-de-vs/",
+   "title": "Van tropische achtertuin tot symbool van anti-imperialistisch verzet: waarom Cuba al bijna 70 jaar doorn in het oog van de VS is",
+   "published": "2026-12-25T07:57:45+01:00",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1961,
+     "t": "1961"
+    },
+    {
+     "v": 1962,
+     "t": "1962"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 2000000,
+     "t": "2 miljoen"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 1959,
+     "t": "1959"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1959,
+     "t": "1959"
+    },
+    {
+     "v": 1961,
+     "t": "1961"
+    },
+    {
+     "v": 1961,
+     "t": "1961"
+    },
+    {
+     "v": 1500,
+     "t": "1.500"
+    },
+    {
+     "v": 72,
+     "t": "72"
+    },
+    {
+     "v": 1962,
+     "t": "1962"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 1991,
+     "t": "1991"
+    },
+    {
+     "v": 1996,
+     "t": "1996"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 2006,
+     "t": "2006"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 2016,
+     "t": "2016"
+    },
+    {
+     "v": 2016,
+     "t": "2016"
+    },
+    {
+     "v": 2018,
+     "t": "2018"
+    },
+    {
+     "v": 89,
+     "t": "89"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    },
+    {
+     "v": 2000000,
+     "t": "2 miljoen"
+    },
+    {
+     "v": 1959,
+     "t": "1959"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.qENLddBlW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/canada-cash-banken/",
+   "title": "Canadese banken kampen met tekort aan bankbiljetten na advies om cash in huis te halen",
+   "published": "2026-12-25T08:08:25+01:00",
+   "first_seen": "2026-12-25T09:04:11+01:00",
+   "numbers": [
+    {
+     "v": 72,
+     "t": "72"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": [
+    {
+     "eur": 17.2,
+     "t": "20 dollar",
+     "cur": "USD",
+     "dir": "lost",
+     "kw": "tekort",
+     "how": "sentence",
+     "ctx": "Lokale media berichten over een tekort aan bankbiljetten van 5, 10 en 20 dollar."
+    }
+   ]
+  }
+ ]
 }

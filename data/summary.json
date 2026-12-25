@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-25T02:28:11+01:00",
+ "updated_at": "2026-12-25T09:04:11+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3537,26 +3537,40 @@
   {
    "date": "2026-12-25",
    "headlines": {
-    "count": 4,
-    "numbers": 2,
-    "mean": 33.0,
+    "count": 9,
+    "numbers": 4,
+    "mean": 35.25,
     "median": 33.0,
     "min": {
-     "v": 6,
-     "t": "6",
-     "title": "Eerste ruimtewandeling om koelsysteem ISS te vervangen duurt ruim 6 uur, klem gooit roet in het eten",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/ruimtewandeling-voor-reparatie-iss/"
+     "v": 5,
+     "t": "5",
+     "title": "5 jaar James Webb-telescoop: dit zijn de belangrijkste ontdekkingen en mooiste foto's",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/james-webb-ruimtetelescoop-5-jaar/"
     },
     "max": {
-     "v": 60,
-     "t": "60",
-     "title": "Paus ziet gelijkenissen tussen huidige geopolitieke spanningen en Koude Oorlog in jaren 60: \"Tijd niet minder complex dan die van ons\"",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/paus-ziet-gelijkenissen-tussen-huidige-geopolitieke-spanningen-e~1797932475745/"
+     "v": 70,
+     "t": "70",
+     "title": "Al bijna 70 jaar probeert VS regime in Cuba op de knieën te krijgen: doet Trump wat zijn voorgangers niet lukte?",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/waarom-cuba-al-bijna-70-jaar-lang-een-doorn-in-het-oog-van-de-vs/"
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 4,
+    "numbers": 99,
+    "mean": 629290158.2677,
+    "median": 90,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Kerstcadeau online gekocht en spijt? Dit moet je weten over het herroepingsrecht",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/herroepingsrecht-webwinkel/"
+    },
+    "max": {
+     "v": 13000000000,
+     "t": "13 miljard",
+     "title": "5 jaar James Webb-telescoop: dit zijn de belangrijkste ontdekkingen en mooiste foto's",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/james-webb-ruimtetelescoop-5-jaar/"
+    }
    },
    "money": {
     "count": 0,
