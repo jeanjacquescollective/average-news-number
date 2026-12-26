@@ -54,6 +54,82 @@
     }
    ],
    "money": []
+  },
+  {
+   "title": "Minstens 11 gewonden bij Russische aanval op Kiev, net na afloop kerstbestand",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/minstens-11-gewonden-bij-russische-aanval-op-kiev-net-na-afloop~1793644191149/",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 11,
+     "t": "11"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Recordaantal faillissementen in 2026: Unizo verwacht ongeveer 11.800 failliete bedrijven",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/unizo/",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 11800,
+     "t": "11.800"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Explosief naar voordeur gegooid in Antwerpen-Zuid, 1 verdachte opgepakt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/explosief-naar-voordeur-gegooid-in-antwerpen-zuid-1-verdachte-o/",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Gijzeling in psychiatrische kliniek in Nijmegen beëindigd, 2 verdachten zijn opgepakt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/gijzeling-aan-de-gang-in-psychiatrische-kliniek-in-nijmegen/",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Dit zijn mijn 5 beste albums van het jaar: muziek die me raakt, verrast en doet dansen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/beste-albums-van-2026-eva-de-roo-muziektip/",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "50 jaar na de fusie is de spanning tussen Heusden en Zolder nog tastbaar aan een smal bruggetje",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/50-jaar-heusden-zolder-hoe-een-gedwongen-huwelijk-met-klokken/",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 50,
+     "t": "50"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -67,6 +143,470 @@
     {
      "v": 2,
      "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.jGkR19V4Q",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/beste-albums-van-2026-eva-de-roo-muziektip/",
+   "title": "Dit zijn mijn 5 beste albums van het jaar: muziek die me raakt, verrast en doet dansen",
+   "published": "2026-12-26T06:00:00+01:00",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9moPOwxB",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/unizo/",
+   "title": "Recordaantal faillissementen in 2026: Unizo verwacht ongeveer 11.800 failliete bedrijven",
+   "published": "2026-12-26T06:10:00+01:00",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 11800,
+     "t": "11.800"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 10719,
+     "t": "10.719"
+    },
+    {
+     "v": 1.5,
+     "t": "1,5"
+    },
+    {
+     "v": 11800,
+     "t": "11.800"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 10719,
+     "t": "10.719"
+    },
+    {
+     "v": 1.5,
+     "t": "1,5"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 99.6,
+     "t": "99,6"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 29500,
+     "t": "29.500"
+    },
+    {
+     "v": 29000,
+     "t": "29.000"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 10719,
+     "t": "10.719"
+    },
+    {
+     "v": 11800,
+     "t": "11.800"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 0.83,
+     "t": "0,83"
+    },
+    {
+     "v": 0.92,
+     "t": "0,92"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 1.02,
+     "t": "1,02"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 82,
+     "t": "82"
+    },
+    {
+     "v": 10719,
+     "t": "10.719"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 10674,
+     "t": "10.674"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 99.6,
+     "t": "99,6"
+    },
+    {
+     "v": 67,
+     "t": "67"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 49,
+     "t": "49"
+    },
+    {
+     "v": 1.25,
+     "t": "1,25"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 26818,
+     "t": "26.818"
+    },
+    {
+     "v": 29500,
+     "t": "29.500"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 29000,
+     "t": "29.000"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 10,
+     "t": "Tien"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.APQV7WZpy",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/explosief-naar-voordeur-gegooid-in-antwerpen-zuid-1-verdachte-o/",
+   "title": "Explosief naar voordeur gegooid in Antwerpen-Zuid, 1 verdachte opgepakt",
+   "published": "2026-12-26T06:56:13+01:00",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 3,
+     "t": "3.20"
+    },
+    {
+     "v": 20,
+     "t": "3.20"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYYvKxBD",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/50-jaar-heusden-zolder-hoe-een-gedwongen-huwelijk-met-klokken/",
+   "title": "50 jaar fusie Heusden-Zolder: hoe het 'gedwongen huwelijk' met klokkengelui nog altijd nagalmt",
+   "published": "2026-12-26T07:50:54+01:00",
+   "first_seen": "2026-12-26T08:12:33+01:00",
+   "numbers": [
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 2359,
+     "t": "2.359"
+    },
+    {
+     "v": 596,
+     "t": "596"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 66,
+     "t": "66"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 50,
+     "t": "50"
     }
    ],
    "money": []

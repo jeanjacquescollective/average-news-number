@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-26T02:01:47+01:00",
+ "updated_at": "2026-12-26T08:12:33+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3583,39 +3583,39 @@
   {
    "date": "2026-12-26",
    "headlines": {
-    "count": 5,
-    "numbers": 4,
-    "mean": 72.5,
-    "median": 40.0,
+    "count": 11,
+    "numbers": 11,
+    "mean": 1289.5455,
+    "median": 26,
     "min": {
-     "v": 10,
-     "t": "10",
-     "title": "Wham! voert Britse kersthitlijst aan, 10 jaar na overlijden George Michael",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/wham-voert-britse-kersthitlijst-aan-10-jaar-na-overlijden-geor/"
+     "v": 1,
+     "t": "1",
+     "title": "Explosief naar voordeur gegooid in Antwerpen-Zuid, 1 verdachte opgepakt",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/explosief-naar-voordeur-gegooid-in-antwerpen-zuid-1-verdachte-o/"
     },
     "max": {
-     "v": 200,
-     "t": "200",
-     "title": "Dode bij aanrijding tussen trein en auto in Destelbergen: 200 reizigers geëvacueerd",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/destelbergen-aanrijding-trein-ongeval/"
+     "v": 11800,
+     "t": "11.800",
+     "title": "Recordaantal faillissementen in 2026: Unizo verwacht ongeveer 11.800 failliete bedrijven",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/unizo/"
     }
    },
    "articles": {
-    "count": 1,
-    "numbers": 1,
-    "mean": 2.0,
-    "median": 2,
+    "count": 5,
+    "numbers": 107,
+    "mean": 2519.9273,
+    "median": 20,
     "min": {
-     "v": 2,
-     "t": "2",
-     "title": "Gijzeling aan de gang in psychiatrische kliniek in Nijmegen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/gijzeling-aan-de-gang-in-psychiatrische-kliniek-in-nijmegen/"
+     "v": 0.83,
+     "t": "0,83",
+     "title": "Recordaantal faillissementen in 2026: Unizo verwacht ongeveer 11.800 failliete bedrijven",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/unizo/"
     },
     "max": {
-     "v": 2,
-     "t": "2",
-     "title": "Gijzeling aan de gang in psychiatrische kliniek in Nijmegen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/gijzeling-aan-de-gang-in-psychiatrische-kliniek-in-nijmegen/"
+     "v": 29500,
+     "t": "29.500",
+     "title": "Recordaantal faillissementen in 2026: Unizo verwacht ongeveer 11.800 failliete bedrijven",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/unizo/"
     }
    },
    "money": {
