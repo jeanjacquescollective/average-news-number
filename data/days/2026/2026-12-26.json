@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-26",
+ "headlines": [
+  {
+   "title": "Explosies in Kiev ruim een uur na einde van kerstbestand",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/explosies-in-kiev-ruim-een-uur-na-einde-van-kerstbestand-~1793644191149/",
+   "first_seen": "2026-12-26T02:01:47+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Gijzeling aan de gang in psychiatrische kliniek in Nijmegen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/gijzeling-aan-de-gang-in-psychiatrische-kliniek-in-nijmegen/",
+   "first_seen": "2026-12-26T02:01:47+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Dode bij aanrijding tussen trein en auto in Destelbergen: 200 reizigers geëvacueerd",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/destelbergen-aanrijding-trein-ongeval/",
+   "first_seen": "2026-12-26T02:01:47+01:00",
+   "numbers": [
+    {
+     "v": 200,
+     "t": "200"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Vrouw (54) meegesleurd door golven in Bretagne, ook man (26) die haar wilde redden verdronken",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/strand-bretagne-doden-frankrijk/",
+   "first_seen": "2026-12-26T02:01:47+01:00",
+   "numbers": [
+    {
+     "v": 54,
+     "t": "54"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Wham! voert Britse kersthitlijst aan, 10 jaar na overlijden George Michael",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/wham-voert-britse-kersthitlijst-aan-10-jaar-na-overlijden-geor/",
+   "first_seen": "2026-12-26T02:01:47+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "p.dLRpxPD65",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/gijzeling-aan-de-gang-in-psychiatrische-kliniek-in-nijmegen/",
+   "title": "Gijzeling aan de gang in psychiatrische kliniek in Nijmegen",
+   "published": "2026-12-26T00:08:34+01:00",
+   "first_seen": "2026-12-26T02:01:47+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  }
+ ]
+}

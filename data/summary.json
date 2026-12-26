@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-25T21:55:42+01:00",
+ "updated_at": "2026-12-26T02:01:47+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3555,9 +3555,9 @@
     }
    },
    "articles": {
-    "count": 48,
-    "numbers": 454,
-    "mean": 225358161.5503,
+    "count": 50,
+    "numbers": 476,
+    "mean": 216334696.6531,
     "median": 21.0,
     "min": {
      "v": 1,
@@ -3570,6 +3570,52 @@
      "t": "40 miljard",
      "title": "Straks Amerikaanse feta en gorgonzola in de winkels? Europese industrie vindt nieuwe Amerikaanse wet onaanvaardbaar",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/amerikaanse-feta-en-parmezaanse-kaas/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "headlines": {
+    "count": 5,
+    "numbers": 4,
+    "mean": 72.5,
+    "median": 40.0,
+    "min": {
+     "v": 10,
+     "t": "10",
+     "title": "Wham! voert Britse kersthitlijst aan, 10 jaar na overlijden George Michael",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/wham-voert-britse-kersthitlijst-aan-10-jaar-na-overlijden-geor/"
+    },
+    "max": {
+     "v": 200,
+     "t": "200",
+     "title": "Dode bij aanrijding tussen trein en auto in Destelbergen: 200 reizigers geëvacueerd",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/destelbergen-aanrijding-trein-ongeval/"
+    }
+   },
+   "articles": {
+    "count": 1,
+    "numbers": 1,
+    "mean": 2.0,
+    "median": 2,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "Gijzeling aan de gang in psychiatrische kliniek in Nijmegen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/gijzeling-aan-de-gang-in-psychiatrische-kliniek-in-nijmegen/"
+    },
+    "max": {
+     "v": 2,
+     "t": "2",
+     "title": "Gijzeling aan de gang in psychiatrische kliniek in Nijmegen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/gijzeling-aan-de-gang-in-psychiatrische-kliniek-in-nijmegen/"
     }
    },
    "money": {
