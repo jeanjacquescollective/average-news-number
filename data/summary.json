@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-26T15:16:06+01:00",
+ "updated_at": "2026-12-26T19:58:00+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3583,10 +3583,10 @@
   {
    "date": "2026-12-26",
    "headlines": {
-    "count": 30,
-    "numbers": 26,
-    "mean": 1091.3846,
-    "median": 19.5,
+    "count": 40,
+    "numbers": 33,
+    "mean": 909.9697,
+    "median": 22,
     "min": {
      "v": 1,
      "t": "1",
@@ -3601,10 +3601,10 @@
     }
    },
    "articles": {
-    "count": 25,
-    "numbers": 292,
-    "mean": 1549.6514,
-    "median": 19.5,
+    "count": 35,
+    "numbers": 362,
+    "mean": 766192.1277,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -3612,10 +3612,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/peter-van-de-veire-ski-ongeluk/"
     },
     "max": {
-     "v": 39000,
-     "t": "39.000",
-     "title": "Van 20 leegstaande panden naar open winkeldorp: shoppingcenter M2 in Maasmechelen krijgt make-over en heet voortaan MIMOSA",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/shoppingcenter-m2-in-maasmechelen-wordt-open-winkelpark-mimosa/"
+     "v": 240000000,
+     "t": "240 miljoen",
+     "title": "Al tweede dag op rij doden bij voedselbedeling in Nigeria: 21 mensen komen om het leven",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-doden-bij-voedselbedeling-nigeria/"
     }
    },
    "money": {

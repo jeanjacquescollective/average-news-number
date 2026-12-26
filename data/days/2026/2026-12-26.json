@@ -335,6 +335,111 @@
    "first_seen": "2026-12-26T15:16:06+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Problemen met leerplatform Blackboard blijven aanslepen: universiteiten zoeken naar oplossingen voor studenten",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/het-toledo-platform-van-ku-leuven-ondervindt-een-technische-stor/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Twee agenten opgepakt in Brussel, mogelijk voor stelen van in beslag genomen goederen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/2-agenten-opgepakt-in-brussel/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "President Zelensky waarschuwt voor \"massale aanval\" van Rusland voor start van nieuwe jaar",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/president-zelensky-waarschuwt-voor-massale-aanval-van-rusland-~1793644191149/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Twee Belgische piloten redden Belgische met helikopter uit Verdronken Land van Saeftinghe: \"Ze was aangedaan\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/thomas-verhaeghe-saeftinghe-reddingsactie-kerstdag/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Arbeider werd in mijn tuin geslingerd\": kraan raakt hoogspanningslijn van 380 kilovolt in Malderen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/malderen-hoogspanningslijn-arbeidsongeval/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 380,
+     "t": "380"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Al tweede dag op rij doden bij voedselbedeling in Nigeria: 21 mensen komen om het leven",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-doden-bij-voedselbedeling-nigeria/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 21,
+     "t": "21"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "'Mickey Mouse met lange oren': Disney brengt 100 jaar na ontstaan ‘Oswald the lucky Rabbit’ terug",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/disney-oswald-trailer-serie/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "48-jarige man die tweeling van ex-vrouw uit raam gooide in Parijs, riskeert levenslang",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/parijs-verdachte-in-verdenking-gesteld/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 48,
+     "t": "48"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Meer dan 1.100 elektrische Renaults mogen niet meer de weg op wegens brandgevaar",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/renault-waarschuwt-voor-brandrisico-bij-ruim-1-100-auto-s/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 1100,
+     "t": "1.100"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Dieven stelen materiaal van tienduizenden euro's uit brandweerkazerne Meulebeke",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/inbraak-brandweerkazerne-meulebeke/",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
  "articles": [
@@ -1751,6 +1856,423 @@
     {
      "v": 58,
      "t": "58"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJZ4XXRm",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/responsible-young-drivers-roeselare-rijtest/",
+   "title": "Rijtest Responsible Young Drivers in Roeselare lokt 8 kandidaten: \"We brengen op oudejaarsavond dronken bestuurders veilig thuis\"",
+   "published": "2026-12-26T15:37:41+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dEPvvaV",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/parijs-verdachte-in-verdenking-gesteld/",
+   "title": "48-jarige man die tweeling van ex-vrouw uit raam gooide in Parijs, riskeert levenslang",
+   "published": "2026-12-26T16:05:25+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 48,
+     "t": "48"
+    },
+    {
+     "v": 48,
+     "t": "48"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.93pOPVbp3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/inbraak-brandweerkazerne-meulebeke/",
+   "title": "Dieven stelen materiaal van tienduizenden euro's uit brandweerkazerne Meulebeke",
+   "published": "2026-12-26T16:12:52+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.8epkmLaGY",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/enige-parochiekerk-kluisbergen-verliest-misvieringen-kerkfabrie/",
+   "title": "Kerkfabriek Kluisbergen overlegt met bisdom na schrappen van misvieringen: \"Niet iedereen kan naar steden voor mis\"",
+   "published": "2026-12-26T16:18:51+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 55,
+     "t": "55"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWPAAaV7",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/may-aernouts-66-stopt-als-schepen-wuustwezel/",
+   "title": "May Aernouts (66) stopt na 14 jaar als schepen in Wuustwezel: \"Ik ga het groepsgevoel wel missen\"",
+   "published": "2026-12-26T16:35:07+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 66,
+     "t": "66"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ew4ZGe14N",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/malderen-hoogspanningslijn-arbeidsongeval/",
+   "title": "\"Arbeider werd in mijn tuin geslingerd\": kraan raakt hoogspanningslijn van 380 kilovolt in Malderen",
+   "published": "2026-12-26T16:53:42+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 380,
+     "t": "380"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 380,
+     "t": "380"
+    },
+    {
+     "v": 380,
+     "t": "380"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.3Bw4Rkokn",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/disney-oswald-trailer-serie/",
+   "title": "'Mickey Mouse met lange oren': Disney brengt 100 jaar na ontstaan ‘Oswald the lucky Rabbit’ terug",
+   "published": "2026-12-26T17:24:52+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    },
+    {
+     "v": 1927,
+     "t": "1927"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 1928,
+     "t": "1928"
+    },
+    {
+     "v": 1928,
+     "t": "1928"
+    },
+    {
+     "v": 1928,
+     "t": "1928"
+    },
+    {
+     "v": 2006,
+     "t": "2006"
+    },
+    {
+     "v": 2010,
+     "t": "2010"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.bDoaq1PLK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/700-000-euro-politiezone-klm/",
+   "title": "10 extra politiemensen, meer camera's en een drone: politiezone KLM investeert 700.000 euro in 2027",
+   "published": "2026-12-26T17:47:14+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 700000,
+     "t": "700.000"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 700000,
+     "t": "700.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 300000,
+     "t": "300.000"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 27000,
+     "t": "27.000"
+    },
+    {
+     "v": 160000,
+     "t": "160.000"
+    },
+    {
+     "v": 39,
+     "t": "39"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": [
+    {
+     "eur": 700000,
+     "t": "700.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "sentence",
+     "ctx": "10 extra politiemensen, meer camera's en een drone: politiezone KLM investeert 700.000 euro in 2027"
+    },
+    {
+     "eur": 300000,
+     "t": "300.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "title",
+     "ctx": "\"De politiezone voorziet zo 300.000 euro voor bijkomende camera's op 14 locaties."
+    },
+    {
+     "eur": 27000,
+     "t": "27.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "title",
+     "ctx": "Daarnaast wordt 27.000 euro voorzien voor een rollentestbank, waarmee onder meer de snelheid van bromfietsen gecontroleerd kan worden."
+    },
+    {
+     "eur": 160000,
+     "t": "160.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "investeert",
+     "how": "title",
+     "ctx": "\"Er wordt zo 160.000 euro voorzien voor de vernieuwing van het wagenpark, waaronder een nieuw interventievoertuig\", zegt waarnemend burgemeester Jonathan De Valck (N-VA) van Meise."
+    }
+   ]
+  },
+  {
+   "id": "p.JN49EYyZQ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-doden-bij-voedselbedeling-nigeria/",
+   "title": "Al tweede dag op rij doden bij voedselbedeling in Nigeria: 21 mensen komen om het leven",
+   "published": "2026-12-26T19:07:39+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 240000000,
+     "t": "240 miljoen"
+    },
+    {
+     "v": 35000000,
+     "t": "35 miljoen"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.jGkZ78OwK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/2-agenten-opgepakt-in-brussel/",
+   "title": "Twee agenten opgepakt in Brussel, mogelijk voor stelen van in beslag genomen goederen",
+   "published": "2026-12-26T19:40:58+01:00",
+   "first_seen": "2026-12-26T19:58:00+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
     }
    ],
    "money": []
