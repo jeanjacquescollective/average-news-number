@@ -440,6 +440,107 @@
    "first_seen": "2026-12-26T19:58:00+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Problemen met Blackboard duren nog minstens 24 uur: UAntwerpen biedt studenten alternatief voor lesopnames",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/het-toledo-platform-van-ku-leuven-ondervindt-een-technische-stor/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 24,
+     "t": "24"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Pools luchtruim geschonden door \"waarschijnlijk Russische\" drone",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/pools-luchtruim-geschonden-door-waarschijnlijk-russische-drone~1793644191149/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Vrouw wil pakje bezorgen, maar rijdt per ongeluk sporthal in Kortenaken binnen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/waanrode-sporthal-ongeval-schade/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Voor 2e dag op rij moeten wandelaars gered worden uit Verdronken Land van Saeftinghe",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-belgische-wandelaars-met-helikopter-gered-uit-verdronken/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Dodelijk ongeval in Veurne: 68-jarige man botst met wagen tegen gevel",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/dodelijk-ongeval-in-veurne-68-jarige-man-botst-met-wagen-tegen/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 68,
+     "t": "68"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Dodelijke lawine in Zwitserse Alpen: 33-jarige skiër komt om, 18-jarige raakt gewond",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/skier-omgekomen-bij-lawine-in-zwitserland/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 33,
+     "t": "33"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Israëlisch geschut kost 11 mensen, onder wie kind van 12, het leven in Gaza",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/israelisch-geschut-kost-11-mensen-onder-wie-kind-van-12-het-le~1787143375321/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Opnieuw massaal protest tegen Israëlische regering: betogers doorbreken dranghekken en blokkeren snelweg",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-duizenden-mensen-op-straat-in-tel-aviv-tegen-regering-ei/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "'Mickey Mouse met lange oren': Disney brengt 100 jaar na ontstaan 'Oswald the lucky Rabbit' terug",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/disney-oswald-trailer-serie/",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -2273,6 +2374,188 @@
     {
      "v": 2,
      "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.lObZ9ZW5v",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/skier-omgekomen-bij-lawine-in-zwitserland/",
+   "title": "Dodelijke lawine in Zwitserse Alpen: 33-jarige skiër komt om, 18-jarige raakt gewond",
+   "published": "2026-12-26T20:35:41+01:00",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 33,
+     "t": "33"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 33,
+     "t": "33"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 3076,
+     "t": "3.076"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 33,
+     "t": "33"
+    },
+    {
+     "v": 29,
+     "t": "29"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.aDeZKK36A",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-belgische-wandelaars-met-helikopter-gered-uit-verdronken/",
+   "title": "Voor 2e dag op rij moeten wandelaars gered worden uit Verdronken Land van Saeftinghe",
+   "published": "2026-12-26T21:06:04+01:00",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.DYMBeWkLX",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-duizenden-mensen-op-straat-in-tel-aviv-tegen-regering-ei/",
+   "title": "Opnieuw massaal protest tegen Israëlische regering: betogers doorbreken dranghekken en blokkeren snelweg",
+   "published": "2026-12-26T21:45:04+01:00",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 2000,
+     "t": "2.000"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    },
+    {
+     "v": 8000,
+     "t": "8.000"
+    },
+    {
+     "v": 43,
+     "t": "43"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYo8nwMA",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/waanrode-sporthal-ongeval-schade/",
+   "title": "Auto rijdt dwars door deur en muur van sporthal in Kortenaken: brandweer moet gebouw stutten",
+   "published": "2026-12-26T22:55:46+01:00",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20.30"
+    },
+    {
+     "v": 30,
+     "t": "20.30"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.OvkZe4Boy",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/dodelijk-ongeval-in-veurne-68-jarige-man-botst-met-wagen-tegen/",
+   "title": "Dodelijk ongeval in Veurne: 68-jarige man botst met wagen tegen gevel",
+   "published": "2026-12-26T23:28:11+01:00",
+   "first_seen": "2026-12-26T23:45:01+01:00",
+   "numbers": [
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 19,
+     "t": "19.00"
+    },
+    {
+     "v": 0,
+     "t": "19.00"
     }
    ],
    "money": []
