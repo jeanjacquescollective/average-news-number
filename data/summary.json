@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-26T08:12:33+01:00",
+ "updated_at": "2026-12-26T15:16:06+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3301,7 +3301,7 @@
     }
    },
    "articles": {
-    "count": 60,
+    "count": 61,
     "numbers": 585,
     "mean": 29078943.1162,
     "median": 30,
@@ -3583,10 +3583,10 @@
   {
    "date": "2026-12-26",
    "headlines": {
-    "count": 11,
-    "numbers": 11,
-    "mean": 1289.5455,
-    "median": 26,
+    "count": 30,
+    "numbers": 26,
+    "mean": 1091.3846,
+    "median": 19.5,
     "min": {
      "v": 1,
      "t": "1",
@@ -3601,21 +3601,21 @@
     }
    },
    "articles": {
-    "count": 5,
-    "numbers": 107,
-    "mean": 2519.9273,
-    "median": 20,
+    "count": 25,
+    "numbers": 292,
+    "mean": 1549.6514,
+    "median": 19.5,
     "min": {
-     "v": 0.83,
-     "t": "0,83",
-     "title": "Recordaantal faillissementen in 2026: Unizo verwacht ongeveer 11.800 failliete bedrijven",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/unizo/"
+     "v": 0,
+     "t": "0",
+     "title": "Zwaar ski-ongeval houdt Peter Van de Veire weg van Radio 2 Top 2000: \"De berg heeft gewonnen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/peter-van-de-veire-ski-ongeluk/"
     },
     "max": {
-     "v": 29500,
-     "t": "29.500",
-     "title": "Recordaantal faillissementen in 2026: Unizo verwacht ongeveer 11.800 failliete bedrijven",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/unizo/"
+     "v": 39000,
+     "t": "39.000",
+     "title": "Van 20 leegstaande panden naar open winkeldorp: shoppingcenter M2 in Maasmechelen krijgt make-over en heet voortaan MIMOSA",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/shoppingcenter-m2-in-maasmechelen-wordt-open-winkelpark-mimosa/"
     }
    },
    "money": {
