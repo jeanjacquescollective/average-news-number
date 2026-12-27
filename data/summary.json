@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-27T16:44:04+01:00",
+ "updated_at": "2026-12-27T21:11:58+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 62,
-    "numbers": 585,
-    "mean": 29078943.1162,
-    "median": 30,
+    "count": 63,
+    "numbers": 594,
+    "mean": 28638353.6027,
+    "median": 30.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -3629,10 +3629,10 @@
   {
    "date": "2026-12-27",
    "headlines": {
-    "count": 24,
-    "numbers": 11,
-    "mean": 1020.5455,
-    "median": 21,
+    "count": 34,
+    "numbers": 19,
+    "mean": 873.4737,
+    "median": 31,
     "min": {
      "v": 2,
      "t": "Twee",
@@ -3647,15 +3647,15 @@
     }
    },
    "articles": {
-    "count": 26,
-    "numbers": 254,
-    "mean": 1656185.8825,
-    "median": 20.0,
+    "count": 35,
+    "numbers": 325,
+    "mean": 1294518.3605,
+    "median": 16.44,
     "min": {
-     "v": 1,
-     "t": "1",
-     "title": "Een pijnlijke leegte, vliegende knuffel en symbolische ezels: royals verrassen met kerstwensen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/royale-kerstwensen-kaarten-2026/"
+     "v": 0,
+     "t": "0",
+     "title": "Genk en Lommel spelen eerste competitiederby in 8 jaar: laatste duel was in 2018 in de Beker",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/supporters-krc-genk-maken-zich-op-voor-eerste-derby-met-lommel-i/"
     },
     "max": {
      "v": 220000000,
@@ -3665,8 +3665,8 @@
     }
    },
    "money": {
-    "count": 2,
-    "lost": 5000,
+    "count": 3,
+    "lost": 10000,
     "biggest_lost": {
      "eur": 5000,
      "t": "5.000 euro",
@@ -3681,7 +3681,7 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/the-hobbit-veiling/"
     },
     "neutral": 0,
-    "net": 1000
+    "net": -4000
    }
   }
  ]
