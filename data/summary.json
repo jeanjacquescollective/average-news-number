@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-27T09:43:23+01:00",
+ "updated_at": "2026-12-27T16:44:04+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3301,7 +3301,7 @@
     }
    },
    "articles": {
-    "count": 61,
+    "count": 62,
     "numbers": 585,
     "mean": 29078943.1162,
     "median": 30,
@@ -3629,15 +3629,15 @@
   {
    "date": "2026-12-27",
    "headlines": {
-    "count": 10,
-    "numbers": 4,
-    "mean": 1513.75,
-    "median": 25.0,
+    "count": 24,
+    "numbers": 11,
+    "mean": 1020.5455,
+    "median": 21,
     "min": {
-     "v": 5,
-     "t": "5",
-     "title": "Van het beste dat ik heb gelezen: mijn 5 boeken van het jaar",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/beste-boeken-van-het-jaar-ruth-joos-2026/"
+     "v": 2,
+     "t": "Twee",
+     "title": "Twee reddingsacties in 2 dagen: wat maakt het Verdronken Land van Saeftinghe zo verraderlijk?",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/het-verdronken-land-van-saeftinghe-waar-eb-en-vloed-vrij-spel-h/"
     },
     "max": {
      "v": 6000,
@@ -3647,10 +3647,10 @@
     }
    },
    "articles": {
-    "count": 4,
-    "numbers": 68,
-    "mean": 940.2206,
-    "median": 24.0,
+    "count": 26,
+    "numbers": 254,
+    "mean": 1656185.8825,
+    "median": 20.0,
     "min": {
      "v": 1,
      "t": "1",
@@ -3658,15 +3658,21 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/royale-kerstwensen-kaarten-2026/"
     },
     "max": {
-     "v": 6200,
-     "t": "6.200",
-     "title": "Zeldzame 'The Hobbit' afgegeven in Oxfam-boekenwinkel, voor 6.000 euro verkocht op veiling",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/the-hobbit-veiling/"
+     "v": 220000000,
+     "t": "220 miljoen",
+     "title": "Ook banken blijven niet gespaard van cyberdreiging: \"Spreid je geld over verschillende banken en haal wat cash in huis\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/cyberdreiging-bij-banken/"
     }
    },
    "money": {
-    "count": 1,
-    "lost": 0,
+    "count": 2,
+    "lost": 5000,
+    "biggest_lost": {
+     "eur": 5000,
+     "t": "5.000 euro",
+     "title": "Dieven dringen via keldergat café in Eppegem binnen en stelen 5.000 euro aan bingogeld",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/diefstal-huyttebroeck-rubenshof-eppegem-zemst/"
+    },
     "gained": 6000,
     "biggest_gained": {
      "eur": 6000,
@@ -3675,7 +3681,7 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/the-hobbit-veiling/"
     },
     "neutral": 0,
-    "net": 6000
+    "net": 1000
    }
   }
  ]
