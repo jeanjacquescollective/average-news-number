@@ -7,7 +7,431 @@
    "first_seen": "2026-12-27T03:00:07+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Israël voert voor het eerst in halfjaar aanval uit zo dicht bij Beiroet: militaire leider van Hezbollah gedood",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/israel-voert-voor-het-eerst-in-halfjaar-aanval-uit-zo-dicht-bij-~1784611610051/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Opnieuw massaal protest tegen Israëlische regering: 31 agenten gewond, 19 relschoppers opgepakt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-duizenden-mensen-op-straat-in-tel-aviv-tegen-regering-ei/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 19,
+     "t": "19"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Een pijnlijke leegte, vliegende knuffel en symbolische ezels: royals verrassen met kerstwensen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/royale-kerstwensen-kaarten-2026/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "\"Wat is het enige goede uit Westmalle? De bus naar Oostmalle\": hoe de spanning tussen beide dorpen blijft bestaan",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/westmalle-oostmalle-fusie-animositeit-1977/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Zeldzame 'The Hobbit' afgegeven in Oxfam-boekenwinkel, voor 6.000 euro verkocht op veiling",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/the-hobbit-veiling/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [
+    {
+     "v": 6000,
+     "t": "6.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 6000,
+     "t": "6.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Zeldzame 'The Hobbit' afgegeven in Oxfam-boekenwinkel, voor 6.000 euro verkocht op veiling"
+    }
+   ]
+  },
+  {
+   "title": "Van het beste dat ik heb gelezen: mijn 5 boeken van het jaar",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/beste-boeken-van-het-jaar-ruth-joos-2026/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Problemen met Blackboard houden minstens tot vanavond aan: UAntwerpen biedt alternatief voor lesopnames",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/het-toledo-platform-van-ku-leuven-ondervindt-een-technische-stor/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Weer moeten wandelaars gered worden uit Verdronken Land van Saeftinghe, net over grens in Nederland",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-belgische-wandelaars-met-helikopter-gered-uit-verdronken/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Amerikaans leger verplaatst tankvliegtuigen naar Florida, vlak bij Cuba",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/amerikaans-leger-verplaatst-tankvliegtuigen-naar-florida-vlakbi/",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
- "articles": []
+ "articles": [
+  {
+   "id": "p.ZWKqJe9ZR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/royale-kerstwensen-kaarten-2026/",
+   "title": "Een pijnlijke leegte, vliegende knuffel en symbolische ezels: royals verrassen met kerstwensen",
+   "published": "2026-12-27T06:00:00+01:00",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 2015,
+     "t": "2015"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.3BwxK34Eb",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/westmalle-oostmalle-fusie-animositeit-1977/",
+   "title": "\"Wat is het enige goede uit Westmalle? De bus naar Oostmalle\": hoe de spanning tussen beide dorpen blijft bestaan",
+   "published": "2026-12-27T06:15:00+01:00",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 2359,
+     "t": "2.359"
+    },
+    {
+     "v": 596,
+     "t": "596"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 2003,
+     "t": "2003"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1194,
+     "t": "1194"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 1967,
+     "t": "1967"
+    },
+    {
+     "v": 1994,
+     "t": "1994"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.93pXbo7QR",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/beste-boeken-van-het-jaar-ruth-joos-2026/",
+   "title": "Dit zijn mijn 5 favoriete boeken van het jaar",
+   "published": "2026-12-27T06:30:00+01:00",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "one"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "one"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "one"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "one"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 1,
+     "t": "one"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.7nX3DLoap",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/the-hobbit-veiling/",
+   "title": "Zeldzame 'The Hobbit' afgegeven in Oxfam-boekenwinkel, voor 6.000 euro verkocht op veiling",
+   "published": "2026-12-27T09:22:16+01:00",
+   "first_seen": "2026-12-27T09:43:23+01:00",
+   "numbers": [
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 6000,
+     "t": "6.000"
+    },
+    {
+     "v": 1942,
+     "t": "1942"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1500,
+     "t": "1.500"
+    },
+    {
+     "v": 6200,
+     "t": "6.200"
+    },
+    {
+     "v": 1100,
+     "t": "1.100"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": [
+    {
+     "eur": 6000,
+     "t": "6.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "donaties",
+     "how": "article",
+     "ctx": "Zeldzame 'The Hobbit' afgegeven in Oxfam-boekenwinkel, voor 6.000 euro verkocht op veiling"
+    },
+    {
+     "eur": 1100,
+     "t": "1.100 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "geschonken",
+     "how": "sentence",
+     "ctx": "Het boek was aan de Oxfam-boekenwinkel aan Portobello Road in Londen geschonken, samen met vroegere uitgaven van het wereldberoemde 'The Lord Of The Rings' van dezelfde schrijver, die voor bijna 1.100 euro van eigenaar wisselden."
+    }
+   ]
+  }
+ ]
 }

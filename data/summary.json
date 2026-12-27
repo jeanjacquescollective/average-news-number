@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-27T03:00:07+01:00",
+ "updated_at": "2026-12-27T09:43:23+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3629,19 +3629,53 @@
   {
    "date": "2026-12-27",
    "headlines": {
-    "count": 1,
-    "numbers": 0
+    "count": 10,
+    "numbers": 4,
+    "mean": 1513.75,
+    "median": 25.0,
+    "min": {
+     "v": 5,
+     "t": "5",
+     "title": "Van het beste dat ik heb gelezen: mijn 5 boeken van het jaar",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/beste-boeken-van-het-jaar-ruth-joos-2026/"
+    },
+    "max": {
+     "v": 6000,
+     "t": "6.000",
+     "title": "Zeldzame 'The Hobbit' afgegeven in Oxfam-boekenwinkel, voor 6.000 euro verkocht op veiling",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/the-hobbit-veiling/"
+    }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 4,
+    "numbers": 68,
+    "mean": 940.2206,
+    "median": 24.0,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Een pijnlijke leegte, vliegende knuffel en symbolische ezels: royals verrassen met kerstwensen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/royale-kerstwensen-kaarten-2026/"
+    },
+    "max": {
+     "v": 6200,
+     "t": "6.200",
+     "title": "Zeldzame 'The Hobbit' afgegeven in Oxfam-boekenwinkel, voor 6.000 euro verkocht op veiling",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/the-hobbit-veiling/"
+    }
    },
    "money": {
-    "count": 0,
+    "count": 1,
     "lost": 0,
-    "gained": 0,
+    "gained": 6000,
+    "biggest_gained": {
+     "eur": 6000,
+     "t": "6.000 euro",
+     "title": "Zeldzame 'The Hobbit' afgegeven in Oxfam-boekenwinkel, voor 6.000 euro verkocht op veiling",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/the-hobbit-veiling/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 6000
    }
   }
  ]
