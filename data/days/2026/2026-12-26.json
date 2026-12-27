@@ -2559,6 +2559,36 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.Yb5ZB33Vn",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/amerikaans-leger-verplaatst-tankvliegtuigen-naar-florida-vlakbi/",
+   "title": "Amerikaans leger verplaatst tankvliegtuigen naar Florida, vlakbij Cuba",
+   "published": "2026-12-26T23:58:21+01:00",
+   "first_seen": "2026-12-27T03:00:07+01:00",
+   "numbers": [
+    {
+     "v": 24,
+     "t": "24"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 135,
+     "t": "135"
+    },
+    {
+     "v": 46,
+     "t": "46"
+    },
+    {
+     "v": 145,
+     "t": "145"
+    }
+   ],
+   "money": []
   }
  ]
 }

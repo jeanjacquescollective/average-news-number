@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-26T23:45:01+01:00",
+ "updated_at": "2026-12-27T03:00:07+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3601,10 +3601,10 @@
     }
    },
    "articles": {
-    "count": 40,
-    "numbers": 395,
-    "mean": 702215.636,
-    "median": 19,
+    "count": 41,
+    "numbers": 400,
+    "mean": 693438.8656,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -3617,6 +3617,24 @@
      "title": "Al tweede dag op rij doden bij voedselbedeling in Nigeria: 21 mensen komen om het leven",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-doden-bij-voedselbedeling-nigeria/"
     }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "headlines": {
+    "count": 1,
+    "numbers": 0
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
    },
    "money": {
     "count": 0,
