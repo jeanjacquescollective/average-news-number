@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-28T07:08:59+01:00",
+ "updated_at": "2026-12-28T17:56:13+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3301,9 +3301,9 @@
     }
    },
    "articles": {
-    "count": 64,
-    "numbers": 601,
-    "mean": 28304795.8353,
+    "count": 65,
+    "numbers": 611,
+    "mean": 27841542.7136,
     "median": 30,
     "min": {
      "v": 1,
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 108,
-    "numbers": 1046,
-    "mean": 18565206.6789,
-    "median": 22.0,
+    "count": 109,
+    "numbers": 1074,
+    "mean": 18081209.394,
+    "median": 21.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3687,10 +3687,10 @@
   {
    "date": "2026-12-28",
    "headlines": {
-    "count": 10,
-    "numbers": 3,
-    "mean": 38.6667,
-    "median": 50,
+    "count": 27,
+    "numbers": 9,
+    "mean": 246.2222,
+    "median": 4,
     "min": {
      "v": 1,
      "t": "1",
@@ -3698,28 +3698,28 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/iran-een-jaar-na-protesten/"
     },
     "max": {
-     "v": 65,
-     "t": "65",
-     "title": "Scheikundeprofessor Radomir Šaičić (65) van Studentenlijst op weg naar overwinning in Servische presidentsverkiezingen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/presidentsverkiezingen-servie/"
+     "v": 2026,
+     "t": "2026",
+     "title": "Olivia Dean, Pommelien Thijs en Maksim & Babet: deze artiesten domineerden Ultratop in 2026",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/britse-zangeres-olivia-dean-domineert-top-3-van-ultratop-lijst/"
     }
    },
    "articles": {
-    "count": 7,
-    "numbers": 112,
-    "mean": 847909.0107,
-    "median": 33.5,
+    "count": 48,
+    "numbers": 553,
+    "mean": 1633089461.2593,
+    "median": 20,
     "min": {
-     "v": 1,
-     "t": "1",
-     "title": "'Vrede op aarde' toont opvallende uitspraken tijdens begrotingsonderhandelingen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/vrede-op-aarde-mosselen-begrotingsonderhandelingen-bart-de-wever/"
+     "v": 0,
+     "t": "0",
+     "title": "Rellen na KAA Gent - Antwerp in Gent: 5 agenten en 3 stewards lichtgewond",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/vechtpartij-in-gent-tussen-supporters-kaa-gent-en-antwerp-5-age/"
     },
     "max": {
-     "v": 93000000,
-     "t": "93 miljoen",
-     "title": "\"Neen, West-Vlamingen mogen geen nummerplaat met letters G of H weigeren\": waarom je niet zomaar je eigen nummerplaat kan kiezen",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/neen-west-vlamingen-mogen-geen-nummerplaat-met-letters-g-of-h/"
+     "v": 900000000000,
+     "t": "900 miljard",
+     "title": "Cubaanse aanval op VS \"totaal onrealistisch\": \"Trump zoekt vooral een voorwendsel\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/verenigde-staten-cuba-aanval-militaire-basis-havana/"
     }
    },
    "money": {
