@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-27T21:11:58+01:00",
+ "updated_at": "2026-12-28T01:00:00+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3647,10 +3647,10 @@
     }
    },
    "articles": {
-    "count": 35,
-    "numbers": 325,
-    "mean": 1294518.3605,
-    "median": 16.44,
+    "count": 37,
+    "numbers": 340,
+    "mean": 1248884.1946,
+    "median": 18.605,
     "min": {
      "v": 0,
      "t": "0",
@@ -3682,6 +3682,38 @@
     },
     "neutral": 0,
     "net": -4000
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "headlines": {
+    "count": 3,
+    "numbers": 1,
+    "mean": 65.0,
+    "median": 65,
+    "min": {
+     "v": 65,
+     "t": "65",
+     "title": "Scheikundeprofessor Radomir Šaičić (65) van Studentenlijst op weg naar overwinning in Servische presidentsverkiezingen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/presidentsverkiezingen-servie/"
+    },
+    "max": {
+     "v": 65,
+     "t": "65",
+     "title": "Scheikundeprofessor Radomir Šaičić (65) van Studentenlijst op weg naar overwinning in Servische presidentsverkiezingen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/presidentsverkiezingen-servie/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]
