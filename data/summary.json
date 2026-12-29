@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-29T01:56:53+01:00",
+ "updated_at": "2026-12-29T09:07:07+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3705,10 +3705,10 @@
     }
    },
    "articles": {
-    "count": 63,
-    "numbers": 653,
-    "mean": 1382999645.7172,
-    "median": 20,
+    "count": 64,
+    "numbers": 666,
+    "mean": 1356004159.0801,
+    "median": 20.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -3733,10 +3733,10 @@
   {
    "date": "2026-12-29",
    "headlines": {
-    "count": 10,
-    "numbers": 6,
-    "mean": 7.0,
-    "median": 4.5,
+    "count": 21,
+    "numbers": 12,
+    "mean": 196.25,
+    "median": 13.5,
     "min": {
      "v": 2,
      "t": "2",
@@ -3744,15 +3744,29 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/woonblok-in-leverkusen-stort-in-11-mensen-vermist/"
     },
     "max": {
-     "v": 17,
-     "t": "17",
-     "title": "Franse jongen van 17 omgekomen bij botsing met vrachtwagen op N8 in Alveringem",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/franse-jongen-van-17-jaar-omgekomen-ongeval-hoogstade-alveringem/"
+     "v": 2027,
+     "t": "2027",
+     "title": "Nieuwe verkeersbelasting, elektrische taxi's en hogere vliegtaks: dit verandert voor jouw mobiliteit in 2027",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/nieuw-mobiliteit-2027/"
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 17,
+    "numbers": 354,
+    "mean": 604209669.4076,
+    "median": 50.0,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "50 jaar na de fusie van Houthulst: \"Geen vijandigheid meer tussen deelgemeenten, wel trots\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/50-jaar-na-de-fusie-van-houthulst-geen-vijandigheid-tussen-de/"
+    },
+    "max": {
+     "v": 200000000000,
+     "t": "200 miljard",
+     "title": "Van 'vrouwelijke Steve Jobs' tot gevangene in Texas:\nElizabeth Holmes probeert veroordeling ongedaan te maken",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/holmes-elizabeth-hoorzitting-hoe-zat-de-zaak-ineen-documentaire/"
+    }
    },
    "money": {
     "count": 0,
