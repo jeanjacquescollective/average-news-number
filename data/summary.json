@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-28T17:56:13+01:00",
+ "updated_at": "2026-12-29T01:56:53+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 130,
-    "numbers": 1507,
-    "mean": 168580763.2719,
-    "median": 16,
+    "count": 131,
+    "numbers": 1534,
+    "mean": 165613571.5852,
+    "median": 16.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3705,9 +3705,9 @@
     }
    },
    "articles": {
-    "count": 48,
-    "numbers": 553,
-    "mean": 1633089461.2593,
+    "count": 63,
+    "numbers": 653,
+    "mean": 1382999645.7172,
     "median": 20,
     "min": {
      "v": 0,
@@ -3721,6 +3721,38 @@
      "title": "Cubaanse aanval op VS \"totaal onrealistisch\": \"Trump zoekt vooral een voorwendsel\"",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/verenigde-staten-cuba-aanval-militaire-basis-havana/"
     }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "headlines": {
+    "count": 10,
+    "numbers": 6,
+    "mean": 7.0,
+    "median": 4.5,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "Appartementsgebouw in Leverkusen stort in: 2 doden, 4 gewonden en nog 10 vermisten",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/woonblok-in-leverkusen-stort-in-11-mensen-vermist/"
+    },
+    "max": {
+     "v": 17,
+     "t": "17",
+     "title": "Franse jongen van 17 omgekomen bij botsing met vrachtwagen op N8 in Alveringem",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/franse-jongen-van-17-jaar-omgekomen-ongeval-hoogstade-alveringem/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
    },
    "money": {
     "count": 0,

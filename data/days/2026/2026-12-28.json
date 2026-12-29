@@ -981,6 +981,32 @@
    "money": []
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/duizenden-cubanen-protesteren-aan-amerikaanse-ambassade-hier-g~1798441911728/",
+   "title": "LIVE Duizenden Cubanen protesteren aan Amerikaanse ambassade: \"Hier geeft niemand zich over\"",
+   "published": "2026-12-28T08:19:34+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 1000,
+     "t": "duizend"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
    "id": "p.XEV8OBj6G",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/vechtpartij-in-gent-tussen-supporters-kaa-gent-en-antwerp-5-age/",
    "title": "Rellen na KAA Gent - Antwerp in Gent: 5 agenten en 3 stewards lichtgewond",
@@ -3114,6 +3140,539 @@
      "ctx": "Intussen kon de politie meer dan 114.000 euro recupereren."
     }
    ]
+  },
+  {
+   "id": "p.dLRj5NKxP",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/stad-genk-tekent-samen-met-samana-als-eerste-in-limburg-charter/",
+   "title": "Stad Genk tekent als eerste in Limburg charter van Samana tegen eenzaamheid: \"Mensen met zorgnood extra kwetsbaar\"",
+   "published": "2026-12-28T17:59:06+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 55,
+     "t": "55"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.QAbMoGRxp",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/hespense-berg-windmolens-negatief-advies-landen-linter/",
+   "title": "Na veel protest: ook Landen en Linter zeggen nee tegen omstreden windturbines op Hespense Berg",
+   "published": "2026-12-28T18:18:07+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1200,
+     "t": "1.200"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 1693,
+     "t": "1693"
+    },
+    {
+     "v": 1793,
+     "t": "1793"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.w70dMY98J",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/diegem-50e-editie-cross/",
+   "title": "Diegem Cross klaar voor 50e editie, met \"popidool\" Wout van Aert aan de start: \"Ticketverkoop loopt als een trein\"",
+   "published": "2026-12-28T18:58:13+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 15000,
+     "t": "15.000"
+    },
+    {
+     "v": 20000,
+     "t": "20.000"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mlW0DYa",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/waregem-werken-hinder-jozef-duthoystraat-starten-januari/",
+   "title": "Hinder verwacht door aanleg nieuwe drinkwaterleiding in straat richting Expresweg in Waregem",
+   "published": "2026-12-28T19:00:29+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.M9mlkqJm3",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/meldingen-vuurwerk-lange-munte-kortrijk/",
+   "title": "Buurt in Kortrijk al dagenlang opgeschrikt door vuurwerk: \"We hebben al heel wat jongeren geïdentificeerd\"",
+   "published": "2026-12-28T20:00:03+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 23,
+     "t": "23.30"
+    },
+    {
+     "v": 30,
+     "t": "23.30"
+    },
+    {
+     "v": 0,
+     "t": "00.30"
+    },
+    {
+     "v": 30,
+     "t": "00.30"
+    },
+    {
+     "v": 23,
+     "t": "23.30"
+    },
+    {
+     "v": 30,
+     "t": "23.30"
+    },
+    {
+     "v": 0,
+     "t": "00.30"
+    },
+    {
+     "v": 30,
+     "t": "00.30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1d6vM3OE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/boutersem-trage-weg-leuvensesteenweg/",
+   "title": "Boutersem koopt grond voor trage weg naar basisschool De Notelaar",
+   "published": "2026-12-28T20:00:05+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 460,
+     "t": "460"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 260,
+     "t": "260"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.jGk6Pk1Lk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/amerikaanse-aanval-op-cuba-zet-europese-gasmarkt-op-scherp-cruc/",
+   "title": "Amerikaanse aanval op Cuba zet Europese gasmarkt op scherp: cruciale LNG-routes liggen vlak voor Cubaanse kust",
+   "published": "2026-12-28T20:05:48+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 95,
+     "t": "95"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3.5,
+     "t": "3,5"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 90,
+     "t": "90"
+    },
+    {
+     "v": 95,
+     "t": "95"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 63.6,
+     "t": "63,60"
+    },
+    {
+     "v": 65.66,
+     "t": "65,66"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 3.2,
+     "t": "3,2"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    }
+   ],
+   "money": [
+    {
+     "eur": 63.6,
+     "t": "63,60 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "duurder",
+     "how": "article",
+     "ctx": "De Nederlandse TTF-gasprijs, de belangrijkste referentieprijs voor aardgas in Europa, stond aanvankelijk licht lager dan gisteren, rond 63,60 euro per megawattuur."
+    }
+   ]
+  },
+  {
+   "id": "p.0YpLaD4PM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/antwerpen-aanslagen-jongeren-sociale-media-nederland-explosies-p/",
+   "title": "Parket ziet link tussen 4 aanslagen in Antwerpen: jongeren worden via sociale media overhaald",
+   "published": "2026-12-28T20:13:48+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pW5LRW6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/eline-de-munck-deelt-beelden-van-winkeldiefstal/",
+   "title": "Eline De Munck deelt beelden van\nwinkeldiefstal en vraagt betere bescherming voor ondernemers",
+   "published": "2026-12-28T20:32:04+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2015,
+     "t": "2015"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 194000,
+     "t": "194.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.bDoxj4ajM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/brandweer-brussel-vuurwerk-rontgenfoto-waarschuwing/",
+   "title": "Brusselse brandweer waarschuwt voor vuurwerkletsels met röntgenfoto's en vraagt om elke overtreding te melden",
+   "published": "2026-12-28T20:46:55+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 72,
+     "t": "72"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.QAbMLxa49",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/franse-jongen-van-17-jaar-omgekomen-ongeval-hoogstade-alveringem/",
+   "title": "Franse jongen van 17 omgekomen bij botsing met vrachtwagen op N8 in Alveringem",
+   "published": "2026-12-28T21:00:33+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.Yb5WO0A14",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/cinema-palace-in-brussel-ontruimd/",
+   "title": "Cinema Palace in Brussel ontruimd: oproep voor gaslek blijkt vals alarm",
+   "published": "2026-12-28T21:10:32+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pWjQYYv",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/inagro-cyberaanval/",
+   "title": "Land- en tuinbouworganisatie Inagro uit Roeselare meldt cyberincident",
+   "published": "2026-12-28T21:24:16+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.xZYeM8A7N",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/cuba-aanval-vs-vraag-en-antwoord/",
+   "title": "\"Prikactie om regime weg te krijgen\": 5 vragen over \"volledig illegale\" Amerikaanse aanval op Cuba",
+   "published": "2026-12-28T21:40:16+01:00",
+   "first_seen": "2026-12-29T01:56:53+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 35,
+     "t": "35"
+    },
+    {
+     "v": 32,
+     "t": "32"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    }
+   ],
+   "money": []
   }
  ]
 }
