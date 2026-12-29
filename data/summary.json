@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-29T09:07:07+01:00",
+ "updated_at": "2026-12-29T17:31:54+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 131,
-    "numbers": 1534,
-    "mean": 165613571.5852,
-    "median": 16.0,
+    "count": 132,
+    "numbers": 1537,
+    "mean": 165290318.0506,
+    "median": 16,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3301,7 +3301,7 @@
     }
    },
    "articles": {
-    "count": 65,
+    "count": 66,
     "numbers": 611,
     "mean": 27841542.7136,
     "median": 30,
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 109,
-    "numbers": 1074,
-    "mean": 18081209.394,
-    "median": 21.0,
+    "count": 110,
+    "numbers": 1107,
+    "mean": 17542216.5376,
+    "median": 21,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3705,9 +3705,9 @@
     }
    },
    "articles": {
-    "count": 64,
-    "numbers": 666,
-    "mean": 1356004159.0801,
+    "count": 65,
+    "numbers": 682,
+    "mean": 1324191746.7278,
     "median": 20.0,
     "min": {
      "v": 0,
@@ -3733,10 +3733,10 @@
   {
    "date": "2026-12-29",
    "headlines": {
-    "count": 21,
-    "numbers": 12,
-    "mean": 196.25,
-    "median": 13.5,
+    "count": 43,
+    "numbers": 19,
+    "mean": 142.3158,
+    "median": 10,
     "min": {
      "v": 2,
      "t": "2",
@@ -3751,15 +3751,15 @@
     }
    },
    "articles": {
-    "count": 17,
-    "numbers": 354,
-    "mean": 604209669.4076,
-    "median": 50.0,
+    "count": 63,
+    "numbers": 731,
+    "mean": 293264178.7572,
+    "median": 27,
     "min": {
-     "v": 1,
-     "t": "1",
-     "title": "50 jaar na de fusie van Houthulst: \"Geen vijandigheid meer tussen deelgemeenten, wel trots\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/50-jaar-na-de-fusie-van-houthulst-geen-vijandigheid-tussen-de/"
+     "v": 0,
+     "t": "08.00",
+     "title": "Voor het werk nog even baantjes trekken: Pelt start proefproject rond vroegzwemmen",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/gemeente-pelt-en-lago-pelt-dommelslag-zetten-in-op-vroegzwemmen/"
     },
     "max": {
      "v": 200000000000,
@@ -3769,11 +3769,17 @@
     }
    },
    "money": {
-    "count": 0,
-    "lost": 0,
+    "count": 1,
+    "lost": 300,
+    "biggest_lost": {
+     "eur": 300,
+     "t": "300 euro",
+     "title": "Oplichters viseren restaurantreservaties voor oudjaar: \"300 euro betalen om uw boeking te bevestigen\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/valse-berichten-restaurants-voorschot/"
+    },
     "gained": 0,
     "neutral": 0,
-    "net": 0
+    "net": -300
    }
   }
  ]
