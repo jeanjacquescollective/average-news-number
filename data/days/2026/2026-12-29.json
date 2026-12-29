@@ -402,6 +402,148 @@
    "first_seen": "2026-12-29T17:31:54+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Allerlaatste poging én \"voorbode van heel lelijke campagne\"? Carl Devos analyseert 'nee' van Vooruit",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/carl-devos-over-nee-van-vooruit/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Oudere vrouw overleden na zwaar ongeval in Steenhuffel, 3 anderen gewond",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/auto-rijdt-in-gracht-na-botsing-in-steenhuffel-4-gewonden-2-in/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Een stukje Doggerland op het strand: onze stranden worden mogelijk opgehoogd met fossielrijk zand",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/onderzoek-naar-fossielrijk-zand-zeebrugge-voor-toekomstige-stran/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Argentinië biedt staatsburgerschap aan voor investering van minimaal 500.000 dollar",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/argentinie-staatsburgerschap-voor-rijken/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 500000,
+     "t": "500.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 430000,
+     "t": "500.000 dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "Argentinië biedt staatsburgerschap aan voor investering van minimaal 500.000 dollar"
+    }
+   ]
+  },
+  {
+   "title": "Zelensky waarschuwt voor mogelijk \"extreem moeilijke\" nacht en dag voordat nieuwjaarsbestand ingaat",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/zelensky-waarschuwt-voor-mogelijk-extreem-moeilijke-nacht-en-d~1793644191149/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Ongeluk of doelbewuste operatie? Experten twijfelen aan Poetins uitleg over kruisraket boven Finland",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/poetin-rusland-raket-finland-excuses-ongeluk-of-niet/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Onderzoek naar onduidelijk overlijden van vrouw (42) in Gent",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/onderzoek-naar-onduidelijk-overlijden-van-vrouw-42-in-gent/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 42,
+     "t": "42"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Peter Van de Veire deelt foto’s na succesvolle operatie na zijn ski-ongeval",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/peter-van-de-veire-na-ski-ongeval/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Gezinnen in Meise vieren nu al Nieuwjaar om op 31 december bij hun paarden te zijn: \"Bang voor vuurwerk\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/gezinnen-in-meise-vieren-nu-al-nieuwjaar-om-op-31-december-bij-h/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 31,
+     "t": "31"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Al 4 doden na instorting appartementsgebouw in Duitsland, politie onderzoekt mogelijk kwaad opzet",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/instorting-appartementsgebouw-leverkusen-verdachte-geidentificee/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Roeselaarse persfotograaf Stefaan Beel (68) gaat na 44 jaar met pensioen: \"Het tofste beroep ter wereld\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/roeselare-persfotograaf-stefan-beel-pensioen/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 44,
+     "t": "44"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"De pomp draait en werkt\": astronauten herstellen koelsysteem ruimtestation ISS na derde poging",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/ruimtewandeling-herstel-koelsysteem-iss/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Onderzoek moord Claudia Van Der Stichelen afgerond, verdachte blijft aangehouden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/onderzoek-moord-claudia-van-der-stichelen-afgerond-verdachte-bl/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Guterres roept VS en Cuba tijdens speciale VN-Veiligheidsraad op tot maximale terughoudendheid",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/guterres-roept-vs-en-cuba-tijdens-speciale-vnveiligheidsraad-op~1798441911728/",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
   }
  ],
  "articles": [
@@ -4364,6 +4506,815 @@
     {
      "v": 1000000,
      "t": "een miljoen"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqO1w4P0x",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/nederlands-defensiebedrijf-destinus-wordt-niet-vervolgd-voor-mog/",
+   "title": "Nederlands defensiebedrijf Destinus niet vervolgd voor mogelijke betrokkenheid bij oorlog in Oekraïne",
+   "published": "2026-12-29T17:31:53+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.ZWKmmP3lx",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/onderzoek-naar-fossielrijk-zand-zeebrugge-voor-toekomstige-stran/",
+   "title": "Een stukje Doggerland op het strand: onze stranden worden mogelijk opgehoogd met fossielrijk zand",
+   "published": "2026-12-29T17:35:50+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 55,
+     "t": "55"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 55,
+     "t": "55"
+    },
+    {
+     "v": 9000,
+     "t": "9.000"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 2029,
+     "t": "2029"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.aDeqwX80O",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/poetin-rusland-raket-finland-excuses-ongeluk-of-niet/",
+   "title": "Ongeluk of doelbewuste operatie? Experten twijfelen aan Poetins uitleg over kruisraket boven Finland",
+   "published": "2026-12-29T17:49:36+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    },
+    {
+     "v": 101,
+     "t": "101"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 45,
+     "t": "45"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1997,
+     "t": "1997"
+    },
+    {
+     "v": 380,
+     "t": "380"
+    },
+    {
+     "v": 630,
+     "t": "630"
+    },
+    {
+     "v": 101,
+     "t": "101"
+    },
+    {
+     "v": 700,
+     "t": "700"
+    },
+    {
+     "v": 750,
+     "t": "750"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.43pWybNq5",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/carl-devos-over-nee-van-vooruit/",
+   "title": "Allerlaatste poging én \"voorbode van heel lelijke campagne\"? Carl Devos analyseert 'nee' van Vooruit",
+   "published": "2026-12-29T19:02:53+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "id": "p.qENnWo39V",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/instorting-appartementsgebouw-leverkusen-verdachte-geidentificee/",
+   "title": "Al 4 doden na instorting appartementsgebouw in Duitsland, politie onderzoekt mogelijk kwaad opzet",
+   "published": "2026-12-29T19:04:40+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.kQOpeb7nW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/gezinnen-in-meise-vieren-nu-al-nieuwjaar-om-op-31-december-bij-h/",
+   "title": "Gezinnen in Meise vieren nu al Nieuwjaar om op 31 december bij hun paarden te zijn: \"Bang voor vuurwerk\"",
+   "published": "2026-12-29T19:11:10+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1,
+     "t": "Eén"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.7nXkqjPa6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/anderlecht-verbiedt-verkoop-van-ammoniak-in-kuregem-om-crackgebr/",
+   "title": "Anderlecht verbiedt verkoop van ammoniak in Kuregem om crackgebruik in te dijken",
+   "published": "2026-12-29T19:12:00+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": [
+    {
+     "eur": 500,
+     "t": "500 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "Boete",
+     "how": "sentence",
+     "ctx": "Boete tot 500 euro"
+    }
+   ]
+  },
+  {
+   "id": "p.PqO1MjG0e",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/ruimtewandeling-herstel-koelsysteem-iss/",
+   "title": "\"De pomp draait en werkt\": astronauten herstellen koelsysteem ruimtestation ISS na derde poging",
+   "published": "2026-12-29T19:19:33+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "5.30"
+    },
+    {
+     "v": 30,
+     "t": "5.30"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5.5,
+     "t": "5,5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWnkv5y1",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/heropening-noordzeeaquarium-oostende/",
+   "title": "Voormalig Noordzeeaquarium in Oostende heropent in februari als brasserie 'De Garnaalmijn' na grote vertraging",
+   "published": "2026-12-29T19:31:09+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 1958,
+     "t": "1958"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.y31oMD8ja",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/vismijn-nieuwpoort-meer-omzet-minder-garnaal/",
+   "title": "Opnieuw meer vis verhandeld in vismijn van Nieuwpoort, wel pak minder garnalen",
+   "published": "2026-12-29T20:03:07+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 305,
+     "t": "305"
+    },
+    {
+     "v": 25,
+     "t": "25"
+    },
+    {
+     "v": 2000000,
+     "t": "2 miljoen"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2024,
+     "t": "2024"
+    },
+    {
+     "v": 265,
+     "t": "265"
+    },
+    {
+     "v": 280,
+     "t": "280"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 300,
+     "t": "300"
+    },
+    {
+     "v": 305,
+     "t": "305"
+    },
+    {
+     "v": 2000000,
+     "t": "2 miljoen"
+    },
+    {
+     "v": 50000,
+     "t": "50.000"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 75,
+     "t": "75"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    }
+   ],
+   "money": [
+    {
+     "eur": 2000000,
+     "t": "2 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verlies",
+     "how": "article",
+     "ctx": "Dat is 25 ton meer dan vorig jaar, goed voor ruim 2 miljoen euro."
+    },
+    {
+     "eur": 50000,
+     "t": "50.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "verlies",
+     "how": "article",
+     "ctx": "Dat is 50.000 euro meer dan in 2025."
+    }
+   ]
+  },
+  {
+   "id": "p.LNWnXpV4E",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/onderzoek-moord-claudia-van-der-stichelen-afgerond-verdachte-bl/",
+   "title": "Onderzoek moord Claudia Van Der Stichelen afgerond, verdachte blijft aangehouden",
+   "published": "2026-12-29T20:08:40+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 72,
+     "t": "72"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 2023,
+     "t": "2023"
+    },
+    {
+     "v": 13,
+     "t": "13.15"
+    },
+    {
+     "v": 15,
+     "t": "13.15"
+    },
+    {
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 71,
+     "t": "71"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.6Kp3bDeqK",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/paul-jorion-80-die-financiele-crisis-in-2008-voorspelde-over/",
+   "title": "Paul Jorion (80) overleden, Belg die financiële crisis in 2008 voorspelde",
+   "published": "2026-12-29T20:18:38+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 2008,
+     "t": "2008"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 2008,
+     "t": "2008"
+    },
+    {
+     "v": 2007,
+     "t": "2007"
+    },
+    {
+     "v": 2015,
+     "t": "2015"
+    },
+    {
+     "v": 1998,
+     "t": "1998"
+    },
+    {
+     "v": 2007,
+     "t": "2007"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.dLRjxo6AP",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/auto-rijdt-in-gracht-na-botsing-in-steenhuffel-4-gewonden-2-in/",
+   "title": "Oudere vrouw overleden na zwaar ongeval in Steenhuffel, 3 anderen gewond",
+   "published": "2026-12-29T20:19:56+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.5wamOwbbm",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/vynova-meerdere-kandidaat-overnemers-206-werknemers-aan-de-slag/",
+   "title": "Curatoren Vynova willen overgebleven 206 werknemers maand langer houden, extra kandidaat-overnemers bijgekomen",
+   "published": "2026-12-29T20:33:00+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 206,
+     "t": "206"
+    },
+    {
+     "v": 206,
+     "t": "206"
+    },
+    {
+     "v": 206,
+     "t": "206"
+    },
+    {
+     "v": 206,
+     "t": "206"
+    },
+    {
+     "v": 206,
+     "t": "206"
+    },
+    {
+     "v": 206,
+     "t": "206"
+    },
+    {
+     "v": 206,
+     "t": "206"
+    },
+    {
+     "v": 206,
+     "t": "206"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.DYMEyQOJw",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/roeselare-persfotograaf-stefan-beel-pensioen/",
+   "title": "Roeselaarse persfotograaf Stefaan Beel (68) gaat na 44 jaar met pensioen: \"Het tofste beroep ter wereld\"",
+   "published": "2026-12-29T20:35:30+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 44,
+     "t": "44"
+    },
+    {
+     "v": 44,
+     "t": "44"
+    },
+    {
+     "v": 44,
+     "t": "44"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.aDeqJPpoO",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/argentinie-staatsburgerschap-voor-rijken/",
+   "title": "500.000 dollar voor 'gouden paspoort': wie staatskas spekt, krijgt sneller staatsburgerschap in Argentinië",
+   "published": "2026-12-29T20:38:29+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 500000,
+     "t": "500.000"
+    },
+    {
+     "v": 500000,
+     "t": "500.000"
+    },
+    {
+     "v": 470000,
+     "t": "470.000"
+    },
+    {
+     "v": 350000,
+     "t": "350.000"
+    },
+    {
+     "v": 500000,
+     "t": "500.000"
+    },
+    {
+     "v": 1000000,
+     "t": "1 miljoen"
+    },
+    {
+     "v": 940000,
+     "t": "940.000"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 140,
+     "t": "140"
+    },
+    {
+     "v": 400000,
+     "t": "400.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 430000,
+     "t": "500.000 dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "sentence",
+     "ctx": "500.000 dollar voor 'gouden paspoort': wie staatskas spekt, krijgt sneller staatsburgerschap in Argentinië"
+    },
+    {
+     "eur": 301000,
+     "t": "350.000 dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "investering",
+     "how": "sentence",
+     "ctx": "Toen was er nog sprake van een minimale investering van 350.000 dollar."
+    },
+    {
+     "eur": 860000,
+     "t": "1 miljoen dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "waarde",
+     "how": "sentence",
+     "ctx": "Er is ook nog een andere route naar sneller staatsburgerschap: de aankoop van overheidsobligaties ter waarde van minimaal 1 miljoen dollar (ruim 940.000 euro)."
+    },
+    {
+     "eur": 344000,
+     "t": "400.000 dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "title",
+     "ctx": "Turkije bijvoorbeeld biedt het staatsburgerschap aan aan mensen die voor minimaal 400.000 dollar vastgoed aankopen."
+    }
+   ]
+  },
+  {
+   "id": "p.Nv3wK78Vl",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/onderzoek-naar-onduidelijk-overlijden-van-vrouw-42-in-gent/",
+   "title": "Onderzoek naar onduidelijk overlijden van vrouw (42) in Gent",
+   "published": "2026-12-29T21:42:49+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 42,
+     "t": "42"
+    },
+    {
+     "v": 42,
+     "t": "42"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.E1dwDxOeW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/steekpartij-op-sint-jansplein-in-antwerpen/",
+   "title": "Man naar ziekenhuis gebracht na steekpartij op Sint-Jansplein in Antwerpen",
+   "published": "2026-12-29T21:44:28+01:00",
+   "first_seen": "2026-12-29T23:23:43+01:00",
+   "numbers": [
+    {
+     "v": 19,
+     "t": "19.30"
+    },
+    {
+     "v": 30,
+     "t": "19.30"
     }
    ],
    "money": []

@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-29T17:31:54+01:00",
+ "updated_at": "2026-12-29T23:23:43+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3705,10 +3705,10 @@
     }
    },
    "articles": {
-    "count": 65,
-    "numbers": 682,
-    "mean": 1324191746.7278,
-    "median": 20.0,
+    "count": 66,
+    "numbers": 698,
+    "mean": 1293837783.0793,
+    "median": 18.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -3733,10 +3733,10 @@
   {
    "date": "2026-12-29",
    "headlines": {
-    "count": 43,
-    "numbers": 19,
-    "mean": 142.3158,
-    "median": 10,
+    "count": 57,
+    "numbers": 26,
+    "mean": 19342.1538,
+    "median": 13.5,
     "min": {
      "v": 2,
      "t": "2",
@@ -3744,17 +3744,17 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/woonblok-in-leverkusen-stort-in-11-mensen-vermist/"
     },
     "max": {
-     "v": 2027,
-     "t": "2027",
-     "title": "Nieuwe verkeersbelasting, elektrische taxi's en hogere vliegtaks: dit verandert voor jouw mobiliteit in 2027",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/nieuw-mobiliteit-2027/"
+     "v": 500000,
+     "t": "500.000",
+     "title": "Argentinië biedt staatsburgerschap aan voor investering van minimaal 500.000 dollar",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/argentinie-staatsburgerschap-voor-rijken/"
     }
    },
    "articles": {
-    "count": 63,
-    "numbers": 731,
-    "mean": 293264178.7572,
-    "median": 27,
+    "count": 81,
+    "numbers": 872,
+    "mean": 245854234.9335,
+    "median": 30.0,
     "min": {
      "v": 0,
      "t": "08.00",
@@ -3769,7 +3769,7 @@
     }
    },
    "money": {
-    "count": 1,
+    "count": 2,
     "lost": 300,
     "biggest_lost": {
      "eur": 300,
@@ -3777,9 +3777,15 @@
      "title": "Oplichters viseren restaurantreservaties voor oudjaar: \"300 euro betalen om uw boeking te bevestigen\"",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/valse-berichten-restaurants-voorschot/"
     },
-    "gained": 0,
+    "gained": 430000,
+    "biggest_gained": {
+     "eur": 430000,
+     "t": "500.000 dollar",
+     "title": "Argentinië biedt staatsburgerschap aan voor investering van minimaal 500.000 dollar",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/argentinie-staatsburgerschap-voor-rijken/"
+    },
     "neutral": 0,
-    "net": -300
+    "net": 429700
    }
   }
  ]
