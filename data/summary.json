@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-30T03:55:27+01:00",
+ "updated_at": "2026-12-30T11:30:45+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,9 +2273,9 @@
     }
    },
    "articles": {
-    "count": 132,
-    "numbers": 1537,
-    "mean": 165290318.0506,
+    "count": 133,
+    "numbers": 1539,
+    "mean": 165075515.827,
     "median": 16,
     "min": {
      "v": -6,
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 66,
-    "numbers": 611,
-    "mean": 27841542.7136,
-    "median": 30,
+    "count": 67,
+    "numbers": 620,
+    "mean": 27437391.3984,
+    "median": 28.5,
     "min": {
      "v": 1,
      "t": "1",
@@ -3705,9 +3705,9 @@
     }
    },
    "articles": {
-    "count": 66,
-    "numbers": 698,
-    "mean": 1293837783.0793,
+    "count": 67,
+    "numbers": 714,
+    "mean": 1264844221.163,
     "median": 18.0,
     "min": {
      "v": 0,
@@ -3791,19 +3791,59 @@
   {
    "date": "2026-12-30",
    "headlines": {
-    "count": 1,
-    "numbers": 0
+    "count": 20,
+    "numbers": 13,
+    "mean": 95589.1538,
+    "median": 10,
+    "min": {
+     "v": 2,
+     "t": "2",
+     "title": "Moskee in Maasmechelen haalt in amper 2 dagen 840.000 euro op met benefiet: \"We hebben geweend\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/tevhid-moskee-in-maasmechelen-haalt-840-000-euro-op-met-benefiet/"
+    },
+    "max": {
+     "v": 840000,
+     "t": "840.000",
+     "title": "Moskee in Maasmechelen haalt in amper 2 dagen 840.000 euro op met benefiet: \"We hebben geweend\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/tevhid-moskee-in-maasmechelen-haalt-840-000-euro-op-met-benefiet/"
+    }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 24,
+    "numbers": 296,
+    "mean": 262958.4601,
+    "median": 35.0,
+    "min": {
+     "v": 0,
+     "t": "0",
+     "title": "Van hogere facturen tot extra steun voor renovaties: dit verandert er voor wonen en (ver)bouwen in 2027",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/dit-verandert-er-voor-wonen-en-ver-bouwen-in-2027/"
+    },
+    "max": {
+     "v": 66000000,
+     "t": "66 miljoen",
+     "title": "Van hogere facturen tot extra steun voor renovaties: dit verandert er voor wonen en (ver)bouwen in 2027",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/dit-verandert-er-voor-wonen-en-ver-bouwen-in-2027/"
+    }
    },
    "money": {
-    "count": 0,
-    "lost": 0,
-    "gained": 0,
+    "count": 2,
+    "lost": 400000,
+    "biggest_lost": {
+     "eur": 400000,
+     "t": "400.000 euro",
+     "title": "Woningmarkt koelt fors af, maar huis kost voor het eerst meer dan 400.000 euro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/vastgoedbarometer-afkoeling/"
+    },
+    "gained": 840000,
+    "biggest_gained": {
+     "eur": 840000,
+     "t": "840.000 euro",
+     "title": "Moskee in Maasmechelen haalt in amper 2 dagen 840.000 euro op met benefiet: \"We hebben geweend\"",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/tevhid-moskee-in-maasmechelen-haalt-840-000-euro-op-met-benefiet/"
+    },
     "neutral": 0,
-    "net": 0
+    "net": 440000
    }
   }
  ]
