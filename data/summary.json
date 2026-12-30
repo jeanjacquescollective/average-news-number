@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-30T18:59:29+01:00",
+ "updated_at": "2026-12-31T00:31:46+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 111,
-    "numbers": 1112,
-    "mean": 17463345.0181,
-    "median": 21.0,
+    "count": 112,
+    "numbers": 1125,
+    "mean": 17261553.529,
+    "median": 21,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3809,10 +3809,10 @@
     }
    },
    "articles": {
-    "count": 67,
-    "numbers": 723,
-    "mean": 25918331.8145,
-    "median": 30,
+    "count": 75,
+    "numbers": 802,
+    "mean": 51961986.6532,
+    "median": 31.0,
     "min": {
      "v": -45,
      "t": "-45",
@@ -3820,10 +3820,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/criminaliteit-op-openbaar-vervoer-in-brussel-daalt-met-ruim-15-p/"
     },
     "max": {
-     "v": 9100000000,
-     "t": "9,1 miljard",
-     "title": "Recordjaar voor kunstveilingen: deze 10 werken brachten de hoogste bedragen op",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/kunst-veilingen-records-2026-van-gogh-pollock-cezanne-brancusi-r/"
+     "v": 18000000000,
+     "t": "18 miljard",
+     "title": "Moederbedrijf Snapchat treft schikking voor half miljard dollar en belooft betere bescherming voor tieners",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/moederbedrijf-snapchat-treft-schikking-voor-half-miljard-dollar/"
     }
    },
    "money": {
@@ -3844,6 +3844,50 @@
     },
     "neutral": 0,
     "net": 440000
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "headlines": {
+    "count": 8,
+    "numbers": 6,
+    "mean": 83466713.5,
+    "median": 88.5,
+    "min": {
+     "v": 48,
+     "t": "48",
+     "title": "Nieuwjaarsbestand van 48 uur gaat in: houdt staakt-het-vuren tussen Rusland en Oekraïne stand?",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/nieuwjaarsbestand-van-48-uur-gaat-in-houdt-staakthetvuren-tus~1793644191149/"
+    },
+    "max": {
+     "v": 500000000,
+     "t": "half miljard",
+     "title": "Moederbedrijf Snapchat treft schikking voor half miljard dollar en belooft betere bescherming voor tieners",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/moederbedrijf-snapchat-treft-schikking-voor-half-miljard-dollar/"
+    }
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 2,
+    "lost": 800000,
+    "biggest_lost": {
+     "eur": 800000,
+     "t": "800.000 euro",
+     "title": "Lokaal MR-koppel in Herstal verdacht van oplichting (schoon)ouders: zeventigers verliezen 800.000 euro",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/koppel-zeventigers-voor-800-000-euro-opgelicht/"
+    },
+    "gained": 430000000,
+    "biggest_gained": {
+     "eur": 430000000,
+     "t": "half miljard dollar",
+     "title": "Moederbedrijf Snapchat treft schikking voor half miljard dollar en belooft betere bescherming voor tieners",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/moederbedrijf-snapchat-treft-schikking-voor-half-miljard-dollar/"
+    },
+    "neutral": 0,
+    "net": 429200000
    }
   }
  ]

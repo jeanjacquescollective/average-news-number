@@ -4422,6 +4422,496 @@
      "ctx": "In 2027 zal het budget 125.000 euro bedragen, daarmee zullen we nog meer kunnen inzetten op de verdelgingsacties."
     }
    ]
+  },
+  {
+   "id": "p.APQwjjja1",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/brits-koppel-veroordeeld-voor-verwaarlozing-van-hun-meer-dan-80/",
+   "title": "Brits koppel mag nooit nog dieren houden na verwaarlozing 84 honden: \"De dieren stonden doodsangsten uit\"",
+   "published": "2026-12-30T19:00:15+01:00",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 84,
+     "t": "84"
+    },
+    {
+     "v": 84,
+     "t": "84"
+    },
+    {
+     "v": 61,
+     "t": "61"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 1,
+     "t": "Eén"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.3BwEN8EbJ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/voedselbank-oost-vlaanderen-ziet-nieuw-jaar-somber-in-stockruim/",
+   "title": "Voedselbank Oost-Vlaanderen ziet nieuw jaar somber in: stockruimte in Nazareth-De Pinte bijna leeg",
+   "published": "2026-12-30T19:52:21+01:00",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 12000,
+     "t": "12.000"
+    },
+    {
+     "v": 14500,
+     "t": "14.500"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2028,
+     "t": "2028"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 12000,
+     "t": "12.000"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 14500,
+     "t": "14.500"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 60,
+     "t": "60"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 100,
+     "t": "100"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqWl9Lo6",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/verdachte-polymarket-weddenschappen-leveren-grote-winsten-op-vla/",
+   "title": "Tientallen accounts gokken op Polymarket op Cuba-aanval, kort voor Amerikaanse operatie",
+   "published": "2026-12-30T20:11:39+01:00",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "Eén"
+    },
+    {
+     "v": 45000,
+     "t": "45.000"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 61,
+     "t": "61"
+    },
+    {
+     "v": 143000,
+     "t": "143.000"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 45000,
+     "t": "45.000"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 350000,
+     "t": "350.000"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": [
+    {
+     "eur": 38700,
+     "t": "45.000 dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "winst",
+     "how": "sentence",
+     "ctx": "Eén gebruiker wist daarbij zeker 45.000 dollar winst te maken, schrijft persagentschap AP."
+    },
+    {
+     "eur": 122980,
+     "t": "143.000 dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": "winsten",
+     "how": "sentence",
+     "ctx": "Volgens BETINT konden die accounts maandagochtend vroeg samen ongeveer 143.000 dollar aan winsten opstrijken."
+    },
+    {
+     "eur": 350000,
+     "t": "350.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "winst",
+     "how": "sentence",
+     "ctx": "De winst van 350.000 euro uit die weddenschap komt hem nu duur te staan."
+    }
+   ]
+  },
+  {
+   "id": "p.bDowLj5nM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/politie-ziet-meer-inbraken-in-donkere-dagen-maak-het-een-dief/",
+   "title": "Politie geeft advies na arrestatie inbreker Destelbergen: \"Je moet het een dief moeilijk maken\"",
+   "published": "2026-12-30T20:30:34+01:00",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYxRLyRl",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/koppel-zeventigers-voor-800-000-euro-opgelicht/",
+   "title": "Lokaal MR-koppel in Herstal verdacht van oplichting (schoon)ouders: zeventigers verliezen 800.000 euro",
+   "published": "2026-12-30T20:34:25+01:00",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 800000,
+     "t": "800.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 800000,
+     "t": "800.000"
+    },
+    {
+     "v": 800000,
+     "t": "800.000"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    }
+   ],
+   "money": [
+    {
+     "eur": 800000,
+     "t": "800.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "oplichting",
+     "how": "sentence",
+     "ctx": "Lokaal MR-koppel in Herstal verdacht van oplichting (schoon)ouders: zeventigers verliezen 800.000 euro"
+    }
+   ]
+  },
+  {
+   "id": "p.Nv3w9vW5l",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/ierse-activiste-philomena-lee-93-overleden/",
+   "title": "Philomena Lee (93) overleden, de Ierse vrouw die jarenlang zocht naar haar gedwongen afgestane zoon",
+   "published": "2026-12-30T20:57:50+01:00",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 93,
+     "t": "93"
+    },
+    {
+     "v": 93,
+     "t": "93"
+    },
+    {
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "v": 1951,
+     "t": "1951"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2004,
+     "t": "2004"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1995,
+     "t": "1995"
+    },
+    {
+     "v": 2013,
+     "t": "2013"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 93,
+     "t": "93"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.LNWw1E6KM",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/reo-veiling-roeselare-recordomzet/",
+   "title": "REO Veiling in Roeselare boekt recordomzet van 262 miljoen euro, maar hitte, droogte en hogere kosten wegen op telers",
+   "published": "2026-12-30T21:04:02+01:00",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 262000000,
+     "t": "262 miljoen"
+    },
+    {
+     "v": 262000000,
+     "t": "262 miljoen"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 262000000,
+     "t": "262 miljoen"
+    },
+    {
+     "v": 30000000,
+     "t": "30 miljoen"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 80000000,
+     "t": "80 miljoen"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 29000000,
+     "t": "29 miljoen"
+    },
+    {
+     "v": 6500000,
+     "t": "6,5 miljoen"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    }
+   ],
+   "money": [
+    {
+     "eur": 262000000,
+     "t": "262 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "REO Veiling in Roeselare boekt recordomzet van 262 miljoen euro, maar hitte, droogte en hogere kosten wegen op telers"
+    },
+    {
+     "eur": 80000000,
+     "t": "80 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "title",
+     "ctx": "Kijken we naar de meest aangevoerde groenten en fruit, dan blijven tomaten het topproduct met een omzet van ruim 80 miljoen euro, bijna de helft beter dan vorig jaar, ook al lag de aanvoer iets lager."
+    },
+    {
+     "eur": 29000000,
+     "t": "29 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "title",
+     "ctx": "Een apart verhaal voor de aardbeien, want de omzet bleef stabiel op 29 miljoen euro, maar het volume steeg tot bijna 6,5 miljoen kilogram waardoor de aardbei de vreemde eend in de bijt is."
+    }
+   ]
+  },
+  {
+   "id": "p.QAbwG7Jxo",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/moederbedrijf-snapchat-treft-schikking-voor-half-miljard-dollar/",
+   "title": "Moederbedrijf Snapchat treft schikking voor half miljard dollar en belooft betere bescherming voor tieners",
+   "published": "2026-12-30T21:44:30+01:00",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 500000000,
+     "t": "half miljard"
+    },
+    {
+     "v": 500000000,
+     "t": "500 miljoen"
+    },
+    {
+     "v": 18000000000,
+     "t": "18 miljard"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 3000000000,
+     "t": "3 miljard"
+    }
+   ],
+   "money": [
+    {
+     "eur": 430000000,
+     "t": "half miljard dollar",
+     "cur": "USD",
+     "dir": "lost",
+     "kw": "schadevergoedingen",
+     "how": "article",
+     "ctx": "Moederbedrijf Snapchat treft schikking voor half miljard dollar en belooft betere bescherming voor tieners"
+    },
+    {
+     "eur": 15480000000,
+     "t": "18 miljard dollar",
+     "cur": "USD",
+     "dir": "lost",
+     "kw": "schadevergoedingen",
+     "how": "article",
+     "ctx": "Eerder trof ook Meta, moederbedrijf van Facebook en Instagram, al een schikking van 18 miljard dollar met verschillende Amerikaanse staten."
+    },
+    {
+     "eur": 2580000000,
+     "t": "3 miljard dollar",
+     "cur": "USD",
+     "dir": "lost",
+     "kw": "schadevergoedingen",
+     "how": "sentence",
+     "ctx": "Snap riskeerde tot 3 miljard dollar aan schadevergoedingen te moeten betalen, berekende persagentschap Bloomberg."
+    }
+   ]
   }
  ]
 }

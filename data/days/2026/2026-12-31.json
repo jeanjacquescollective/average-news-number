@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-31",
+ "headlines": [
+  {
+   "title": "Onrustig in Amsterdamse volksbuurt waar vorig jaar stevige rellen uitbraken",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/onrustig-in-amsterdamse-volksbuurt-waar-vorig-jaar-stevige-relle~1797932475745/",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nieuwjaarsbestand van 48 uur gaat in: houdt staakt-het-vuren tussen Rusland en Oekraïne stand?",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/nieuwjaarsbestand-van-48-uur-gaat-in-houdt-staakthetvuren-tus~1793644191149/",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 48,
+     "t": "48"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Brits koppel mag nooit nog dieren houden na verwaarlozing 84 honden: \"De dieren stonden doodsangsten uit\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/brits-koppel-veroordeeld-voor-verwaarlozing-van-hun-meer-dan-80/",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 84,
+     "t": "84"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Lokaal MR-koppel in Herstal verdacht van oplichting (schoon)ouders: zeventigers verliezen 800.000 euro",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/koppel-zeventigers-voor-800-000-euro-opgelicht/",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 800000,
+     "t": "800.000"
+    }
+   ],
+   "money": [
+    {
+     "eur": 800000,
+     "t": "800.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "oplichting",
+     "how": "sentence",
+     "ctx": "Lokaal MR-koppel in Herstal verdacht van oplichting (schoon)ouders: zeventigers verliezen 800.000 euro"
+    }
+   ]
+  },
+  {
+   "title": "Tientallen accounts gokken op Polymarket op Cuba-aanval, kort voor Amerikaanse operatie",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/verdachte-polymarket-weddenschappen-leveren-grote-winsten-op-vla/",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Philomena Lee (93) overleden, de Ierse vrouw die jarenlang zocht naar haar gedwongen afgestane zoon",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/ierse-activiste-philomena-lee-93-overleden/",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 93,
+     "t": "93"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "56-jarige bewoner verdacht van achtvoudige moord na instorting appartementsgebouw in Duitse stad Leverkusen",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/instorting-appartementsgebouw-leverkusen-verdachte-geidentificee/",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 56,
+     "t": "56"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Moederbedrijf Snapchat treft schikking voor half miljard dollar en belooft betere bescherming voor tieners",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/moederbedrijf-snapchat-treft-schikking-voor-half-miljard-dollar/",
+   "first_seen": "2026-12-31T00:31:46+01:00",
+   "numbers": [
+    {
+     "v": 500000000,
+     "t": "half miljard"
+    }
+   ],
+   "money": [
+    {
+     "eur": 430000000,
+     "t": "half miljard dollar",
+     "cur": "USD",
+     "dir": "gained",
+     "kw": null,
+     "how": "default",
+     "ctx": "Moederbedrijf Snapchat treft schikking voor half miljard dollar en belooft betere bescherming voor tieners"
+    }
+   ]
+  }
+ ],
+ "articles": []
+}
