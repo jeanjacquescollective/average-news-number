@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-30T11:30:45+01:00",
+ "updated_at": "2026-12-30T18:59:29+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -2273,10 +2273,10 @@
     }
    },
    "articles": {
-    "count": 133,
-    "numbers": 1539,
-    "mean": 165075515.827,
-    "median": 16,
+    "count": 134,
+    "numbers": 1540,
+    "mean": 164968323.9414,
+    "median": 16.0,
     "min": {
      "v": -6,
      "t": "-6",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 67,
-    "numbers": 620,
-    "mean": 27437391.3984,
-    "median": 28.5,
+    "count": 68,
+    "numbers": 626,
+    "mean": 27182403.7476,
+    "median": 27.5,
     "min": {
      "v": 1,
      "t": "1",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 110,
-    "numbers": 1107,
-    "mean": 17542216.5376,
-    "median": 21,
+    "count": 111,
+    "numbers": 1112,
+    "mean": 17463345.0181,
+    "median": 21.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3791,10 +3791,10 @@
   {
    "date": "2026-12-30",
    "headlines": {
-    "count": 20,
-    "numbers": 13,
-    "mean": 95589.1538,
-    "median": 10,
+    "count": 36,
+    "numbers": 20,
+    "mean": 62278.25,
+    "median": 56.0,
     "min": {
      "v": 2,
      "t": "2",
@@ -3809,21 +3809,21 @@
     }
    },
    "articles": {
-    "count": 24,
-    "numbers": 296,
-    "mean": 262958.4601,
-    "median": 35.0,
+    "count": 67,
+    "numbers": 723,
+    "mean": 25918331.8145,
+    "median": 30,
     "min": {
-     "v": 0,
-     "t": "0",
-     "title": "Van hogere facturen tot extra steun voor renovaties: dit verandert er voor wonen en (ver)bouwen in 2027",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/dit-verandert-er-voor-wonen-en-ver-bouwen-in-2027/"
+     "v": -45,
+     "t": "-45",
+     "title": "Criminaliteit op openbaar vervoer in Brussel daalt met ruim 15 procent",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/criminaliteit-op-openbaar-vervoer-in-brussel-daalt-met-ruim-15-p/"
     },
     "max": {
-     "v": 66000000,
-     "t": "66 miljoen",
-     "title": "Van hogere facturen tot extra steun voor renovaties: dit verandert er voor wonen en (ver)bouwen in 2027",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/dit-verandert-er-voor-wonen-en-ver-bouwen-in-2027/"
+     "v": 9100000000,
+     "t": "9,1 miljard",
+     "title": "Recordjaar voor kunstveilingen: deze 10 werken brachten de hoogste bedragen op",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/kunst-veilingen-records-2026-van-gogh-pollock-cezanne-brancusi-r/"
     }
    },
    "money": {
