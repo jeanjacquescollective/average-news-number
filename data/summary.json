@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-29T23:23:43+01:00",
+ "updated_at": "2026-12-30T03:55:27+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3751,9 +3751,9 @@
     }
    },
    "articles": {
-    "count": 81,
-    "numbers": 872,
-    "mean": 245854234.9335,
+    "count": 82,
+    "numbers": 874,
+    "mean": 245291641.754,
     "median": 30.0,
     "min": {
      "v": 0,
@@ -3786,6 +3786,24 @@
     },
     "neutral": 0,
     "net": 429700
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "headlines": {
+    "count": 1,
+    "numbers": 0
+   },
+   "articles": {
+    "count": 0,
+    "numbers": 0
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]

@@ -5318,6 +5318,24 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.8ep98yVdJ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/netanyahu-weigert-residentie-eerste-minister-te-verlaten/",
+   "title": "Voormalig Israëlisch premier Netanyahu weigert ambtswoning te verlaten voor opvolger Eisenkot",
+   "published": "2026-12-29T23:25:03+01:00",
+   "first_seen": "2026-12-30T03:55:27+01:00",
+   "numbers": [
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 2021,
+     "t": "2021"
+    }
+   ],
+   "money": []
   }
  ]
 }
