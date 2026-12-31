@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-31T00:31:46+01:00",
+ "updated_at": "2026-12-31T12:57:08+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3301,10 +3301,10 @@
     }
    },
    "articles": {
-    "count": 68,
-    "numbers": 626,
-    "mean": 27182403.7476,
-    "median": 27.5,
+    "count": 69,
+    "numbers": 632,
+    "mean": 26932257.6345,
+    "median": 26.5,
     "min": {
      "v": 1,
      "t": "1",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 112,
-    "numbers": 1125,
-    "mean": 17261553.529,
-    "median": 21,
+    "count": 113,
+    "numbers": 1134,
+    "mean": 17124564.2559,
+    "median": 21.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3705,10 +3705,10 @@
     }
    },
    "articles": {
-    "count": 67,
-    "numbers": 714,
-    "mean": 1264844221.163,
-    "median": 18.0,
+    "count": 68,
+    "numbers": 731,
+    "mean": 1235429241.0867,
+    "median": 17,
     "min": {
      "v": 0,
      "t": "0",
@@ -3849,15 +3849,15 @@
   {
    "date": "2026-12-31",
    "headlines": {
-    "count": 8,
-    "numbers": 6,
-    "mean": 83466713.5,
-    "median": 88.5,
+    "count": 28,
+    "numbers": 20,
+    "mean": 27540329.25,
+    "median": 52.0,
     "min": {
-     "v": 48,
-     "t": "48",
-     "title": "Nieuwjaarsbestand van 48 uur gaat in: houdt staakt-het-vuren tussen Rusland en Oekraïne stand?",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/nieuwjaarsbestand-van-48-uur-gaat-in-houdt-staakthetvuren-tus~1793644191149/"
+     "v": 1,
+     "t": "1",
+     "title": "Vlaamse verkeersbelasting en geen Russisch aardgas meer: dit verandert op 1 januari",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/nieuw-op-1-januari-2027/"
     },
     "max": {
      "v": 500000000,
@@ -3867,8 +3867,22 @@
     }
    },
    "articles": {
-    "count": 0,
-    "numbers": 0
+    "count": 25,
+    "numbers": 592,
+    "mean": 403304.1551,
+    "median": 25.0,
+    "min": {
+     "v": 0,
+     "t": "0",
+     "title": "Vlaamse verkeersbelasting en geen Russisch aardgas meer: dit verandert op 1 januari",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/nieuw-op-1-januari-2027/"
+    },
+    "max": {
+     "v": 66000000,
+     "t": "66 miljoen",
+     "title": "Vlaamse verkeersbelasting en geen Russisch aardgas meer: dit verandert op 1 januari",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/nieuw-op-1-januari-2027/"
+    }
    },
    "money": {
     "count": 2,

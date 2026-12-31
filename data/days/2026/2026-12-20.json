@@ -1800,6 +1800,50 @@
    ]
   },
   {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/klantenkaarten-van-hema-weer-beschikbaar-na-cyberincident-nog-g~1797748508936/",
+   "title": "LIVE Klantenkaarten van HEMA weer beschikbaar na cyberincident, nog geen oplossing voor cadeaukaarten",
+   "published": "2026-12-20T08:31:23+01:00",
+   "first_seen": "2026-12-31T12:57:08+01:00",
+   "numbers": [
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 21,
+     "t": "21"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2027,
+     "t": "2027"
+    },
+    {
+     "v": 5000000,
+     "t": "5 miljoen"
+    }
+   ],
+   "money": [
+    {
+     "eur": 5000000,
+     "t": "5 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "krijgt",
+     "how": "sentence",
+     "ctx": "Het CCB krijgt ook 5 miljoen euro extra budget."
+    }
+   ]
+  },
+  {
    "id": "p.ZWKMkXG3V",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/iran-verbiedt-gta-vi-vanwege-geweld-en-naakt/",
    "title": "Iran verbiedt GTA VI vanwege geweld en naakt",
