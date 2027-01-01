@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2027-01-01T09:08:24+01:00",
+ "updated_at": "2027-01-01T17:47:39+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 116,
-    "numbers": 1288,
-    "mean": 15080223.8184,
-    "median": 23.0,
+    "count": 117,
+    "numbers": 1289,
+    "mean": 15068524.6564,
+    "median": 23,
     "min": {
      "v": -2,
      "t": "-2",
@@ -3705,9 +3705,9 @@
     }
    },
    "articles": {
-    "count": 69,
-    "numbers": 748,
-    "mean": 1207351305.5593,
+    "count": 70,
+    "numbers": 768,
+    "mean": 1175909869.8507,
     "median": 17.0,
     "min": {
      "v": 0,
@@ -3907,33 +3907,33 @@
   {
    "date": "2027-01-01",
    "headlines": {
-    "count": 11,
-    "numbers": 7,
-    "mean": 308.1429,
-    "median": 14,
-    "min": {
-     "v": 2,
-     "t": "2",
-     "title": "Brandweer en politie Brussel: \"Rustiger dan vorig jaar, 2 gevallen van agressie tegen collega's\"",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/brandweer-en-politie-brussel-rustiger-dan-vorig-jaar-2-gevall~1797932475745/"
-    },
-    "max": {
-     "v": 2022,
-     "t": "2022",
-     "title": "Minstens 76 doden bij woningbranden vorig jaar, hoogste aantal sinds 2022",
-     "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/woningbranden-slachtoffers-2026/"
-    }
-   },
-   "articles": {
-    "count": 7,
-    "numbers": 85,
-    "mean": 588491.7588,
-    "median": 15,
+    "count": 32,
+    "numbers": 20,
+    "mean": 20456.95,
+    "median": 17.0,
     "min": {
      "v": 1,
      "t": "1",
-     "title": "Man wellicht met geweld om het leven gebracht in Deurne: politie pakt verdachte op",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/man-dood-deurne-verdachte-opgepakt/"
+     "title": "\"U hebt recht op de waarheid\": Zwitserland herdenkt slachtoffers van brand in Crans-Montana 1 jaar geleden",
+     "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/toespraak-bondspresident-zwitserland-herdenking-brand-crans-mont/"
+    },
+    "max": {
+     "v": 400000,
+     "t": "400.000",
+     "title": "400.000 gezinnen zonder stroom en code rood in 2 departementen: storm Eric laat zich stevig voelen in Frankrijk",
+     "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric/"
+    }
+   },
+   "articles": {
+    "count": 53,
+    "numbers": 586,
+    "mean": 88529.3197,
+    "median": 19.45,
+    "min": {
+     "v": -12.2,
+     "t": "-12,2",
+     "title": "2026 was veruit het warmste jaar ooit in Ukkel, met 3 hittegolven en een recordzomer",
+     "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/2026-was-veruit-warmste-jaar-ooit-gemeten/"
     },
     "max": {
      "v": 50000000,
