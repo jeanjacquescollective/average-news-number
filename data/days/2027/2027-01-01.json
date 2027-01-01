@@ -321,6 +321,118 @@
    "first_seen": "2027-01-01T17:47:39+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Voertuig van Brusselse brandweer in hinderlaag gelokt en bekogeld: \"Agressie tegen hulpverleners is onaanvaardbaar\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/voertuig-van-brusselse-brandweer-in-hinderlaag-gelokt-en-bekogel~1797932475745/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Geliefde dorpsdino opgeblazen met vuurwerk tijdens oudejaarsnacht in Nederland: \"Verminking\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/dorpsdino-boxtel/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "550.000 gezinnen zonder stroom, 3 gewonden en code rood in 2 departementen: storm Eric laat zich stevig voelen in Frankrijk",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [
+    {
+     "v": 550000,
+     "t": "550.000"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Na 16 jaar persen\": 'Hurkende Man' in Nederland krijgt gigantische stalen drol",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/na-16-jaar-persen-hurkende-man-in-nederland-krijgt-gigantis/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Nieuwjaarsbestand Rusland-Oekraïne afgelopen: opnieuw luchtalarm in Kiev",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/nieuwjaarsbestand-ruslandoekraine-afgelopen-opnieuw-luchtalarm~1793644191149/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Illegale raveparty aan de gang in Doische (Namen): \"Nog steeds zo'n 1.000 feestvierders aanwezig\"",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/illegale-raveparty-in-doische/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [
+    {
+     "v": 1000,
+     "t": "1.000"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Dodentol na Israëlische aanvallen op Gazastrook loopt op tot minstens 18, tienduizenden betogen in Istanbul",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/dodentol-na-israelische-aanvallen-op-gazastrook-loopt-op-tot-min~1787143375321/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [
+    {
+     "v": 18,
+     "t": "18"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Amerikaans leger bereidt mogelijke tweede aanval op Cuba voor\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/amerikaans-leger-bereidt-mogelijke-tweede-aanval-op-cuba-voor-~1798441911728/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "2026 was veruit het warmste jaar ooit in Ukkel, met 3 hittegolven en een recordzomer",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/2026-was-veruit-warmste-jaar-ooit-gemeten/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "378 arrestaties \"maar rustigste oudejaarsnacht ooit\", zegt Antwerps burgemeester Els van Doesburg die meeging op nachtshift",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/nieuwjaar-stad-antwerpen-zas-politie/",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [
+    {
+     "v": 378,
+     "t": "378"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -3251,6 +3363,80 @@
     {
      "v": 1931,
      "t": "1931"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.BlY4JmvW1",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/dorpsdino-boxtel/",
+   "title": "Geliefde dorpsdino opgeblazen met vuurwerk tijdens oudejaarsnacht in Nederland: \"Verminking\"",
+   "published": "2027-01-01T18:43:01+01:00",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [
+    {
+     "v": 30000,
+     "t": "30.000"
+    },
+    {
+     "v": 2017,
+     "t": "2017"
+    },
+    {
+     "v": 30000,
+     "t": "30.000"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": [
+    {
+     "eur": 30000,
+     "t": "30.000 euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "schade",
+     "how": "sentence",
+     "ctx": "De schade loopt op tot meer dan 30.000 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.RaJKB1oe6",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/na-16-jaar-persen-hurkende-man-in-nederland-krijgt-gigantis/",
+   "title": "\"Na 16 jaar persen\": 'Hurkende Man' in Nederland krijgt gigantische stalen drol",
+   "published": "2027-01-01T21:26:59+01:00",
+   "first_seen": "2027-01-01T23:32:49+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 26,
+     "t": "26"
+    },
+    {
+     "v": 2.2,
+     "t": "2,20"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2010,
+     "t": "2010"
     }
    ],
    "money": []

@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2027-01-01T17:47:39+01:00",
+ "updated_at": "2027-01-01T23:32:49+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 117,
-    "numbers": 1289,
-    "mean": 15068524.6564,
-    "median": 23,
+    "count": 118,
+    "numbers": 1314,
+    "mean": 14781903.0589,
+    "median": 22.0,
     "min": {
      "v": -2,
      "t": "-2",
@@ -3705,10 +3705,10 @@
     }
    },
    "articles": {
-    "count": 70,
-    "numbers": 768,
-    "mean": 1175909869.8507,
-    "median": 17.0,
+    "count": 71,
+    "numbers": 797,
+    "mean": 1133122694.7332,
+    "median": 17,
     "min": {
      "v": 0,
      "t": "0",
@@ -3907,10 +3907,10 @@
   {
    "date": "2027-01-01",
    "headlines": {
-    "count": 32,
-    "numbers": 20,
-    "mean": 20456.95,
-    "median": 17.0,
+    "count": 42,
+    "numbers": 29,
+    "mean": 33192.5862,
+    "median": 18,
     "min": {
      "v": 1,
      "t": "1",
@@ -3918,17 +3918,17 @@
      "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/toespraak-bondspresident-zwitserland-herdenking-brand-crans-mont/"
     },
     "max": {
-     "v": 400000,
-     "t": "400.000",
-     "title": "400.000 gezinnen zonder stroom en code rood in 2 departementen: storm Eric laat zich stevig voelen in Frankrijk",
+     "v": 550000,
+     "t": "550.000",
+     "title": "550.000 gezinnen zonder stroom, 3 gewonden en code rood in 2 departementen: storm Eric laat zich stevig voelen in Frankrijk",
      "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric/"
     }
    },
    "articles": {
-    "count": 53,
-    "numbers": 586,
-    "mean": 88529.3197,
-    "median": 19.45,
+    "count": 55,
+    "numbers": 597,
+    "mean": 87005.5085,
+    "median": 19,
     "min": {
      "v": -12.2,
      "t": "-12,2",
