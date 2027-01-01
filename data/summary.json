@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2027-01-01T01:58:28+01:00",
+ "updated_at": "2027-01-01T09:08:24+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3393,15 +3393,15 @@
     }
    },
    "articles": {
-    "count": 115,
-    "numbers": 1198,
-    "mean": 16210942.011,
+    "count": 116,
+    "numbers": 1288,
+    "mean": 15080223.8184,
     "median": 23.0,
     "min": {
-     "v": 0,
-     "t": "18.00",
-     "title": "Acht Mechelse jongeren krijgen huisarrest op oudejaarsnacht: \"We houden de aanstokers van straat\"",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/mechelen-huisarrest-oudejaarsnacht-jongeren-somers/"
+     "v": -2,
+     "t": "-2",
+     "title": "LIVE Brandweer en politie Brussel: \"Rustiger dan vorig jaar, 2 gevallen van agressie tegen collega's\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/brandweer-en-politie-brussel-rustiger-dan-vorig-jaar-2-gevall~1797932475745/"
     },
     "max": {
      "v": 7000000000,
@@ -3907,28 +3907,28 @@
   {
    "date": "2027-01-01",
    "headlines": {
-    "count": 5,
-    "numbers": 2,
-    "mean": 9.5,
-    "median": 9.5,
+    "count": 11,
+    "numbers": 7,
+    "mean": 308.1429,
+    "median": 14,
     "min": {
-     "v": 5,
-     "t": "Vijf",
-     "title": "Vijf voertuigen in gracht langs E34 in Moerbeke: autobestuurder zwaargewond",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/vijf-voertuigen-in-gracht-langs-e34-autobestuurder-zwaargewond/"
+     "v": 2,
+     "t": "2",
+     "title": "Brandweer en politie Brussel: \"Rustiger dan vorig jaar, 2 gevallen van agressie tegen collega's\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/brandweer-en-politie-brussel-rustiger-dan-vorig-jaar-2-gevall~1797932475745/"
     },
     "max": {
-     "v": 14,
-     "t": "14",
-     "title": "14-jarige Nederlandse jongen sterft na zware val op zwarte piste in Oostenrijk",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/nederlanders-overleden-in-oostenrijk-skigebied/"
+     "v": 2022,
+     "t": "2022",
+     "title": "Minstens 76 doden bij woningbranden vorig jaar, hoogste aantal sinds 2022",
+     "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/woningbranden-slachtoffers-2026/"
     }
    },
    "articles": {
-    "count": 2,
-    "numbers": 9,
-    "mean": 8.3333,
-    "median": 5,
+    "count": 7,
+    "numbers": 85,
+    "mean": 588491.7588,
+    "median": 15,
     "min": {
      "v": 1,
      "t": "1",
@@ -3936,10 +3936,10 @@
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/man-dood-deurne-verdachte-opgepakt/"
     },
     "max": {
-     "v": 30,
-     "t": "21.30",
-     "title": "Vijf voertuigen in gracht langs E34 in Moerbeke: autobestuurder zwaargewond",
-     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/vijf-voertuigen-in-gracht-langs-e34-autobestuurder-zwaargewond/"
+     "v": 50000000,
+     "t": "50 miljoen",
+     "title": "Belgisch tintje op wereldberoemd Nieuwjaarsconcert in Wenen: Arne uit Hoeilaart danst voor miljoenen kijkers",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/arne-vandervelde-ballet/"
     }
    },
    "money": {

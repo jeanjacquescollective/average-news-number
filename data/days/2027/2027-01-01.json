@@ -45,6 +45,72 @@
    "first_seen": "2027-01-01T01:58:28+01:00",
    "numbers": [],
    "money": []
+  },
+  {
+   "title": "Brandweer en politie Brussel: \"Rustiger dan vorig jaar, 2 gevallen van agressie tegen collega's\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/brandweer-en-politie-brussel-rustiger-dan-vorig-jaar-2-gevall~1797932475745/",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Belgisch tintje op wereldberoemd Nieuwjaarsconcert in Wenen: Arne uit Hoeilaart danst voor miljoenen kijkers",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/arne-vandervelde-ballet/",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Trump wil importheffing op auto's uit Canada tot 35 procent verhogen",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/trump-wil-importheffing-op-autos-uit-canada-tot-35-procent-verh~1784863676942/",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 35,
+     "t": "35"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Wordt je kater erger met de leeftijd?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/factcheck-katers-erger-met-de-leeftijd/",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Leeggoed na de feestdagen terugbrengen: 3 dingen die je moet weten",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/alleen-een-waardebon-krijgen-voor-leeggoed-mag-dat-wel/",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Minstens 76 doden bij woningbranden vorig jaar, hoogste aantal sinds 2022",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/woningbranden-slachtoffers-2026/",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -100,6 +166,360 @@
     {
      "v": 5,
      "t": "5"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.aDeYm8Xed",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/arne-vandervelde-ballet/",
+   "title": "Belgisch tintje op wereldberoemd Nieuwjaarsconcert in Wenen: Arne uit Hoeilaart danst voor miljoenen kijkers",
+   "published": "2027-01-01T05:57:29+01:00",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 11,
+     "t": "11.15"
+    },
+    {
+     "v": 15,
+     "t": "11.15"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 11,
+     "t": "11"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 1939,
+     "t": "1939"
+    },
+    {
+     "v": 1941,
+     "t": "1941"
+    },
+    {
+     "v": 1959,
+     "t": "1959"
+    },
+    {
+     "v": 50000000,
+     "t": "50 miljoen"
+    },
+    {
+     "v": 150,
+     "t": "150"
+    },
+    {
+     "v": 2.5,
+     "t": "2,5"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 87,
+     "t": "87"
+    },
+    {
+     "v": 36,
+     "t": "36"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 11,
+     "t": "11.15"
+    },
+    {
+     "v": 15,
+     "t": "11.15"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.RaJlGY9p9",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/alleen-een-waardebon-krijgen-voor-leeggoed-mag-dat-wel/",
+   "title": "Leeggoed na de feestdagen terugbrengen: 3 dingen die je moet weten",
+   "published": "2027-01-01T06:00:00+01:00",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.y31KPXD01",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/woningbranden-slachtoffers-2026/",
+   "title": "Minstens 76 doden bij woningbranden vorig jaar, hoogste aantal sinds 2022",
+   "published": "2027-01-01T06:38:35+01:00",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 2025,
+     "t": "2025"
+    },
+    {
+     "v": 56,
+     "t": "56"
+    },
+    {
+     "v": 51,
+     "t": "51"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 77,
+     "t": "77"
+    },
+    {
+     "v": 69,
+     "t": "69"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 8,
+     "t": "acht"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 5,
+     "t": "vijf"
+    },
+    {
+     "v": 2014,
+     "t": "2014"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 9,
+     "t": "9"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    },
+    {
+     "v": 76,
+     "t": "76"
+    },
+    {
+     "v": 65,
+     "t": "65"
+    },
+    {
+     "v": 4,
+     "t": "Vier"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.qEN3pLxD4",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/factcheck-katers-erger-met-de-leeftijd/",
+   "title": "Wordt je kater erger met de leeftijd?",
+   "published": "2027-01-01T07:35:42+01:00",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "twee"
+    },
+    {
+     "v": 40,
+     "t": "40"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.bDo1YnB3A",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/dominee-crans-montana/",
+   "title": "Vlaamse dominee Guy Liagre in Crans Montana: \"Men leeft hier op 2 snelheden\"",
+   "published": "2027-01-01T08:56:45+01:00",
+   "first_seen": "2027-01-01T09:08:24+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "1.27"
+    },
+    {
+     "v": 27,
+     "t": "1.27"
+    },
+    {
+     "v": 1,
+     "t": "1.27"
+    },
+    {
+     "v": 27,
+     "t": "1.27"
+    },
+    {
+     "v": 10,
+     "t": "10"
     }
    ],
    "money": []
