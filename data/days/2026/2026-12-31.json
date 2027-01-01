@@ -5169,6 +5169,44 @@
     }
    ],
    "money": []
+  },
+  {
+   "id": "p.11p7lV58l",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/nederlanders-overleden-in-oostenrijk-skigebied/",
+   "title": "14-jarige Nederlandse jongen sterft na zware val op zwarte piste in Oostenrijk",
+   "published": "2026-12-31T23:39:21+01:00",
+   "first_seen": "2027-01-01T01:58:28+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 9,
+     "t": "9.20"
+    },
+    {
+     "v": 20,
+     "t": "9.20"
+    },
+    {
+     "v": 22,
+     "t": "22"
+    }
+   ],
+   "money": []
   }
  ]
 }

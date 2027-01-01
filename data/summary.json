@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2026-12-31T20:45:04+01:00",
+ "updated_at": "2027-01-01T01:58:28+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3393,10 +3393,10 @@
     }
    },
    "articles": {
-    "count": 114,
-    "numbers": 1171,
-    "mean": 16583511.3272,
-    "median": 23,
+    "count": 115,
+    "numbers": 1198,
+    "mean": 16210942.011,
+    "median": 23.0,
     "min": {
      "v": 0,
      "t": "18.00",
@@ -3705,10 +3705,10 @@
     }
    },
    "articles": {
-    "count": 68,
-    "numbers": 731,
-    "mean": 1235429241.0867,
-    "median": 17,
+    "count": 69,
+    "numbers": 748,
+    "mean": 1207351305.5593,
+    "median": 17.0,
     "min": {
      "v": 0,
      "t": "0",
@@ -3867,10 +3867,10 @@
     }
    },
    "articles": {
-    "count": 50,
-    "numbers": 904,
-    "mean": 341268.7645,
-    "median": 23.0,
+    "count": 51,
+    "numbers": 911,
+    "mean": 338646.628,
+    "median": 22,
     "min": {
      "v": 0,
      "t": "0",
@@ -3902,6 +3902,52 @@
     },
     "neutral": 0,
     "net": 429200000
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "headlines": {
+    "count": 5,
+    "numbers": 2,
+    "mean": 9.5,
+    "median": 9.5,
+    "min": {
+     "v": 5,
+     "t": "Vijf",
+     "title": "Vijf voertuigen in gracht langs E34 in Moerbeke: autobestuurder zwaargewond",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/vijf-voertuigen-in-gracht-langs-e34-autobestuurder-zwaargewond/"
+    },
+    "max": {
+     "v": 14,
+     "t": "14",
+     "title": "14-jarige Nederlandse jongen sterft na zware val op zwarte piste in Oostenrijk",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/nederlanders-overleden-in-oostenrijk-skigebied/"
+    }
+   },
+   "articles": {
+    "count": 2,
+    "numbers": 9,
+    "mean": 8.3333,
+    "median": 5,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "Man wellicht met geweld om het leven gebracht in Deurne: politie pakt verdachte op",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/man-dood-deurne-verdachte-opgepakt/"
+    },
+    "max": {
+     "v": 30,
+     "t": "21.30",
+     "title": "Vijf voertuigen in gracht langs E34 in Moerbeke: autobestuurder zwaargewond",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/vijf-voertuigen-in-gracht-langs-e34-autobestuurder-zwaargewond/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
    }
   }
  ]

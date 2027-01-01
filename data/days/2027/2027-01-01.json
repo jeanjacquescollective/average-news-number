@@ -1,0 +1,108 @@
+{
+ "date": "2027-01-01",
+ "headlines": [
+  {
+   "title": "Vuurpijl richting hulpdiensten in Brussel, grote politiemacht in Borgerhout",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/vuurpijl-richting-hulpdiensten-in-brussel-grote-politiemacht-in~1797932475745/",
+   "first_seen": "2027-01-01T01:58:28+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Man wellicht met geweld om het leven gebracht in Deurne: politie pakt verdachte op",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/man-dood-deurne-verdachte-opgepakt/",
+   "first_seen": "2027-01-01T01:58:28+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "14-jarige Nederlandse jongen sterft na zware val op zwarte piste in Oostenrijk",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/nederlanders-overleden-in-oostenrijk-skigebied/",
+   "first_seen": "2027-01-01T01:58:28+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Vijf voertuigen in gracht langs E34 in Moerbeke: autobestuurder zwaargewond",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/vijf-voertuigen-in-gracht-langs-e34-autobestuurder-zwaargewond/",
+   "first_seen": "2027-01-01T01:58:28+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "Vijf"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "\"Israëlische inlichtingendiensten waarschuwden dat Cubaanse drones Mar-a-Lago konden raken\", zegt Trump",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/israelische-inlichtingendiensten-waarschuwden-dat-cubaanse-dron~1798441911728/",
+   "first_seen": "2027-01-01T01:58:28+01:00",
+   "numbers": [],
+   "money": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "p.0YpynLMAE",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/man-dood-deurne-verdachte-opgepakt/",
+   "title": "Man wellicht met geweld om het leven gebracht in Deurne: politie pakt verdachte op",
+   "published": "2027-01-01T00:31:54+01:00",
+   "first_seen": "2027-01-01T01:58:28+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.bDo1DKKAW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/vijf-voertuigen-in-gracht-langs-e34-autobestuurder-zwaargewond/",
+   "title": "Vijf voertuigen in gracht langs E34 in Moerbeke: autobestuurder zwaargewond",
+   "published": "2027-01-01T01:04:20+01:00",
+   "first_seen": "2027-01-01T01:58:28+01:00",
+   "numbers": [
+    {
+     "v": 5,
+     "t": "Vijf"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 21,
+     "t": "21.30"
+    },
+    {
+     "v": 30,
+     "t": "21.30"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    }
+   ],
+   "money": []
+  }
+ ]
+}
