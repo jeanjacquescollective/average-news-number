@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2027-01-01T23:32:49+01:00",
+ "updated_at": "2027-01-02T03:54:52+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3940,6 +3940,52 @@
      "t": "50 miljoen",
      "title": "Belgisch tintje op wereldberoemd Nieuwjaarsconcert in Wenen: Arne uit Hoeilaart danst voor miljoenen kijkers",
      "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/arne-vandervelde-ballet/"
+    }
+   },
+   "money": {
+    "count": 0,
+    "lost": 0,
+    "gained": 0,
+    "neutral": 0,
+    "net": 0
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "headlines": {
+    "count": 1,
+    "numbers": 1,
+    "mean": 50.0,
+    "median": 50,
+    "min": {
+     "v": 50,
+     "t": "50",
+     "title": "VS en Israël lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-grootschalige-luchtaanvallen-tegen-iran-~1798846105276/"
+    },
+    "max": {
+     "v": 50,
+     "t": "50",
+     "title": "VS en Israël lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-grootschalige-luchtaanvallen-tegen-iran-~1798846105276/"
+    }
+   },
+   "articles": {
+    "count": 1,
+    "numbers": 33,
+    "mean": 873.0303,
+    "median": 24,
+    "min": {
+     "v": 1,
+     "t": "1",
+     "title": "LIVE VS en Israël  lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-grootschalige-luchtaanvallen-tegen-iran-~1798846105276/"
+    },
+    "max": {
+     "v": 12000,
+     "t": "12.000",
+     "title": "LIVE VS en Israël  lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
+     "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-grootschalige-luchtaanvallen-tegen-iran-~1798846105276/"
     }
    },
    "money": {
