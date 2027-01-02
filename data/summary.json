@@ -2,7 +2,7 @@
  "source": "https://www.vrt.be/vrtnws/nl/",
  "timezone": "Europe/Brussels",
  "tracking_start": "2026-10-16",
- "updated_at": "2027-01-02T03:54:52+01:00",
+ "updated_at": "2027-01-02T11:07:23+01:00",
  "days": [
   {
    "date": "2026-10-16",
@@ -3953,39 +3953,39 @@
   {
    "date": "2027-01-02",
    "headlines": {
-    "count": 1,
-    "numbers": 1,
-    "mean": 50.0,
-    "median": 50,
+    "count": 11,
+    "numbers": 6,
+    "mean": 58357.1667,
+    "median": 33.0,
     "min": {
-     "v": 50,
-     "t": "50",
-     "title": "VS en Israël lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-grootschalige-luchtaanvallen-tegen-iran-~1798846105276/"
+     "v": 13,
+     "t": "13",
+     "title": "Nog 350.000 gezinnen zonder stroom in Frankrijk na storm Eric, code oranje blijft gelden in 13 departementen",
+     "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric/"
     },
     "max": {
-     "v": 50,
-     "t": "50",
-     "title": "VS en Israël lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-grootschalige-luchtaanvallen-tegen-iran-~1798846105276/"
+     "v": 350000,
+     "t": "350.000",
+     "title": "Nog 350.000 gezinnen zonder stroom in Frankrijk na storm Eric, code oranje blijft gelden in 13 departementen",
+     "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric/"
     }
    },
    "articles": {
-    "count": 1,
-    "numbers": 33,
-    "mean": 873.0303,
-    "median": 24,
+    "count": 11,
+    "numbers": 144,
+    "mean": 348461170.609,
+    "median": 20.0,
     "min": {
-     "v": 1,
-     "t": "1",
-     "title": "LIVE VS en Israël  lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-grootschalige-luchtaanvallen-tegen-iran-~1798846105276/"
+     "v": 0,
+     "t": "14.00",
+     "title": "Waterhinder in Zonhoven duurt langer dan verwacht: geen water in de Schijvert en de Wijvestraat",
+     "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/waterhinder-zonhoven-geen-water-uit-kraan/"
     },
     "max": {
-     "v": 12000,
-     "t": "12.000",
-     "title": "LIVE VS en Israël  lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
-     "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-lanceren-grootschalige-luchtaanvallen-tegen-iran-~1798846105276/"
+     "v": 50000000000,
+     "t": "50 miljard",
+     "title": "\"Iran heeft VS klemgezet\": dit is de echte reden voor de nieuwe Amerikaans-Israëlische aanvallen",
+     "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/iran-heeft-vs-klemgezet-dit-is-de-echte-reden-voor-de-nieuwe/"
     }
    },
    "money": {

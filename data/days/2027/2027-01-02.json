@@ -12,6 +12,99 @@
     }
    ],
    "money": []
+  },
+  {
+   "title": "\"Iran heeft VS klemgezet\": dit is de echte reden voor de nieuwe Amerikaans-Israëlische aanvallen",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/iran-heeft-vs-klemgezet-dit-is-de-echte-reden-voor-de-nieuwe/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Jens Franssen over aanvallen van VS en Israël: \"Ze willen Iraans regime onthoofden en chaos creëren\"",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/jens-franssen-over-aanvallen-van-vs-en-israel-ze-willen-iraans~1798846105276/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Met hun nieuwe aanvallen viseren VS en Israël Mojtaba Khamenei: wie is de mysterieuze opperste leider van Iran?",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/03/04/zoon-khamenei-opvolger-iran-conflict-vs-trump-israel/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Nucleaire sites en topfiguren Iraans regime waren doelwit: dit weten we nu over de nieuwe aanvallen op Iran",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/dit-weten-we-nu-over-de-nieuwe-aanvallen-op-iran/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Man gooit rode verf op Van Goghs 'De sterrennacht' uit protest tegen Amerikaanse steun aan Israël",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/man-gooit-rode-verf-op-van-goghs-de-sterrennacht/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "IN KAART: Overstromingen of kurkdroog, hoe El Niño heel wat landen in zijn greep houdt",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/welke-landen-zijn-getroffen-door-el-nino-en-de-klimaatveranderin/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Elena Voss duikt overal op, maar bestaat niet: waarom AI steeds dezelfde namen kiest",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/wie-is-elena-voss-en-waarom-houden-wij-en-ai-zo-van-haar-n/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [],
+   "money": []
+  },
+  {
+   "title": "Waarom Turnhout niet rijker of groter is: de gevolgen van de mislukte fusie 50 jaar geleden",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/turnhout-fusie-die-er-niet-kwam-beerse-oud-turnhout-vosselaar/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 50,
+     "t": "50"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Nog 350.000 gezinnen zonder stroom in Frankrijk na storm Eric, code oranje blijft gelden in 13 departementen",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 350000,
+     "t": "350.000"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    }
+   ],
+   "money": []
+  },
+  {
+   "title": "Jongen van 16 opgepakt die jongen (14) in achterhoofd stak in Feldheimpark in Zaventem",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/verdachte-16-die-jongen-14-in-achterhoofd-stak-in-feldheimpa/",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    }
+   ],
+   "money": []
   }
  ],
  "articles": [
@@ -153,6 +246,624 @@
     {
      "v": 2027,
      "t": "2027"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": null,
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/jens-franssen-over-aanvallen-van-vs-en-israel-ze-willen-iraans~1798846105276/",
+   "title": "LIVE Jens Franssen over aanvallen van VS en Israël: \"Ze willen Iraans regime onthoofden en chaos creëren\"",
+   "published": "2027-01-02T00:57:11+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    },
+    {
+     "v": 12,
+     "t": "12"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 8,
+     "t": "acht"
+    },
+    {
+     "v": 80,
+     "t": "80"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "v": 3,
+     "t": "Drie"
+    },
+    {
+     "v": 3,
+     "t": "Drie"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 2,
+     "t": "Twee"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 64,
+     "t": "64"
+    },
+    {
+     "v": 30,
+     "t": "30"
+    },
+    {
+     "v": 9,
+     "t": "9.30"
+    },
+    {
+     "v": 30,
+     "t": "9.30"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 10,
+     "t": "10"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "v": 68,
+     "t": "68"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 23,
+     "t": "23"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.qEN3p3nGW",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/welke-landen-zijn-getroffen-door-el-nino-en-de-klimaatveranderin/",
+   "title": "IN KAART: Overstromingen of kurkdroog, hoe El Niño heel wat landen in zijn greep houdt",
+   "published": "2027-01-02T06:41:00+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 7,
+     "t": "7"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.93p0jRQbP",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/dit-weten-we-nu-over-de-nieuwe-aanvallen-op-iran/",
+   "title": "Nucleaire sites en topfiguren Iraans regime waren doelwit: dit weten we nu over de nieuwe aanvallen op Iran",
+   "published": "2027-01-02T07:36:00+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 31,
+     "t": "31"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 15,
+     "t": "15"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 14,
+     "t": "14.30"
+    },
+    {
+     "v": 30,
+     "t": "14.30"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.PqOV48J9O",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/hamme-bomen-rooien-n44-awv/",
+   "title": "Zieke bomen langs N41 tussen Hamme en Dendermonde worden gerooid: 4 weken verkeershinder",
+   "published": "2027-01-02T08:42:43+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 137,
+     "t": "137"
+    },
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 1.7,
+     "t": "1,7"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "v": 1,
+     "t": "één"
+    },
+    {
+     "v": 140,
+     "t": "140"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.oLqOe6618",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/verdachte-16-die-jongen-14-in-achterhoofd-stak-in-feldheimpa/",
+   "title": "Jongen van 16 opgepakt die jongen (14) in achterhoofd stak in Feldheimpark in  Zaventem",
+   "published": "2027-01-02T08:43:07+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 28,
+     "t": "28"
+    },
+    {
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "v": 2,
+     "t": "twee"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.jGk80bqNY",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/londerzeel-bom-gegooid-naar-gevel-pluimennest/",
+   "title": "Bom gegooid naar gevel in Pluimennest in Londerzeel: \"Geen link met aanslag in deelgemeente Steenhuffel\"",
+   "published": "2027-01-02T08:54:31+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "v": 1,
+     "t": "01.16"
+    },
+    {
+     "v": 16,
+     "t": "01.16"
+    },
+    {
+     "v": 20,
+     "t": "20"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.JN4GAkOjZ",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/turnhout-fusie-die-er-niet-kwam-beerse-oud-turnhout-vosselaar/",
+   "title": "Waarom Turnhout niet rijker of groter is: de gevolgen van de mislukte fusie 50 jaar geleden",
+   "published": "2027-01-02T08:55:25+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 12000000,
+     "t": "12 miljoen"
+    },
+    {
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 12000000,
+     "t": "12 miljoen"
+    },
+    {
+     "v": 48000,
+     "t": "48.000"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 70,
+     "t": "70"
+    },
+    {
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "v": 95000,
+     "t": "95.000"
+    },
+    {
+     "v": 13,
+     "t": "13"
+    },
+    {
+     "v": 48000,
+     "t": "48.000"
+    },
+    {
+     "v": 12000000,
+     "t": "12 miljoen"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 1977,
+     "t": "1977"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 48000,
+     "t": "48.000"
+    },
+    {
+     "v": 130000000,
+     "t": "130 miljoen"
+    },
+    {
+     "v": 12000000,
+     "t": "12 miljoen"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
+    },
+    {
+     "v": 34000,
+     "t": "34.000"
+    },
+    {
+     "v": 41000,
+     "t": "41.000"
+    },
+    {
+     "v": 43000,
+     "t": "43.000"
+    },
+    {
+     "v": 6,
+     "t": "6"
+    },
+    {
+     "v": 194,
+     "t": "194"
+    },
+    {
+     "v": 653,
+     "t": "653"
+    }
+   ],
+   "money": [
+    {
+     "eur": 12000000,
+     "t": "12 miljoen euro",
+     "cur": "EUR",
+     "dir": "lost",
+     "kw": "kost",
+     "how": "sentence",
+     "ctx": "\"Een historische fout die de regio elk jaar 12 miljoen euro kost\", zegt Turnhouts burgemeester Hannes Anaf (Vooruit) die voor een fusie pleit."
+    },
+    {
+     "eur": 12000000,
+     "t": "12 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "jaarbudget",
+     "how": "article",
+     "ctx": "De Turnhoutse burgemeester Hannes Anaf (Vooruit) benadrukt dat de regio 50 jaar na de mislukte fusie van 1977 jaarlijks 12 miljoen euro uit het gemeentefonds misloopt."
+    },
+    {
+     "eur": 130000000,
+     "t": "130 miljoen euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "jaarbudget",
+     "how": "sentence",
+     "ctx": "Hij sprak toen van een jaarbudget van de stad Turnhout van 130 miljoen euro, waarvan 12 miljoen alleen al gaat naar de pensioenen van het ziekenhuis."
+    },
+    {
+     "eur": 34000,
+     "t": "34.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "jaarbudget",
+     "how": "article",
+     "ctx": "In 2022 bedroeg dat in Turnhout zo'n 34.000 euro, in Beerse ruim 41.000 euro en in Vosselaar en Oud-Turnhout meer dan 43.000 euro."
+    },
+    {
+     "eur": 41000,
+     "t": "41.000 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "jaarbudget",
+     "how": "article",
+     "ctx": "In 2022 bedroeg dat in Turnhout zo'n 34.000 euro, in Beerse ruim 41.000 euro en in Vosselaar en Oud-Turnhout meer dan 43.000 euro."
+    },
+    {
+     "eur": 194,
+     "t": "194 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "jaarbudget",
+     "how": "article",
+     "ctx": "\"Wij krijgen uit het gemeentefonds 194 euro per inwoner, Turnhout 653 euro."
+    },
+    {
+     "eur": 653,
+     "t": "653 euro",
+     "cur": "EUR",
+     "dir": "gained",
+     "kw": "jaarbudget",
+     "how": "article",
+     "ctx": "\"Wij krijgen uit het gemeentefonds 194 euro per inwoner, Turnhout 653 euro."
+    }
+   ]
+  },
+  {
+   "id": "p.JN4J9AE0o",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/iran-heeft-vs-klemgezet-dit-is-de-echte-reden-voor-de-nieuwe/",
+   "title": "\"Iran heeft VS klemgezet\": dit is de echte reden voor de nieuwe Amerikaans-Israëlische aanvallen",
+   "published": "2027-01-02T10:07:56+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "v": 50000000000,
+     "t": "50 miljard"
+    },
+    {
+     "v": 50,
+     "t": "50"
+    },
+    {
+     "v": 2026,
+     "t": "2026"
+    }
+   ],
+   "money": [
+    {
+     "eur": 43000000000,
+     "t": "50 miljard dollar",
+     "cur": "USD",
+     "dir": "lost",
+     "kw": "kosten",
+     "how": "sentence",
+     "ctx": "\"Deze oorlog heeft al meer dan 50 miljard dollar gekost, en dat zijn alleen maar de directe kosten."
+    }
+   ]
+  },
+  {
+   "id": "p.aDeYqvnj6",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/waterhinder-zonhoven-geen-water-uit-kraan/",
+   "title": "Waterhinder in Zonhoven duurt langer dan verwacht: geen water in de Schijvert en de Wijvestraat",
+   "published": "2027-01-02T10:12:44+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 14,
+     "t": "14.00"
+    },
+    {
+     "v": 0,
+     "t": "14.00"
+    },
+    {
+     "v": 14,
+     "t": "14.00"
+    },
+    {
+     "v": 0,
+     "t": "14.00"
+    }
+   ],
+   "money": []
+  },
+  {
+   "id": "p.xZYQoGYY4",
+   "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/man-gooit-rode-verf-op-van-goghs-de-sterrennacht/",
+   "title": "Man gooit rode verf op Van Goghs 'De sterrennacht' uit protest tegen Amerikaanse steun aan Israël",
+   "published": "2027-01-02T10:18:02+01:00",
+   "first_seen": "2027-01-02T11:07:23+01:00",
+   "numbers": [
+    {
+     "v": 27,
+     "t": "27"
+    },
+    {
+     "v": 1889,
+     "t": "1889"
+    },
+    {
+     "v": 1941,
+     "t": "1941"
+    },
+    {
+     "v": 2022,
+     "t": "2022"
     }
    ],
    "money": []
